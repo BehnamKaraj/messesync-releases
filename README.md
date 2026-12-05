@@ -57,6 +57,39 @@ Aktualisieren wird nur die EXE ersetzt – diese Ordner bleiben unberührt.
 
 ---
 
+## 🧪 Demo-Daten zum Ausprobieren
+
+Wer MesseSync erst kennenlernen will, muss nichts anlegen: das Demo-Paket
+enthält einen fertigen Datenstand – Messen, Ausgaben, Personal, Budget und
+Adressbuch – ausschließlich mit **fiktiven Beispieldaten**.
+
+| Datei | Inhalt |
+|-------|--------|
+| [`MesseSync-Demo-Daten.zip`](../../releases/latest/download/MesseSync-Demo-Daten.zip) | ca. 0,6 MB, fertige `messesync-data\` mit Beispieldaten |
+
+1. ZIP herunterladen.
+2. **Neben die EXE** in denselben Ordner entpacken → es entsteht ein Ordner
+   `messesync-data\`.
+3. MesseSync starten – die Beispieldaten sind sofort da.
+
+```
+MesseSync\
+├── MesseSync-win_x64.exe
+├── messesync-data\            ← aus dem Demo-ZIP entpackt
+└── messesync-backups\
+```
+
+> **Achtung, ersetzt eigene Daten:** Das ZIP bringt eine eigene `messesync-data\`
+> mit. Wer schon mit echten Daten arbeitet, legt vorher ein Backup an
+> (Download-Symbol → *Neues Backup*) – oder startet die Demo in einem
+> **separaten** Ordner mit einer zweiten Kopie der EXE.
+
+Zum Ausprobieren der KI-Funktionen ist ein eigener API-Schlüssel nötig
+(Einstellungen → KI); im Demo-Paket ist keiner hinterlegt.
+
+---
+
+
 ## 🔄 Updates
 
 MesseSync prüft selbst, ob eine neuere Version vorliegt:
