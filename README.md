@@ -18,11 +18,57 @@ Es enthält ausschließlich fertige Release-Builds – der Quellcode ist privat.
 
 | Plattform | Datei | Hinweis |
 |-----------|-------|---------|
-| **Windows 10 / 11 (x64)** | [`MesseSync-win_x64.exe`](../../releases/latest/download/MesseSync-win_x64.exe) | eine Datei, ca. 18 MB, keine Installation |
+| **Windows 11, Windows 10 (x64)** | [`MesseSync-win_x64.exe`](../../releases/latest/download/MesseSync-win_x64.exe) | eine Datei, ca. 18 MB, keine Installation – setzt die **WebView2-Runtime** voraus (siehe *Systemanforderungen*) |
 
 - Immer die **neueste** Version: [Latest Release](../../releases/latest)
 - Alle Versionen mit Änderungen: [Releases](../../releases)
 - macOS- und Linux-Builds werden derzeit nicht veröffentlicht.
+
+---
+
+## ⚙️ Systemanforderungen
+
+| | |
+|---|---|
+| **Betriebssystem** | Windows 11 oder Windows 10 (x64) |
+| **WebView2-Runtime** | **erforderlich** – darin läuft die Oberfläche |
+| **Rechte** | keine Administratorrechte, nur ein **beschreibbarer** Ordner |
+| **Platz** | ca. 20 MB (EXE und Daten); mit eigenem Produktkatalog entsprechend mehr |
+
+MesseSync bringt **kein eigenes Chromium** mit – das ist der Grund, warum die App
+18 MB statt 100+ MB groß ist. Die Oberfläche läuft in der
+**Microsoft Edge WebView2**-Komponente des Systems:
+
+- **Windows 11:** ist bereits enthalten – nichts zu tun.
+- **Windows 10:** in aller Regel über Microsoft Edge vorhanden, aber **nicht
+  garantiert** (z. B. LTSC- oder Server-Images, Rechner ohne Edge, firmenseitig
+  entfernte Komponenten).
+
+**Prüfen, ob die Runtime vorhanden ist** – PowerShell, eine Zeile:
+
+```powershell
+(Get-ItemProperty 'HKLM:\SOFTWARE\WOW6432Node\Microsoft\EdgeUpdate\Clients\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}' -ErrorAction SilentlyContinue).pv
+```
+
+Kommt eine Versionsnummer (z. B. `158.0.4370.61`), ist alles in Ordnung. Bleibt die
+Ausgabe leer, fehlt die Runtime – dann bitte einmalig nachinstallieren:
+
+| Variante | Download | Wann |
+|----------|----------|------|
+| **Evergreen-Bootstrapper** | [MicrosoftEdgeWebview2Setup.exe](https://go.microsoft.com/fwlink/p/?LinkId=2124703) | ca. 2 MB, lädt den Rest nach – der Normalfall |
+| **Standalone Installer (x64)** | [MicrosoftEdgeWebView2RuntimeInstallerX64.exe](https://go.microsoft.com/fwlink/p/?LinkId=2124701) | ca. 180 MB, für Rechner ohne Internetzugang oder zur Sammelinstallation |
+
+Beides sind die **offiziellen Microsoft-Links**; die Installation braucht einmalig
+Administratorrechte und wird danach automatisch aktuell gehalten. Hintergrund:
+[WebView2 – Verteilung (Microsoft)](https://learn.microsoft.com/microsoft-edge/webview2/concepts/distribution).
+
+> **Ohne WebView2 startet MesseSync nicht.** Eine Fehlermeldung aus der App kann
+> es dabei nicht geben – die Oberfläche *ist* die fehlende Komponente. Deshalb
+> steht der Hinweis hier auf der Download-Seite; das Fenster schließt sich
+> stattdessen sofort oder bleibt leer.
+
+Ältere Systeme (**Windows 7 / 8.1**, **Windows Server vor 2016**) werden von
+WebView2 nicht mehr unterstützt und damit auch nicht von MesseSync.
 
 ---
 
@@ -183,6 +229,11 @@ catalog – including printing and Excel export.
 
 **Download:** [`MesseSync-win_x64.exe`](../../releases/latest/download/MesseSync-win_x64.exe)
 – Windows 10/11 (x64), a single portable file, no installer, no admin rights.
+
+**Requires the Microsoft Edge WebView2 Runtime.** It is included in Windows 11; on
+Windows 10 it is usually present through Edge but *not guaranteed* (LTSC or
+Server images, machines without Edge). See *Systemanforderungen* for the
+one-line PowerShell check and the official Microsoft installer links.
 
 Put the EXE into a writable folder (e.g. `Documents\MesseSync\`) and start it.
 The app creates its data folders next to the EXE:
