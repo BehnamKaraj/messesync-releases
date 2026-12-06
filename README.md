@@ -9,6 +9,14 @@ Produktkatalog – inklusive Druck- und Excel-Export.
 Dieses Repository ist der **offizielle Download- und Update-Kanal** der App.
 Es enthält ausschließlich fertige Release-Builds – der Quellcode ist privat.
 
+**Lizenz:** proprietäre Software, alle Rechte vorbehalten. Die aktuelle
+Vorabversion (`0.9.x`) ist **kostenlos** – auch für Unternehmen – zum Testen,
+Ausprobieren und für Feedback freigegeben. Ab Version 1.0 gilt für den
+dauerhaften produktiven Einsatz in Unternehmen eine Jahres-Firmenlizenz auf
+Rechnung (**kein** Abo); für Privatanwender, Vereine, Hochschulen und
+Bildungseinrichtungen bleibt die Nutzung kostenlos. Details:
+[Lizenz & Nutzung](#-lizenz--nutzung).
+
 [![Neueste Version](https://img.shields.io/github/v/release/BehnamKaraj/messesync-releases?label=neueste%20Version&color=0284c7)](../../releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/BehnamKaraj/messesync-releases/total?label=Downloads&color=10b981)](../../releases)
 
@@ -111,7 +119,7 @@ Adressbuch – ausschließlich mit **fiktiven Beispieldaten**.
 
 | Datei | Inhalt |
 |-------|--------|
-| [`MesseSync-Demo-Daten.zip`](../../releases/latest/download/MesseSync-Demo-Daten.zip) | ca. 0,6 MB, fertige `messesync-data\` mit Beispieldaten |
+| [`MesseSync-Demo-Daten.zip`](../../releases/latest/download/MesseSync-Demo-Daten.zip) | ca. 20 KB, fertige `messesync-data\` mit Beispieldaten |
 
 1. ZIP herunterladen.
 2. **Neben die EXE** in denselben Ordner entpacken → es entsteht ein Ordner
@@ -200,13 +208,37 @@ dem zugehörigen Build.
 
 ## 📄 Lizenz & Nutzung
 
-MesseSync ist **proprietär**. Alle Rechte vorbehalten.
+MesseSync ist **proprietäre Software** von Behnam Karaj / AI & Human Expertise
+Venture. **Alle Rechte vorbehalten.**
 
-- Die bereitgestellten Builds dürfen für den vorgesehenen Zweck genutzt werden.
-- Weitergabe, Verkauf, Veränderung oder Dekompilierung der Binärdateien ist
-  ohne vorherige Zustimmung nicht gestattet.
-- Die Nutzung erfolgt auf eigene Verantwortung; für Datensicherungen ist der
-  Anwender verantwortlich (siehe *Backup* in der App).
+**1. Eigentum.** Alle Rechte am Quellcode, an der Programmlogik, am UI-Design und
+an der Dokumentation liegen beim Entwickler, sofern nicht schriftlich anders
+vereinbart.
+
+**2. Vorabversion bis Version 1.0 (aktuell `0.9.x`).** Kostenlos zur Nutzung, zum
+Ausprobieren und für Feedback – auch in Unternehmen. Die unveränderten
+Originaldateien dürfen weitergegeben werden. Nicht gestattet sind der Verkauf,
+die Veränderung des Programms sowie das Entfernen von Copyright- und
+Lizenzhinweisen.
+
+**3. Ab Version 1.0.**
+
+| Nutzung | Regelung |
+|---------|----------|
+| Privatanwender, gemeinnützige Vereine, Hochschulen und Bildungseinrichtungen | kostenlos |
+| Unverbindliche Test- und Evaluierungsphase in Unternehmen | kostenlos |
+| Dauerhafter, produktiver Einsatz im Unternehmen | **Jahres-Firmenlizenz auf Rechnung** – eine Zahlung pro Jahr, **kein** automatisches Abo |
+
+**4. Lokal und offline.** Die App arbeitet vollständig auf dem Rechner des
+Anwenders: kein Lizenzserver, keine Online-Aktivierung, keine Telemetrie. Der
+Lizenzhinweis im Info-Dialog („Über“) beschreibt genau diese Regelung.
+
+**5. Haftungsausschluss.** Die Software wird „wie besehen“ ohne jegliche
+Gewährleistung bereitgestellt; für Datensicherungen ist der Anwender
+verantwortlich (Backups legt die App als ZIP in `messesync-backups\` an).
+
+Fragen zur Lizenz gerne als
+[Issue](https://github.com/BehnamKaraj/messesync-releases/issues).
 
 ---
 
@@ -256,4 +288,9 @@ a small dot on the header's update button when a genuinely newer version exists.
 Every release asset ships with a `sha256` digest; verify it with
 `Get-FileHash .\MesseSync-win_x64.exe -Algorithm SHA256`.
 
-All rights reserved. No telemetry, no tracking. © 2026 Behnam Karaj
+**Licence:** proprietary software, all rights reserved. The current `0.9.x`
+pre-release is free to use – including in companies – for testing, evaluation
+and feedback. From version 1.0 a yearly company licence (invoice, no automatic
+subscription) applies for permanent productive use; private users, non-profit
+clubs, universities and schools stay free. No licence server, no telemetry, no
+tracking. © 2026 Behnam Karaj
