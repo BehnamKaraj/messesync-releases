@@ -35,6 +35,7 @@ Bildungseinrichtungen bleibt die Nutzung kostenlos. Details:
 | Plattform | Datei | Hinweis |
 |-----------|-------|---------|
 | **Windows 11, Windows 10 (x64)** | [`MesseSync-win_x64.exe`](../../releases/latest/download/MesseSync-win_x64.exe) | eine Datei, ca. 18 MB, keine Installation – setzt die **WebView2-Runtime** voraus (siehe *Systemanforderungen*) |
+| **Alle** | [`LIZENZ.txt`](../../releases/latest/download/LIZENZ.txt) | Lizenztext zum Aufbewahren und Weitergeben – gehört laut Lizenz § 2 in jede Weitergabe |
 
 - Immer die **neueste** Version: [Latest Release](../../releases/latest)
 - Alle Versionen mit Änderungen: [Releases](../../releases)
@@ -103,10 +104,17 @@ Programmordner (Arbeitsverzeichnis):
 ```
 MesseSync\                     ← hier liegt die EXE
 ├── MesseSync-win_x64.exe
+├── LIZENZ.txt                 ← Lizenztext (bitte mitgeben)
 ├── messesync-data\            ← Messen, Katalog, settings.json
 ├── messesync-backups\         ← ZIP-Backups
 └── .storage\                  ← Fenstergröße, Theme, Sprache
 ```
+
+`LIZENZ.txt` gehört mit in diesen Ordner: § 2 der Lizenz erlaubt die Weitergabe
+der Vorabversion nur unverändert und **zusammen mit dem Lizenztext**. Die Datei
+wird bei jedem Release neu aus der `LICENSE` des Projekts erzeugt – der Wortlaut
+ist identisch, nur ohne Markdown-Zeichen, damit sie sich im Windows-Editor
+lesen lässt.
 
 Unter `C:\Program Files\` fehlen dafür in der Regel die Schreibrechte. Beim
 Aktualisieren wird nur die EXE ersetzt – diese Ordner bleiben unberührt.
@@ -226,7 +234,8 @@ vereinbart.
 **2. Vorabversion bis Version 1.0 (aktuell `0.9.x`).** Kostenlos zur Nutzung, zum
 Ausprobieren und für Feedback – auch in Unternehmen. Die vollständigen,
 unveränderten Originaldateien dürfen **unentgeltlich** weitergegeben werden,
-stets mit dieser Lizenz und allen Copyright-Hinweisen. Nicht gestattet sind
+stets mit dem beiliegenden Lizenztext (`LIZENZ.txt`) und allen
+Copyright-Hinweisen. Nicht gestattet sind
 Verkauf, Vermietung, Bereitstellung gegen Entgelt, Veränderung, abgeleitete
 Werke sowie das Entfernen oder Verdecken von Copyright- und Lizenzhinweisen.
 
@@ -282,10 +291,15 @@ The app creates its data folders next to the EXE:
 ```
 MesseSync\
 ├── MesseSync-win_x64.exe
+├── LIZENZ.txt             ← licence text (please keep and pass it on)
 ├── messesync-data\        ← events, catalog, settings.json
 ├── messesync-backups\     ← ZIP backups
 └── .storage\              ← window size, theme, language
 ```
+
+Every release also ships `LIZENZ.txt`, the plain-text version of the project's
+`LICENSE` – section 2 allows passing the pre-release on only unchanged and
+together with that licence text.
 
 **Updating:** create a backup in the app, download the new EXE, close MesseSync,
 replace the old EXE and start the new one – the data folders stay untouched.
@@ -299,7 +313,8 @@ Every release asset ships with a `sha256` digest; verify it with
 
 **Licence:** proprietary software, all rights reserved. The current `0.9.x`
 pre-release is free to use – including in companies – for testing, evaluation
-and feedback. From version 1.0 a yearly company licence (invoice, no automatic
+and feedback. Passing it on is allowed free of charge, but only unchanged and
+together with `LIZENZ.txt`. From version 1.0 a yearly company licence (invoice, no automatic
 subscription) applies for permanent productive use; private users, non-profit
 clubs, universities and schools stay free. No licence server, no telemetry, no
 tracking. © 2026 Behnam Karaj
