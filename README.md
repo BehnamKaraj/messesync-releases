@@ -22,7 +22,15 @@ Bildungseinrichtungen bleibt die Nutzung kostenlos. Details:
 
 ---
 
-## ⬇️ Download
+## 🧭 Inhalt
+
+- **Loslegen:** [📥 Download](#-download) · [💻 Systemanforderungen](#-systemanforderungen) · [🚀 Installation](#-installation-windows) · [🧪 Demo-Daten](#-demo-daten-zum-ausprobieren)
+- **Im Betrieb:** [🔄 Updates](#-updates) · [🔐 Integrität](#-integrität) · [🔒 Datenschutz](#-datenschutz)
+- **Hintergrund:** [📝 Changelog](#-changelog) · [📄 Lizenz & Nutzung](#-lizenz--nutzung) · [👤 Autor](#-autor) · [🇬🇧 English](#-english-short)
+
+---
+
+## 📥 Download
 
 | Plattform | Datei | Hinweis |
 |-----------|-------|---------|
@@ -34,7 +42,7 @@ Bildungseinrichtungen bleibt die Nutzung kostenlos. Details:
 
 ---
 
-## ⚙️ Systemanforderungen
+## 💻 Systemanforderungen
 
 | | |
 |---|---|
@@ -184,7 +192,7 @@ Der ausgegebene Hash muss mit dem Digest des Assets übereinstimmen.
 
 ---
 
-## 🛡️ Datenschutz
+## 🔒 Datenschutz
 
 - **Keine Telemetrie**, kein Tracking, keine Cloud-Anbindung.
 - Der Update-Check überträgt ausschließlich die Anfrage an `api.github.com` –
@@ -242,7 +250,7 @@ Fragen zur Lizenz gerne als
 
 ---
 
-## 👨‍💻 Autor
+## 👤 Autor
 
 **Behnam Karaj** – Idee, UI-Design und Entwicklung
 
