@@ -224,10 +224,11 @@ an der Dokumentation liegen beim Entwickler, sofern nicht schriftlich anders
 vereinbart.
 
 **2. Vorabversion bis Version 1.0 (aktuell `0.9.x`).** Kostenlos zur Nutzung, zum
-Ausprobieren und für Feedback – auch in Unternehmen. Die unveränderten
-Originaldateien dürfen weitergegeben werden. Nicht gestattet sind der Verkauf,
-die Veränderung des Programms sowie das Entfernen von Copyright- und
-Lizenzhinweisen.
+Ausprobieren und für Feedback – auch in Unternehmen. Die vollständigen,
+unveränderten Originaldateien dürfen **unentgeltlich** weitergegeben werden,
+stets mit dieser Lizenz und allen Copyright-Hinweisen. Nicht gestattet sind
+Verkauf, Vermietung, Bereitstellung gegen Entgelt, Veränderung, abgeleitete
+Werke sowie das Entfernen oder Verdecken von Copyright- und Lizenzhinweisen.
 
 **3. Ab Version 1.0.**
 
