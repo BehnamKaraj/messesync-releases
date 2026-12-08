@@ -119,6 +119,11 @@ lesen lässt.
 Unter `C:\Program Files\` fehlen dafür in der Regel die Schreibrechte. Beim
 Aktualisieren wird nur die EXE ersetzt – diese Ordner bleiben unberührt.
 
+> **Selbst-Update ab 0.9.5:** Liegt die EXE in einem beschreibbaren Ordner,
+> lädt und tauscht die App ihr Update selbst (siehe *Updates*). Wer **0.9.4 oder
+> älter** installiert hat, muss **einmal** manuell wechseln – diese Versionen
+> kennen den In-App-Download noch nicht.
+
 > **SmartScreen-Hinweis:** Der Build ist nicht mit einem kostenpflichtigen
 > Zertifikat signiert. Windows zeigt beim ersten Start eventuell „Windows hat
 > den Start dieser App verhindert“ → **Weitere Informationen** →
@@ -168,9 +173,11 @@ MesseSync prüft selbst, ob eine neuere Version vorliegt:
   den **Update-Button** (Download-Symbol) in der Kopfleiste.
 - **Wie:** ein einzelner HTTPS-Aufruf an die GitHub-API dieses Repositories
   (`releases/latest`), ohne Anmeldung und ohne Token, mit 8 Sekunden Deadline.
-- **Anzeige:** Liegt eine neuere Version vor, zeigt der Button einen kleinen
-  Punkt; der Tooltip nennt die Version, ein Klick öffnet den Update-Dialog mit
-  Release-Notizen und Download-Link. Ohne Neuerung bleibt der Button ruhig.
+- **Anzeige:** Liegt eine neuere Version vor, färbt sich der Button **blau** und
+  bekommt einen kleinen Punkt; der Tooltip nennt die Version, ein Klick öffnet
+  den Update-Dialog mit Release-Notizen, Dateigröße und den Buttons
+  **Herunterladen** / **Später**. Ohne Neuerung bleibt der Button ruhig – der
+  Dialog zeigt dann die Notizen der laufenden Version.
 - **Abschalten:** in `messesync-data\settings.json` →
   `"updateCheckEnabled": false`.
 - **Anderer Kanal:** in derselben Datei → `"updateRepo": "eigentuemer/repo"`.
@@ -178,12 +185,24 @@ MesseSync prüft selbst, ob eine neuere Version vorliegt:
 Ein Release mit derselben Versionsnummer wie die laufende App gilt **nicht** als
 Update – ein Hinweis erscheint erst bei einer echt höheren Version.
 
-**Ablauf beim Aktualisieren:**
+**Ablauf beim Aktualisieren (ab 0.9.5 direkt in der App):**
 
-1. Vorher ein Backup anlegen (Download-Symbol → *Neues Backup*).
-2. Neue EXE herunterladen und im **gleichen Ordner** wie die alte speichern.
-3. App schließen.
-4. Alte EXE ersetzen (oder umbenennen) und die neue starten.
+1. Optional vorher ein Backup anlegen (Download-Symbol → *Neues Backup*).
+2. Im Update-Dialog auf **Herunterladen** klicken – die Datei landet in
+   `messesync-updates\` neben der EXE, der Fortschritt steht im Dialog. Die App
+   bleibt bedienbar.
+3. Die App prüft die Datei gegen die **SHA256-Summe des Releases**. Passt sie
+   nicht, wird die Datei gelöscht und **nichts** installiert.
+4. Auf **Jetzt neu starten** klicken – MesseSync beendet sich, der Helfer
+   `apply-update.cmd` tauscht die EXE (die alte bleibt als Rollback-Kopie
+   `MesseSync-win_x64-<alte Version>.exe` liegen) und startet die neue Version.
+   Beim nächsten Start räumt die App Helfer, Log und alte Rollback-Kopien auf.
+
+Das klappt nur in einem **beschreibbaren** Ordner. Ist der Ordner gesperrt, ein
+Release ohne Prüfsumme veröffentlicht oder läuft die App aus einem
+Entwicklungs-Build, bleibt der Weg über den Browser: der Button
+**Im Browser herunterladen** öffnet die Release-Seite, dort wird die EXE
+manuell ersetzt (App schließen → alte EXE ersetzen → neue starten).
 
 ---
 
@@ -301,12 +320,17 @@ Every release also ships `LIZENZ.txt`, the plain-text version of the project's
 `LICENSE` – section 2 allows passing the pre-release on only unchanged and
 together with that licence text.
 
-**Updating:** create a backup in the app, download the new EXE, close MesseSync,
+**Updating:** from 0.9.5 the app updates itself – the update dialog downloads the
+new EXE into `messesync-updates\`, verifies it against the release's `sha256`
+digest and swaps it after **Restart now** (the previous EXE is kept as a rollback
+copy). If the folder is not writable, the release has no checksum or the app runs
+as a development build, use **Download in browser**, then close MesseSync,
 replace the old EXE and start the new one – the data folders stay untouched.
+Installations **up to 0.9.4** must switch manually once.
 This repository is the official update channel: the app checks
 `releases/latest` at most once per day (it can be disabled with
-`"updateCheckEnabled": false` in `messesync-data\settings.json`) and only shows
-a small dot on the header's update button when a genuinely newer version exists.
+`"updateCheckEnabled": false` in `messesync-data\settings.json`) and only
+highlights the header's update button when a genuinely newer version exists.
 
 Every release asset ships with a `sha256` digest; verify it with
 `Get-FileHash .\MesseSync-win_x64.exe -Algorithm SHA256`.
