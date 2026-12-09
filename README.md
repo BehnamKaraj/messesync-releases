@@ -9,6 +9,10 @@ Produktkatalog – inklusive Druck- und Excel-Export.
 Dieses Repository ist der **offizielle Download- und Update-Kanal** der App.
 Es enthält ausschließlich fertige Release-Builds – der Quellcode ist privat.
 
+📖 **Dokumentation & Tutorials:** <https://behnamkaraj.github.io/messesync-releases/>
+– Erste Schritte, Messe-Dialog mit seinen vier Tabs, Lead-Import, Reise & Spesen
+und Antworten auf häufige Fragen.
+
 **Lizenz:** proprietäre Software, alle Rechte vorbehalten. Die aktuelle
 Vorabversion (`0.9.x`) ist **kostenlos** – auch für Unternehmen – zum Testen,
 Ausprobieren und für Feedback freigegeben. Ab Version 1.0 gilt für den
@@ -24,7 +28,7 @@ Bildungseinrichtungen bleibt die Nutzung kostenlos. Details:
 
 ## 🧭 Inhalt
 
-- **Loslegen:** [📥 Download](#-download) · [💻 Systemanforderungen](#-systemanforderungen) · [🚀 Installation](#-installation-windows) · [🧪 Demo-Daten](#-demo-daten-zum-ausprobieren)
+- **Loslegen:** [📖 Dokumentation](https://behnamkaraj.github.io/messesync-releases/) · [📥 Download](#-download) · [💻 Systemanforderungen](#-systemanforderungen) · [🚀 Installation](#-installation-windows) · [🧪 Demo-Daten](#-demo-daten-zum-ausprobieren)
 - **Im Betrieb:** [🔄 Updates](#-updates) · [🔐 Integrität](#-integrität) · [🔒 Datenschutz](#-datenschutz)
 - **Hintergrund:** [📝 Changelog](#-changelog) · [📄 Lizenz & Nutzung](#-lizenz--nutzung) · [👤 Autor](#-autor) · [🇬🇧 English](#-english-short)
 
