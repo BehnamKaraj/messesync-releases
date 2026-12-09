@@ -1,3 +1,0 @@
-- [Dokumentation](/)
-- [Download](https://github.com/BehnamKaraj/messesync-releases/releases/latest ':target=_blank')
-- [Versionen](https://github.com/BehnamKaraj/messesync-releases/releases ':target=_blank')

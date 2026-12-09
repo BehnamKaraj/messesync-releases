@@ -37,11 +37,13 @@
   --sidebar-link-color-active: #0284c7;
   --sidebar-group-title-color: #6b7280;
 
-  /* Kopfleiste */
-  --navbar-link-color: #374151;
-  --navbar-link-color-active: #0284c7;
+  /* Hinweis-Kästen (`!>` wichtig / `?>` Tipp) */
+  --callout-bg: #e0f2fe;
+  --callout-border-color: #0284c7;
+  --callout-border-radius: 10px;
+  --callout-color: #1f2937;
 
-  /* Buttons (Deckblatt) */
+  /* Buttons (Hinweis-Kästen) */
   --button-bg: #0284c7;
   --button-color: #ffffff;
   --button-border-radius: 10px;
@@ -53,36 +55,6 @@
   --blockquote-color: #1f2937;
   --code-bg: #eef2f7;
   --code-color: #0f172a;
-
-  /* Deckblatt */
-  --cover-bg: linear-gradient(145deg, #0b3c5d 0%, #0284c7 65%, #38bdf8 100%);
-  --cover-bg-overlay: none;
-  --cover-color: #e6f4fb;
-  --cover-title-color: #ffffff;
-}
-
-/* ---------- Deckblatt ---------- */
-.cover-main img {
-  max-width: 320px;
-  height: auto;
-}
-
-.cover-main h1 {
-  letter-spacing: -0.5px;
-}
-
-.cover-main blockquote {
-  border: 0;
-  background: transparent;
-  color: var(--cover-color);
-  font-style: normal;
-  padding: 0;
-}
-
-/* Die letzte Absatzzeile des Deckblatts sind die beiden Knöpfe */
-.cover-main p:last-child a {
-  display: inline-block;
-  margin: 6px 4px 0 4px;
 }
 
 /* ---------- Inhalt ---------- */

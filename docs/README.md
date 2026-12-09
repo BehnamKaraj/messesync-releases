@@ -4,6 +4,12 @@
 > ohne Installation. Diese Seiten sind die ausführliche Anleitung: vom ersten
 > Start über den Messe-Dialog bis zum Lead-Import.
 
+!> **Diese Dokumentation ist noch weit davon entfernt, vollständig zu sein.**
+Sie deckt bei weitem nicht alles ab, was das Programm kann. Was hier steht, ist
+geprüft und beschreibt den Stand von Version **0.9.6** – alles andere fehlt
+schlicht noch. Fehlende Kapitel kommen Schritt für Schritt dazu. Wenn Sie etwas
+vermissen oder nicht weiterkommen: kurz melden, dann wird es ergänzt.
+
 ## Wo fange ich an?
 
 | Ich möchte … | Seite |

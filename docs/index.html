@@ -19,15 +19,14 @@
     <script>
       // Konfiguration siehe https://docsify.js.org/#/configuration
       // Kein CDN: Docsify und die Plugins liegen gepinnt unter `vendor/`.
+      // Bewusst ohne Deckblatt und ohne obere Leiste: Navigation ausschließlich
+      // über die Seitenleiste, Einstieg ist README.md.
       window.$docsify = {
         name: "MesseSync",
         nameLink: "#/",
         loadSidebar: true,
         subMaxLevel: 2,
         auto2top: true,
-        loadNavbar: true,
-        mergeNavbar: true,
-        coverpage: true,
         notFoundPage: true,
         maxLevel: 4,
         // Suche: Index wird beim ersten Besuch aufgebaut (IndexedDB), kein Dienst
