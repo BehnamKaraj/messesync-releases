@@ -51,6 +51,11 @@ Budgetplänen.
 
 ## Die erste Messe anlegen
 
+![Hauptfenster mit fünf Messen für 2027](img/hauptfenster.png)
+
+*Nach dem ersten Start: die Tabelle mit dem gewählten Jahr, die Symbolleiste
+darüber und rechts oben Gesamtsumme und Jahresbudget.*
+
 1. Oben im Fenster das Jahr wählen (*Jahr wählen*).
 2. In der Symbolleiste **Neue Messe** anklicken.
 3. Name, Stadt, Land und Zeitraum eintragen, Status wählen, speichern.
@@ -59,6 +64,10 @@ Budgetplänen.
    und Leads an der Messe.
 
 ## Aktualisieren
+
+![Update-Dialog mit verfügbarer Version und Neuerungen](img/update.png)
+
+*Der Update-Dialog: neue Version, Neuerungen und die Datei, die geladen wird.*
 
 Steht eine neue Version bereit, erscheint in der Kopfleiste ein blauer
 Update-Knopf. Ein Klick öffnet den Update-Dialog:
@@ -70,6 +79,10 @@ Update-Knopf. Ein Klick öffnet den Update-Dialog:
   **Im Browser herunterladen** zur Release-Seite
 
 ## Sichern
+
+![Backup Verwaltung mit Liste der Sicherungen](img/backup-verwaltung.png)
+
+*Backup Verwaltung: Sicherung anlegen, wiederherstellen oder als Datei exportieren.*
 
 **Backup Verwaltung** in der Kopfleiste legt Sicherungen an (`Neues Backup`) und
 stellt sie wieder her. Vor jedem Update und vor größeren Umbauten: einmal

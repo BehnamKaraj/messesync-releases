@@ -4,6 +4,15 @@
 
 - **Im Programm**
   - [Der Messe-Dialog](messe-dialog.md)
+  - [Budget & Kosten](budget.md)
+  - [Personal & Exponate](personal-exponate.md)
+  - [Staffguide & Produktkatalog](staffguide-katalog.md)
+  - [Adressbuch](adressbuch.md)
+
+- **Daten & Einrichtung**
+  - [Import & Export](import-export.md)
+  - [Einstellungen](einstellungen.md)
+  - [KI-Assistent](ki-assistent.md)
 
 - **Hilfe**
   - [Fragen & Antworten](faq.md)

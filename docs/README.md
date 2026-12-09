@@ -16,9 +16,17 @@ vermissen oder nicht weiterkommen: kurz melden, dann wird es ergänzt.
 | --- | --- |
 | MesseSync zum ersten Mal starten | [Erste Schritte](erste-schritte.md) |
 | wissen, was die vier Tabs im Messe-Dialog machen | [Der Messe-Dialog](messe-dialog.md) |
-| eine Ausstellerliste aus Excel übernehmen | [Der Messe-Dialog](messe-dialog.md) → Tab „Leads“ |
+| Budget und Kosten planen | [Budget & Kosten](budget.md) |
+| Personal und Exponate pflegen | [Personal & Exponate](personal-exponate.md) |
+| eine Messe in ein anderes Jahr übernehmen | [Import & Export](import-export.md) |
+| den KI-Assistenten einrichten | [KI-Assistent](ki-assistent.md) |
 | ein Problem lösen | [Fragen & Antworten](faq.md) |
 | die aktuelle Version herunterladen | [Downloads](https://github.com/BehnamKaraj/messesync-releases/releases/latest) |
+
+![Hauptfenster von MesseSync mit der Messetabelle für 2027](img/hauptfenster.png)
+
+*Das Hauptfenster: alle Messen des gewählten Jahres mit Status, Kosten, Budget und
+Standleitung – oben rechts Gesamtsumme und Jahresbudget.*
 
 ## Was MesseSync kann
 

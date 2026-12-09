@@ -15,6 +15,12 @@ Oben stehen Name, Ort und Zeitraum, darunter vier Tabs:
 
 ## Tab „Messe“
 
+![Der Tab „Messe“ mit Stammdaten, Messedaten, Management und Notizen](img/messe-tab-messe.png)
+
+*Der Tab „Messe“: links Stammdaten und Messedaten, in der Mitte Management und
+Dokumente, rechts Zusatzinfos – unten Notizen und der Rahmen mit Status, Budget
+und Druckauswahl.*
+
 Der bisherige Dialog, unverändert vollständig:
 
 - **Stammdaten:** Name, Stadt, Land, Zeitraum, Status
@@ -26,10 +32,20 @@ Rechts neben den Notizen liegen **Status und Budget** (Plan · Ist · Rest) sowi
 die **PDF-Druckauswahl**: Sie bestimmen mit Häkchen, welche Bereiche im Bericht
 landen – zum Beispiel Kosten, Personal, Exponate oder der Reise-Abschnitt.
 
+![Rahmen mit Status, Budget und PDF-Druckauswahl](img/messe-status-budget.png)
+
+*Status, Budget (Plan · Ist · Rest) und die Häkchen der PDF-Druckauswahl – alles
+rechts neben den Notizen, ohne die Seite zu strecken.*
+
 Der **Kopie-Knopf** im Fuß des Dialogs übernimmt die Messe in ein anderes Jahr
 oder als Vorlage für die nächste Ausgabe.
 
 ## Tab „Veranstalter“
+
+![Der Tab „Veranstalter“ mit Ausrichter, Ansprechpartnern und Dokumenten](img/messe-tab-veranstalter.png)
+
+*Der Tab „Veranstalter“: Ausrichter mit Kundennummer und Vertragsnummer, die
+Ansprechpartner des Veranstalters und seine Dokumente.*
 
 - **Ausrichter:** Name, Website, E-Mail, Adresse, Kundennummer, Vertragsnummer
 - **Ansprechpartner:** die Kontakte des Veranstalters, mit einem Klick aus dem
@@ -37,11 +53,21 @@ oder als Vorlage für die nächste Ausgabe.
 - **Dokumente:** Anmeldung, Standordnung, AGB – abgelegt in der eigenen Kategorie
   *Dokumente des Veranstalters*
 
+![Dokumente-Dialog mit den Kategorien](img/dokumente.png)
+
+*Der Dokumente-Dialog führt Messedokumente, Design & Entwurf und Grafikdesign
+getrennt – die Zahl in Klammern zeigt, wie viel dort liegt.*
+
 Bestellungen und Zahlungsstatus gibt es hier bewusst **nicht**: Diese Formulare
 gehören dem Veranstalter und ändern sich von Messe zu Messe. Dafür sind die
 Unterlagen des Veranstalters der richtige Platz.
 
 ## Tab „Reise & Spesen“
+
+![Der Tab „Reise & Spesen“ mit vier Positionen und der Summenzeile](img/messe-tab-reise.png)
+
+*Der Tab „Reise & Spesen“: je Zeile Person, Datum, Kategorie, Betrag, Notiz und
+Beleg – darüber die Summenzeile mit Anzahl, Anreise und Gesamtsumme.*
 
 Jede Zeile ist eine **Position**: Person · Datum · Kategorie · Betrag · Notiz ·
 Beleg. So lassen sich Anreise, Hotel, Verpflegung und Nebenkosten einzeln
@@ -58,6 +84,11 @@ nachvollziehen, statt nur eine Summe je Person zu führen.
 
 ## Tab „Leads“
 
+![Der Tab „Leads“ mit Suche, Filtern und der Lead-Tabelle](img/messe-tab-leads.png)
+
+*Der Tab „Leads“: oben Suche und Filter (Qualität, Nachbereitung, Reihenfolge),
+darunter die Tabelle mit E-Mail, Telefon und den Knöpfen Auge, Mail und Löschen.*
+
 Leads sind Kontakte vom Messestand – Interessenten, mit denen Sie nachfassen
 wollen. Sie liegen getrennt vom Adressbuch, damit ein Lead kein Kundenkontakt
 wird, nur weil er auf der Liste steht.
@@ -70,3 +101,20 @@ wird, nur weil er auf der Liste steht.
   Klick aufs **Auge** zeigt die vollständige Notiz
 - **Suche, Filter und Sortierung:** über alle Felder, nach Qualität (A–C) und
   Nachbereitungsstatus
+
+![Notiz-Fenster mit dem vollständigen Text eines Leads](img/leads-notiz.png)
+
+*Das Auge öffnet die ganze Notiz – in der Tabellenzelle wäre sie abgeschnitten.*
+
+## Drucken und PDF
+
+Am Fuß des Dialogs erzeugt **PDF erstellen** den Messebericht. Vorher wird er als
+Vorschau gezeigt: oben die Messe-Details, darunter die Bereiche, die in der
+Druckauswahl ein Häkchen haben – Budgetplan, Kosten, Personal, Exponate,
+Checkliste und Reise & Spesen.
+
+![PDF-Vorschau mit Messe-Details und Budgetplan](img/pdf-vorschau.png)
+
+*Die PDF-Vorschau vor dem Speichern: Messe-Details, danach der Budgetplan mit
+seinen Kategorien.*
+
