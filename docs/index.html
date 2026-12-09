@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>MesseSync – Dokumentation</title>
+    <meta
+      name="description"
+      content="Dokumentation und Tutorials zu MesseSync: Messen planen, Kosten, Personal, Messe-Dialog mit vier Tabs, Reise & Spesen, Leads-Import – ohne Cloud."
+    />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="img/logo.png" />
+    <link rel="stylesheet" href="vendor/core.min.css" />
+    <link rel="stylesheet" href="custom.css" />
+  </head>
+  <body>
+    <div id="app">MesseSync – Dokumentation wird geladen …</div>
+
+    <script>
+      // Konfiguration siehe https://docsify.js.org/#/configuration
+      // Kein CDN: Docsify und die Plugins liegen gepinnt unter `vendor/`.
+      window.$docsify = {
+        name: "MesseSync",
+        nameLink: "#/",
+        loadSidebar: true,
+        subMaxLevel: 2,
+        auto2top: true,
+        loadNavbar: true,
+        mergeNavbar: true,
+        coverpage: true,
+        notFoundPage: true,
+        maxLevel: 4,
+        // Suche: Index wird beim ersten Besuch aufgebaut (IndexedDB), kein Dienst
+        search: {
+          placeholder: "Suchen …",
+          noData: "Nichts gefunden.",
+          depth: 2,
+          resultSource: "breadcrumb",
+          paths: "auto",
+        },
+      };
+    </script>
+
+    <script src="vendor/docsify.min.js"></script>
+    <script src="vendor/search.min.js"></script>
+    <script src="vendor/zoom-image.min.js"></script>
+  </body>
+</html>

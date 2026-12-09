@@ -1,0 +1,24 @@
+Docsify – gepinnte Fassung für die MesseSync-Dokumentation
+==========================================================
+
+Version: 5.1.0 (npm-Paket `docsify`, MIT-Lizenz)
+
+Dateien und ihre Quelle (alle aus `https://cdn.jsdelivr.net/npm/docsify@5.1.0/dist/`):
+
+  vendor/docsify.min.js     <- docsify.min.js
+  vendor/search.min.js      <- plugins/search.min.js
+  vendor/zoom-image.min.js  <- plugins/zoom-image.min.js
+  vendor/core.min.css       <- themes/core.min.css
+
+Warum lokal statt CDN?
+  - keine Fremdanfragen von der Doku-Seite (die App wirbt mit „keine Cloud,
+    keine Telemetrie“ – die Doku soll dazu passen)
+  - Vorschau funktioniert offline
+  - ein Ausfall von jsDelivr legt die Doku nicht lahm
+
+Aktualisieren (bewusst manuell):
+  1. neue Version oben eintragen
+  2. die vier Dateien von der genannten URL neu herunterladen
+  3. `npm run docs:dev` prüfen, danach committen
+  4. bei einem Major-Sprung (5 -> 6) zusätzlich die CSS-Variablen in
+     `docs/custom.css` gegen `core.min.css` abgleichen

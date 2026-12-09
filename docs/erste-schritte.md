@@ -1,0 +1,76 @@
+# Erste Schritte
+
+## Das brauchen Sie
+
+- Windows 10 oder 11 (64 Bit) mit der **WebView2-Runtime** – auf aktuellen
+  Windows-Versionen ist sie vorhanden, sonst einmalig kostenlos bei Microsoft
+  nachinstallieren
+- einen Ordner, in den Sie schreiben dürfen (z. B. `Dokumente\MesseSync\`)
+- **kein** Konto, **keine** Installation, **keine** Administratorrechte
+
+## Herunterladen und ablegen
+
+1. Die [Release-Seite](https://github.com/BehnamKaraj/messesync-releases/releases/latest)
+   öffnen und `MesseSync-win_x64.exe` herunterladen.
+2. Die Datei in einen **eigenen Ordner** verschieben – zum Beispiel
+   `Dokumente\MesseSync\MesseSync-win_x64.exe`.
+3. Optional die Demo-Daten daneben entpacken (siehe unten).
+
+> **Bitte nicht nach `C:\Program Files`.** Dort dürfen nur Administratoren
+> schreiben. MesseSync legt seine Daten neben die Programmdatei und tauscht sich
+> beim Update selbst aus – in einem geschützten Ordner geht beides nicht.
+
+## Starten
+
+Doppelklick auf die EXE. Windows zeigt beim ersten Start eventuell den
+SmartScreen-Hinweis, weil die Datei (noch) nicht signiert ist:
+**Weitere Informationen → Trotzdem ausführen**.
+
+Beim ersten Start legt MesseSync den Ordner `messesync-data` neben der
+Programmdatei an – dort liegen alle Ihre Daten.
+
+## Wo liegen meine Daten?
+
+| Ordner / Datei | Inhalt |
+| --- | --- |
+| `messesync-data\` | Ihre Messen (je Jahr und Messe ein eigener Ordner), Budgetpläne, `contacts.json` (Adressbuch), `settings.json` (Einstellungen), `app.log` (Protokoll) |
+| `messesync-updates\` | nur beim In-App-Update: heruntergeladene Datei, Tausch-Helfer, Rollback-Kopie |
+| `messesync-backups\` | Zwischenspeicher für Hilfsprogramme (z. B. 7-Zip) |
+| `LIZENZ.txt` | Lizenztext – gehört bei jeder Weitergabe dazu |
+
+Der komplette Ordner `messesync-data` ist Ihre Sicherung: kopieren, fertig.
+
+## Demo-Daten ausprobieren
+
+`MesseSync-Demo-Daten.zip` entpacken – darin liegt ein fertiger Ordner
+`messesync-data` mit sechs erfundenen Messen samt Adressbuch, Checklisten und
+Budgetplänen.
+
+> **Tipp:** Fürs Ausprobieren eine **Kopie** der EXE in einen leeren Ordner legen
+> und dort die Demo-Daten entpacken. So bleiben Ihre echten Daten unberührt.
+
+## Die erste Messe anlegen
+
+1. Oben im Fenster das Jahr wählen (*Jahr wählen*).
+2. In der Symbolleiste **Neue Messe** anklicken.
+3. Name, Stadt, Land und Zeitraum eintragen, Status wählen, speichern.
+4. **Details** in der Zeile der Messe öffnet den
+   [Messe-Dialog](messe-dialog.md) – dort hängen Kosten, Personal, Reisepositionen
+   und Leads an der Messe.
+
+## Aktualisieren
+
+Steht eine neue Version bereit, erscheint in der Kopfleiste ein blauer
+Update-Knopf. Ein Klick öffnet den Update-Dialog:
+
+- **Herunterladen** lädt die neue Programmdatei nach `messesync-updates\`, prüft
+  die Prüfsumme und tauscht sie nach **Jetzt neu starten** aus
+- die bisherige Datei bleibt als Rollback-Kopie liegen
+- ist der Ordner nicht beschreibbar oder fehlt die Prüfsumme, führt
+  **Im Browser herunterladen** zur Release-Seite
+
+## Sichern
+
+**Backup Verwaltung** in der Kopfleiste legt Sicherungen an (`Neues Backup`) und
+stellt sie wieder her. Vor jedem Update und vor größeren Umbauten: einmal
+sichern.
