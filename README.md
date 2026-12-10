@@ -30,7 +30,7 @@ Bildungseinrichtungen bleibt die Nutzung kostenlos. Details:
 
 - **Loslegen:** [📖 Dokumentation](https://behnamkaraj.github.io/messesync-releases/) · [📥 Download](#-download) · [💻 Systemanforderungen](#-systemanforderungen) · [🚀 Installation](#-installation-windows) · [🧪 Demo-Daten](#-demo-daten-zum-ausprobieren)
 - **Im Betrieb:** [🔄 Updates](#-updates) · [🔐 Integrität](#-integrität) · [🔒 Datenschutz](#-datenschutz)
-- **Hintergrund:** [📝 Changelog](#-changelog) · [📄 Lizenz & Nutzung](#-lizenz--nutzung) · [👤 Autor](#-autor) · [🇬🇧 English](#-english-short)
+- **Hintergrund:** [💬 Feedback](#-feedback--kontakt) · [📝 Changelog](#-changelog) · [📄 Lizenz & Nutzung](#-lizenz--nutzung) · [👤 Autor](#-autor) · [🇬🇧 English](#-english-short)
 
 ---
 
@@ -270,6 +270,9 @@ Werke sowie das Entfernen oder Verdecken von Copyright- und Lizenzhinweisen.
 | Unverbindliche Test- und Evaluierungsphase in Unternehmen | kostenlos |
 | Dauerhafter, produktiver Einsatz im Unternehmen | **Jahres-Firmenlizenz auf Rechnung** – eine Zahlung pro Jahr, **kein** automatisches Abo |
 
+Die konkrete Preisliste veröffentlichen wir mit **Version 1.0**. Bis dahin ist die
+Vorabversion kostenlos – auch für Unternehmen – zum Testen und Evaluieren.
+
 **4. Lokal und offline.** Die App arbeitet vollständig auf dem Rechner des
 Anwenders: kein Lizenzserver, keine Online-Aktivierung, keine Telemetrie. Der
 Lizenzhinweis im Info-Dialog („Über“) beschreibt genau diese Regelung.
@@ -280,6 +283,31 @@ verantwortlich (Backups legt die App als ZIP in `messesync-backups\` an).
 
 Fragen zur Lizenz gerne als
 [Issue](https://github.com/BehnamKaraj/messesync-releases/issues).
+
+---
+
+## 💬 Feedback & Kontakt
+
+MesseSync ist eine Vorabversion – Rückmeldungen sind ausdrücklich willkommen,
+egal ob Fehler, unklare Bedienung oder ein fehlendes Feature. Sie bestimmen damit,
+was als Nächstes gebaut wird.
+
+- **Am schnellsten:** [`MesseSync-Demo-Daten.zip`](../../releases/latest/download/MesseSync-Demo-Daten.zip)
+  neben die EXE entpacken, mit erfundenen Messen ausprobieren – und dann schreiben,
+  was gefehlt hat. Ohne Anmeldung, ohne dass Daten irgendwohin gehen.
+- **Fehler melden:** [Issue anlegen](https://github.com/BehnamKaraj/messesync-releases/issues).
+  Hilfreich sind die **Version** aus dem Info-Dialog (❓-Knopf), das Betriebssystem
+  und ein Satz dazu, was Sie gerade getan haben.
+- **Protokoll mitschicken:** In der App unter **Einstellungen → Protokoll &
+  Diagnose → „Protokoll speichern …“**. Die Datei bleibt auf Ihrem Rechner – Sie
+  entscheiden, ob Sie sie anhängen.
+- **Wünsche:** gern ebenfalls als Issue, am besten mit Anwendungsfall („wir haben
+  12 Messen im Jahr und brauchen dafür …“). Genau solche Sätze fließen in die
+  Planung ein.
+- **Antwort:** in der Regel innerhalb von zwei Werktagen.
+
+> Bitte **keine Zugangsdaten** (Passwörter, API-Schlüssel, SMTP-Zugänge) in Issues
+> posten – für die Fehlersuche werden sie nie gebraucht.
 
 ---
 
