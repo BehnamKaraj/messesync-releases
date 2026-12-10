@@ -4,11 +4,16 @@
 > ohne Installation. Diese Seiten sind die ausführliche Anleitung: vom ersten
 > Start über den Messe-Dialog bis zum Lead-Import.
 
-!> **Diese Dokumentation ist noch weit davon entfernt, vollständig zu sein.**
-Sie deckt bei weitem nicht alles ab, was das Programm kann. Was hier steht, ist
-geprüft und beschreibt den Stand von Version **0.9.6** – alles andere fehlt
-schlicht noch. Fehlende Kapitel kommen Schritt für Schritt dazu. Wenn Sie etwas
-vermissen oder nicht weiterkommen: kurz melden, dann wird es ergänzt.
+!> **Vorabversion in Entwicklung.** MesseSync ist mit `0.9.x` noch **keine fertige
+Software**: Funktionen kommen hinzu und können sich ändern, Datenformate können
+sich zwischen Versionen anpassen. Wenn Sie schon echte Messen damit führen,
+sichern Sie regelmäßig (Sicherung als ZIP). Was hier beschrieben ist, ist geprüft
+und beschreibt den Stand von Version **0.9.6** – der Rest kommt Schritt für
+Schritt.
+
+!> **Diese Dokumentation ist noch nicht vollständig.** Sie deckt nicht alles ab,
+was das Programm kann – fehlende Kapitel kommen Schritt für Schritt dazu. Wenn Sie
+etwas vermissen oder nicht weiterkommen: kurz melden, dann wird es ergänzt.
 
 ## Wo fange ich an?
 
