@@ -15,6 +15,30 @@ Schritt.
 was das Programm kann – fehlende Kapitel kommen Schritt für Schritt dazu. Wenn Sie
 etwas vermissen oder nicht weiterkommen: kurz melden, dann wird es ergänzt.
 
+## Entwicklungsstand
+
+MesseSync ist mit `0.9.x` eine **Vorabversion in Entwicklung** – keine fertige
+Software. Das ist keine Floskel, sondern heißt praktisch:
+
+| Bereich | Stand |
+| --- | --- |
+| **Messen, Kosten, Budget, Personal, Exponate, Adressbuch, Katalog** | Kernfunktionen – hier ist nichts mehr im Umbau |
+| **Druck und Excel-Export** | vollständig |
+| **Leads, Reise & Spesen, Mitarbeiterleitfaden** | vorhanden und nutzbar, werden aber noch ausgebaut |
+| **KI-Assistent** | im Aufbau: Prompt-Bibliothek, „Messen finden", E-Mail-Entwürfe und Staffguide-Entwurf stehen; weitere Aufgaben folgen |
+| **Sicherung, Import/Export, In-App-Update** | funktionieren – **vor jedem Versionswechsel sichern** |
+
+**Was das für Ihre Daten bedeutet:** Datenformate können sich zwischen Versionen
+anpassen. Legen Sie deshalb vor jedem Update ein Backup an – Kopfleiste →
+**Backup Verwaltung** → *Neues Backup* – und führen Sie Ihre Messen nicht
+ausschließlich hier. Alles, was die App speichert, liegt im Ordner
+`messesync-data` neben der Programmdatei; dieser Ordner ist die Sicherung, die
+zählt (kopieren genügt).
+
+**Was das für Rückmeldungen bedeutet:** Fehlt eine Funktion oder hakt ein Ablauf,
+ist das in dieser Phase erwartbar. Melden Sie es – Rückmeldungen entscheiden mit,
+was bis Version 1.0 gebaut wird.
+
 ## Wo fange ich an?
 
 | Ich möchte … | Seite |
