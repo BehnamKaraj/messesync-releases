@@ -2,12 +2,41 @@
 
 ![MesseSync](logo_messesync.png)
 
+> [!WARNING]
+> **Vorabversion – MesseSync befindet sich in aktiver Entwicklung.**
+> Die hier angebotenen Versionen sind Entwicklungsstände (`0.9.x`), **keine
+> fertige Software**. Konkret heißt das: Funktionen kommen hinzu und können sich
+> ändern, Datenformate können sich zwischen Versionen anpassen, und einzelne
+> Abläufe sind noch nicht zu Ende gebaut. Wenn Sie die App schon mit echten
+> Messen nutzen: **regelmäßig sichern** (Sicherung als ZIP) und die Daten nicht
+> ausschließlich hier führen. Rückmeldungen sind genau dafür willkommen – sie
+> entscheiden mit, was bis Version 1.0 noch gebaut wird.
+
 **MesseSync** ist eine leichtgewichtige Desktop-Anwendung zur Verwaltung von
 Messebeteiligungen: Messen, Kosten, Personal, Exponate, Adressbuch und
 Produktkatalog – inklusive Druck- und Excel-Export.
 
 Dieses Repository ist der **offizielle Download- und Update-Kanal** der App.
-Es enthält ausschließlich fertige Release-Builds – der Quellcode ist privat.
+Es enthält ausschließlich veröffentlichte Release-Builds – der Quellcode ist
+privat.
+
+**Wichtig:** Die hier angebotenen Versionen sind Entwicklungsstände (`0.9.x`) –
+**MesseSync wird aktiv weiterentwickelt und ist noch nicht fertig.** Was das
+praktisch bedeutet, steht in der Tabelle direkt darunter.
+
+### Was schon trägt – und was sich noch bewegt
+
+| Bereich | Stand |
+| --- | --- |
+| **Messen, Kosten, Budget, Personal, Exponate, Adressbuch, Katalog** | Kernfunktionen; hier ist nichts mehr im Umbau |
+| **Druck und Excel-Export** | vollständig |
+| **Leads, Reise & Spesen, Mitarbeiterleitfaden** | vorhanden und nutzbar – werden aber noch ausgebaut |
+| **KI-Assistent** | im Aufbau: Prompt-Bibliothek, „Messen finden“, E-Mail-Entwürfe und Staffguide-Entwurf stehen, weitere Aufgaben folgen |
+| **Sicherung, Import/Export, In-App-Update** | funktionieren – **vor jedem Versionswechsel sichern** |
+
+Das ist bewusst kein Kleingedrucktes: Die App ersetzt weder ERP noch
+Buchhaltung. Sie nimmt Ihnen die Zettelwirtschaft rund um die Messe ab – und
+soll dabei nachvollziehbar bleiben.
 
 📖 **Dokumentation & Tutorials:** <https://behnamkaraj.github.io/messesync-releases/>
 – Erste Schritte, Messe-Dialog mit seinen vier Tabs, Lead-Import, Reise & Spesen
@@ -327,6 +356,11 @@ Fragen, Fehlerberichte und Wünsche gerne als
 **MesseSync** is a lightweight desktop app for managing trade-fair
 participations: events, costs, staff, exhibits, an address book and a product
 catalog – including printing and Excel export.
+
+> **Pre-release – MesseSync is under active development.** The versions offered
+> here are development builds (`0.9.x`), **not finished software**: features are
+> added and may change, and data formats may change between versions. If you
+> already use it with real trade fairs, **back up regularly** (backup as ZIP).
 
 **Download:** [`MesseSync-win_x64.exe`](../../releases/latest/download/MesseSync-win_x64.exe)
 – Windows 10/11 (x64), a single portable file, no installer, no admin rights.
