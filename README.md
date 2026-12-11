@@ -14,7 +14,10 @@
 
 **MesseSync** ist eine leichtgewichtige Desktop-Anwendung zur Verwaltung von
 Messebeteiligungen: Messen, Kosten, Personal, Exponate, Adressbuch und
-Produktkatalog – inklusive Druck- und Excel-Export.
+Produktkatalog – inklusive Druck- und Excel-Export. Dazu kommen **Leads mit
+Import aus Ausstellerlisten**, **Reise & Spesen**, **Checklisten**, der
+**zweisprachige Mitarbeiterleitfaden**, **KI-Unterstützung** für die
+Nachbereitung und – auf Wunsch – die **Ablage auf dem eigenen Server**.
 
 Dieses Repository ist der **offizielle Download- und Update-Kanal** der App.
 Es enthält ausschließlich veröffentlichte Release-Builds – der Quellcode ist
@@ -26,12 +29,16 @@ praktisch bedeutet, steht in der Tabelle direkt darunter.
 
 ### Was schon trägt – und was sich noch bewegt
 
+**Stand: Version 0.9.8 (11. Dezember 2026)**
+
 | Bereich | Stand |
 | --- | --- |
 | **Messen, Kosten, Budget, Personal, Exponate, Adressbuch, Katalog** | Kernfunktionen; hier ist nichts mehr im Umbau |
-| **Druck und Excel-Export** | vollständig |
-| **Leads, Reise & Spesen, Mitarbeiterleitfaden** | vorhanden und nutzbar – werden aber noch ausgebaut |
-| **KI-Assistent** | im Aufbau: Prompt-Bibliothek, „Messen finden“, E-Mail-Entwürfe und Staffguide-Entwurf stehen, weitere Aufgaben folgen |
+| **Druck und Excel-Export** | vollständig – inklusive Reise- und Spesenaufstellung |
+| **Leads, Reise & Spesen, Mitarbeiterleitfaden** | **fertig für den Alltag** (seit 0.9.6/0.9.7): Lead-Import mit Spaltenzuordnung, Spesen mit Belegen, zweisprachiger Leitfaden mit „Mit Daten füllen“ |
+| **KI-Assistent** | **arbeitet:** Nachfass-Mails an Leads und an den Veranstalter, Vorwort, Staffguide-Entwurf, Prompt-Bibliothek, „Messen finden“ – auch **ohne** Schlüssel nutzbar (Prompt zum Kopieren) |
+| **Server-Ablage** *(neu in 0.9.8)* | eine Messe auf den **eigenen Server** spiegeln, mit Versionen und Abgleich – optional, die App bleibt lokal |
+| **Oberfläche** | seit 0.9.8 einheitlich: gleiche Dialoggrößen, Darstellung 85 / 100 / 115 %, Fenster ab 1100 × 700, Dark Mode – Feinschliff läuft an vier Stellen |
 | **Sicherung, Import/Export, In-App-Update** | funktionieren – **vor jedem Versionswechsel sichern** |
 
 Das ist bewusst kein Kleingedrucktes: Die App ersetzt weder ERP noch
@@ -39,8 +46,8 @@ Buchhaltung. Sie nimmt Ihnen die Zettelwirtschaft rund um die Messe ab – und
 soll dabei nachvollziehbar bleiben.
 
 📖 **Dokumentation & Tutorials:** <https://behnamkaraj.github.io/messesync-releases/>
-– Erste Schritte, Messe-Dialog mit seinen vier Tabs, Lead-Import, Reise & Spesen
-und Antworten auf häufige Fragen.
+– Erste Schritte, Messe-Dialog mit seinen vier Tabs, Lead-Import, Reise & Spesen,
+Server-Ablage und Antworten auf häufige Fragen.
 
 **Lizenz:** proprietäre Software, alle Rechte vorbehalten. Die aktuelle
 Vorabversion (`0.9.x`) ist **kostenlos** – auch für Unternehmen – zum Testen,
