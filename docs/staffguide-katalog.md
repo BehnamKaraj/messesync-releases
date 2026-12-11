@@ -10,6 +10,13 @@ Den Mitarbeiterleitfaden öffnen Sie im Messe-Dialog im Bereich *Management*
 gefüllt, und lässt sich als PDF ausgeben – so hat das Team am Stand ein Blatt
 statt zehn Zurufe.
 
+![Der Mitarbeiterleitfaden mit dem zweisprachigen Aufbau nach „Mit Daten füllen“](img/staffguide.png)
+
+*Der Mitarbeiterleitfaden nach „Mit Daten füllen“: Vorwort, Eckdaten, Unterkunft,
+Anreise und Kontakte, zweisprachig angelegt. Über der Editor-Fläche die
+Vorwort-Knöpfe; der Hinweis unter der Auswahl nennt, welche Angaben noch von Hand
+einzutragen sind.*
+
 ### In drei Schritten zum Dokument
 
 Der Aufbau ist **zweisprachig**: jeder Abschnitt steht auf Deutsch, die englische
