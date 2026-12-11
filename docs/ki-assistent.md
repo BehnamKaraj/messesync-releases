@@ -39,6 +39,7 @@ hinterlegen – dann „Verbindung testen“.*
 Der Assistent recherchiert Messen und legt sie als **Vorschläge** an. Übernommene
 Messen gelten bewusst als *nicht bestätigt* und tragen die Notiz „KI-Recherche,
 ungeprüft“ – Bestätigen bleibt Handarbeit.
+
 ## E-Mail-Entwürfe
 
 Der Assistent schreibt Nachfass-Mails – an einen **Lead** aus der Lead-Liste
