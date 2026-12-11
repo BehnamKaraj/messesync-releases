@@ -20,12 +20,16 @@ etwas vermissen oder nicht weiterkommen: kurz melden, dann wird es ergänzt.
 MesseSync ist mit `0.9.x` eine **Vorabversion in Entwicklung** – keine fertige
 Software. Das ist keine Floskel, sondern heißt praktisch:
 
+**Stand: Version 0.9.8 (11. Dezember 2026)**
+
 | Bereich | Stand |
 | --- | --- |
 | **Messen, Kosten, Budget, Personal, Exponate, Adressbuch, Katalog** | Kernfunktionen – hier ist nichts mehr im Umbau |
-| **Druck und Excel-Export** | vollständig |
-| **Leads, Reise & Spesen, Mitarbeiterleitfaden** | vorhanden und nutzbar, werden aber noch ausgebaut |
-| **KI-Assistent** | im Aufbau: Prompt-Bibliothek, „Messen finden", E-Mail-Entwürfe und Staffguide-Entwurf stehen; weitere Aufgaben folgen |
+| **Druck und Excel-Export** | vollständig – inklusive Reise- und Spesenaufstellung |
+| **Leads, Reise & Spesen, Mitarbeiterleitfaden** | **fertig für den Alltag** (seit 0.9.6/0.9.7): Lead-Import mit Spaltenzuordnung, Spesen mit Belegen, zweisprachiger Leitfaden mit „Mit Daten füllen" |
+| **KI-Assistent** | **arbeitet:** Nachfass-Mails an Leads und an den Veranstalter, Vorwort, Staffguide-Entwurf, Prompt-Bibliothek, „Messen finden" – auch **ohne** Schlüssel nutzbar (Prompt zum Kopieren) |
+| **Server-Ablage** *(neu in 0.9.8)* | eine Messe auf den **eigenen Server** spiegeln, mit Versionen und Abgleich – optional, die App bleibt lokal |
+| **Oberfläche** | seit 0.9.8 einheitlich: gleiche Dialoggrößen, Darstellung 85 / 100 / 115 %, Fenster ab 1100 × 700, Dark Mode – Feinschliff läuft an vier Stellen |
 | **Sicherung, Import/Export, In-App-Update** | funktionieren – **vor jedem Versionswechsel sichern** |
 
 **Was das für Ihre Daten bedeutet:** Datenformate können sich zwischen Versionen
