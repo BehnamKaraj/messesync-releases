@@ -48,6 +48,7 @@ oder als Vorlage für die nächste Ausgabe.
 Ansprechpartner des Veranstalters und seine Dokumente.*
 
 - **Ausrichter:** Name, Website, E-Mail, Adresse, Kundennummer, Vertragsnummer
+- **E-Mail-Zeile mit zwei Knöpfen:** der Briefumschlag öffnet das Mailprogramm mit der Adresse und dem Messenamen als Betreff; der **Blitz** daneben entwirft die Nachfass-Mail aus den Daten der Messe (siehe [KI-Assistent](ki-assistent.md))
 - **Ansprechpartner:** die Kontakte des Veranstalters, mit einem Klick aus dem
   Adressbuch übernommen
 - **Dokumente:** Anmeldung, Standordnung, AGB – abgelegt in der eigenen Kategorie
@@ -87,7 +88,7 @@ nachvollziehen, statt nur eine Summe je Person zu führen.
 ![Der Tab „Leads“ mit Suche, Filtern und der Lead-Tabelle](img/messe-tab-leads.png)
 
 *Der Tab „Leads“: oben Suche und Filter (Qualität, Nachbereitung, Reihenfolge),
-darunter die Tabelle mit E-Mail, Telefon und den Knöpfen Auge, Mail und Löschen.*
+darunter die Tabelle mit E-Mail, Telefon und den Knöpfen Auge, Mail, Blitz und Löschen.*
 
 Leads sind Kontakte vom Messestand – Interessenten, mit denen Sie nachfassen
 wollen. Sie liegen getrennt vom Adressbuch, damit ein Lead kein Kundenkontakt
@@ -101,6 +102,8 @@ wird, nur weil er auf der Liste steht.
   Klick aufs **Auge** zeigt die vollständige Notiz
 - **Suche, Filter und Sortierung:** über alle Felder, nach Qualität (A–C) und
   Nachbereitungsstatus
+
+- **Nachfass-Mail entwerfen:** der **Blitz** je Zeile baut aus Messe und Lead einen fertigen Prompt – kopieren oder von der KI schreiben lassen; „Als E-Mail senden“ öffnet das Mailprogramm mit Empfänger, Betreff und Text (siehe [KI-Assistent](ki-assistent.md))
 
 ![Notiz-Fenster mit dem vollständigen Text eines Leads](img/leads-notiz.png)
 

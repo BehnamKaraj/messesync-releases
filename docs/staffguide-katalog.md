@@ -7,12 +7,44 @@ werden.
 
 ![Mitarbeiterleitfaden mit den Abschnitten der Messe](img/staffguide.png)
 
-*Der Mitarbeiterleitfaden: Ansprechpartner, Ablauf, Standordnung – alles, was das
-Standteam wissen muss.*
+*Der Mitarbeiterleitfaden: Vorwort, Eckdaten der Messe, Unterkunft, Anreise und
+Kontakte – alles, was das Standteam wissen muss.*
 
-Den Staffguide öffnen Sie im Messe-Dialog unter *Management → Staffguide*
-(**Bearbeiten**). Er wird je Messe gefüllt und lässt sich als PDF ausgeben – so
-hat das Team am Stand ein Blatt statt zehn Zurufe.
+Den Mitarbeiterleitfaden öffnen Sie im Messe-Dialog im Bereich *Management*
+über den Knopf **Mitarbeiterleitfaden**. Er gehört zur Messe, wird also je Messe
+gefüllt, und lässt sich als PDF ausgeben – so hat das Team am Stand ein Blatt
+statt zehn Zurufe.
+
+### In drei Schritten zum Dokument
+
+Der Aufbau ist **zweisprachig**: jeder Abschnitt steht auf Deutsch, die englische
+Entsprechung direkt darunter. Die Reihenfolge der Vorlage: Vorwort & Vision,
+Eckdaten der Messe, Unterkunft, Anreise & Transfer, Wichtige Kontakte.
+
+1. **Vorlage wählen** – die Standardvorlage bringt die fünf Abschnitte mit allen
+   Platzhaltern mit; ein leeres Dokument bleibt möglich
+2. **Mit Daten füllen** – Messename, Jahr, Gelände und Adresse, Zeitraum
+   (ausgeschrieben, z. B. „Dienstag, 3. November bis Freitag, 6. November 2026“),
+   Halle und Stand, Öffnungszeiten, der **Booth Captain** aus der Rolle
+   „Standleitung“ und die Kontakt-Tabelle mit allen Telefonnummern kommen aus der
+   Messe. Danach steht unter der Auswahl, welche Angaben noch fehlen
+3. **Messeangaben ergänzen** – Hotel, Anreise (Auto, Zug, Bus) und
+   Ausstellerausweise stehen in keiner Messe. Der Knopf **Messeangaben** öffnet
+   ein kleines Formular; einmal ausgefüllt gelten die Angaben auch dann, wenn die
+   Messe ins nächste Jahr kopiert wird
+
+### Vorwort von der KI
+
+Über der Editor-Fläche steht **Vorwort / Preface**. Der Knopf entwirft das Vorwort
+in beiden Sprachen aus Messename, Zeitraum, Halle und Team – im Ton eines
+Grußworts der Leitung, ohne Zahlen oder Namen zu erfinden. Ohne eingerichtete KI
+lässt sich der Prompt kopieren und die Antwort von Hand einsetzen.
+
+### Platzhalter und Drucken
+
+Offene Angaben stehen als `[Hotelname / Hotel name]` im Text – sie zeigen, was
+noch fehlt, statt es zu verstecken. Der Editor kennt Überschriften, Listen,
+Tabellen und Bilder; **PDF drucken** gibt das Dokument mit Logo aus.
 
 ## Produktkatalog
 

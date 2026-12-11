@@ -39,6 +39,43 @@ hinterlegen – dann „Verbindung testen“.*
 Der Assistent recherchiert Messen und legt sie als **Vorschläge** an. Übernommene
 Messen gelten bewusst als *nicht bestätigt* und tragen die Notiz „KI-Recherche,
 ungeprüft“ – Bestätigen bleibt Handarbeit.
+## E-Mail-Entwürfe
+
+Der Assistent schreibt Nachfass-Mails – an einen **Lead** aus der Lead-Liste
+(Blitz-Knopf je Zeile) oder an den **Veranstalter** im Tab „Veranstalter“
+(Blitz neben der E-Mail-Adresse). Den Prompt baut die App aus der Messe und dem
+Kontakt: Messename, Zeitraum, Ort, Halle und Stand, beim Lead zusätzlich die
+Gesprächsnotiz.
+
+- **Prompt kopieren** geht immer – ohne Schlüssel, ohne Konto. Der Prompt enthält
+  bereits alle Daten; Sie fügen ihn in ChatGPT, Gemini oder Copilot ein und holen
+  den Entwurf von dort zurück
+- **Entwurf erzeugen** ist immer sichtbar, aber ohne eingerichtete Verbindung
+  gesperrt – mit Tooltip, der die Sperre erklärt. Ein verschwundener Knopf wirft
+  nur die Frage auf, wo die Funktion geblieben ist
+- **Anlass umschaltbar** (beim Veranstalter): *Stand nachfragen* oder
+  *Terminbestätigung*. Haben Sie den Prompt von Hand geändert, fragt der Wechsel
+  vorher nach, statt Ihre Änderung still zu verwerfen
+- **Als E-Mail senden** öffnet das Mailprogramm mit Empfänger, Betreff und Text.
+  **Gesendet wird dort, von Hand** – die App übergibt nur den Text
+
+## Vorwort für den Staffguide
+
+Über der Editor-Fläche des Mitarbeiterleitfadens steht die Zeile **Vorwort /
+Preface**. Sie entwirft das Vorwort in **beiden Sprachen** – aus Messename,
+Zeitraum, Halle und Team, im Ton eines Grußworts der Leitung.
+
+Die KI bekommt dafür ausschließlich Fakten aus der App und soll **keine Zahlen,
+Namen, Termine oder Orte erfinden**; fehlt eine Angabe, formuliert sie allgemein.
+Eingesetzt wird nur das Vorwort – der übrige Text bleibt unangetastet.
+
+## Was die KI nicht tut
+
+- Sie **erfindet keine Fakten**. Was nicht in der App steht, bleibt offen und wird
+  als Platzhalter markiert (`[Hotelname / Hotel name]`)
+- Sie **übernimmt nichts ohne Ihre Bestätigung** – kein Eintrag, kein Versand
+- Beim **Kopier-Weg** verlassen keine Daten den Rechner: Sie entscheiden, in
+  welches Werkzeug Sie den Text einfügen
 
 ## Ohne KI arbeiten
 

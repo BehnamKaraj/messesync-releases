@@ -67,8 +67,10 @@ Standleitung – oben rechts Gesamtsumme und Jahresbudget.*
   Dublettenprüfung
 - **Aussteller-Bereiche:** Personal, Exponate, Produktkatalog, Mitarbeiterleitfaden
 - **Adressbuch**, **Sicherung als ZIP**, **Import/Export**, **Berichte als PDF**
-- **Optionaler KI-Assistent** (lokal oder mit eigenem Schlüssel) – Vorschläge
-  werden nur nach Bestätigung übernommen
+- **Optionaler KI-Assistent** (lokal oder mit eigenem Schlüssel): Messen finden,
+  E-Mail-Entwürfe an Leads und Veranstalter, Vorwort für den Mitarbeiterleitfaden.
+  Vorschläge werden nur nach Bestätigung übernommen – und ohne Einrichtung
+  funktioniert jeder Ablauf über einen kopierten Prompt, komplett offline
 
 ## Stand dieser Dokumentation
 
