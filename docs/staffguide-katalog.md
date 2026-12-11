@@ -5,11 +5,6 @@ werden.
 
 ## Staffguide
 
-![Mitarbeiterleitfaden mit den Abschnitten der Messe](img/staffguide.png)
-
-*Der Mitarbeiterleitfaden: Vorwort, Eckdaten der Messe, Unterkunft, Anreise und
-Kontakte – alles, was das Standteam wissen muss.*
-
 Den Mitarbeiterleitfaden öffnen Sie im Messe-Dialog im Bereich *Management*
 über den Knopf **Mitarbeiterleitfaden**. Er gehört zur Messe, wird also je Messe
 gefüllt, und lässt sich als PDF ausgeben – so hat das Team am Stand ein Blatt
@@ -32,6 +27,12 @@ Eckdaten der Messe, Unterkunft, Anreise & Transfer, Wichtige Kontakte.
    Ausstellerausweise stehen in keiner Messe. Der Knopf **Messeangaben** öffnet
    ein kleines Formular; einmal ausgefüllt gelten die Angaben auch dann, wenn die
    Messe ins nächste Jahr kopiert wird
+
+![Der Dialog „Messeangaben“ mit Hotel, Anreise und Ausstellerausweisen](img/staffguide-messeangaben.png)
+
+*Die Messeangaben: Hotel, Anreise und Ausweise einmal eintragen – beim Kopieren
+ins nächste Jahr gelten sie weiter (die Felder für die Ausweise liegen unter
+dem sichtbaren Bereich).*
 
 ### Vorwort von der KI
 

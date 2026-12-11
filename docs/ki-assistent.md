@@ -48,6 +48,12 @@ Der Assistent schreibt Nachfass-Mails – an einen **Lead** aus der Lead-Liste
 Kontakt: Messename, Zeitraum, Ort, Halle und Stand, beim Lead zusätzlich die
 Gesprächsnotiz.
 
+![Der Mail-Dialog mit gefülltem Prompt](img/ki-mail-dialog.png)
+
+*Der Mail-Dialog: Der Prompt ist mit Messe und Lead gefüllt. Ohne eingerichtete
+KI bleibt „Entwurf erzeugen“ grau – der Weg über die Zwischenablage funktioniert
+trotzdem.*
+
 - **Prompt kopieren** geht immer – ohne Schlüssel, ohne Konto. Der Prompt enthält
   bereits alle Daten; Sie fügen ihn in ChatGPT, Gemini oder Copilot ein und holen
   den Entwurf von dort zurück
