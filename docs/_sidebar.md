@@ -13,6 +13,7 @@
   - [Import & Export](import-export.md)
   - [Einstellungen](einstellungen.md)
   - [KI-Assistent](ki-assistent.md)
+  - [Server-Ablage](server-ablage.md)
 
 - **Hilfe**
   - [Fragen & Antworten](faq.md)
