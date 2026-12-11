@@ -54,5 +54,12 @@ des Messe-Dialogs auf zwei Reihen um, ebenso die Einstellungen und die Werkzeugl
 
 Dialoge, die nicht das ganze Fenster brauchen (Backup, Info, Anzeigeeinstellungen,
 Update, Messe senden, E-Mail-Entwurf, Staffguide-Messeangaben, Server-Ablage,
-Beleg- und PDF-Vorschau), haben **eine gemeinsame Größe**: 860 Pixel breit und
-mindestens 60 % der Fensterhöhe. Kleine Bestätigungen bleiben schmal (520 Pixel).
+Beleg-Vorschau), haben **eine gemeinsame Größe**: 860 Pixel breit und mindestens 60 %
+der Fensterhöhe. Kleine Bestätigungen bleiben schmal (520 Pixel).
+
+**Die PDF-Druckvorschau ist die Ausnahme:** Sie öffnet **so groß wie die
+Arbeitsflächen** – also praktisch im ganzen Fenster, mit demselben Abstand zum Rand und
+denselben runden Ecken wie die anderen großen Dialoge – und **skaliert nicht mit** der
+Darstellung: das PDF sieht bei *Kompakt (85 %)*, *Normal* und *Groß* gleich aus. Der
+Grund ist technisch: Der PDF-Betrachter zeichnet die Seite selbst in Pixeln, ein
+zusätzlicher Layout-Zoom würde sie doppelt verkleinern und unscharf machen.
