@@ -29,7 +29,7 @@ praktisch bedeutet, steht in der Tabelle direkt darunter.
 
 ### Was schon trägt – und was sich noch bewegt
 
-**Stand: Version 0.9.8 (11. Dezember 2026)**
+**Stand: Version 0.9.9 (Dezember 2026)**
 
 | Bereich | Stand |
 | --- | --- |
@@ -37,7 +37,7 @@ praktisch bedeutet, steht in der Tabelle direkt darunter.
 | **Druck und Excel-Export** | vollständig – inklusive Reise- und Spesenaufstellung |
 | **Leads, Reise & Spesen, Mitarbeiterleitfaden** | **fertig für den Alltag** (seit 0.9.6/0.9.7): Lead-Import mit Spaltenzuordnung, Spesen mit Belegen, zweisprachiger Leitfaden mit „Mit Daten füllen“ |
 | **KI-Assistent** | **arbeitet:** Nachfass-Mails an Leads und an den Veranstalter, Vorwort, Staffguide-Entwurf, Prompt-Bibliothek, „Messen finden“ – auch **ohne** Schlüssel nutzbar (Prompt zum Kopieren) |
-| **Server-Ablage** *(neu in 0.9.8)* | eine Messe auf den **eigenen Server** spiegeln, mit Versionen und Abgleich – optional, die App bleibt lokal |
+| **Server-Ablage** *(0.9.8, erweitert in 0.9.9)* | Messen **und** Stammdaten (Adressliste, Produktkatalog, Jahresbudgets) auf den **eigenen Server** spiegeln – mit Versionen, Abgleich über den Dateiinhalt, „Vom Server (n)“ und einer Leiste direkt in Adressbuch, Budget und Katalog. Voraussetzung: ein Ordner als **Netzlaufwerk mit Schreibrecht** |
 | **Oberfläche** | seit 0.9.8 einheitlich: gleiche Dialoggrößen, Darstellung 85 / 100 / 115 %, Fenster ab 1100 × 700, Dark Mode – Feinschliff läuft an vier Stellen |
 | **Sicherung, Import/Export, In-App-Update** | funktionieren – **vor jedem Versionswechsel sichern** |
 
