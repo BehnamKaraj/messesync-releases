@@ -8,7 +8,7 @@
 Software**: Funktionen kommen hinzu und können sich ändern, Datenformate können
 sich zwischen Versionen anpassen. Wenn Sie schon echte Messen damit führen,
 sichern Sie regelmäßig (Sicherung als ZIP). Was hier beschrieben ist, ist geprüft
-und beschreibt den Stand von Version **0.9.6** – der Rest kommt Schritt für
+und beschreibt den Stand von Version **0.9.9** – der Rest kommt Schritt für
 Schritt.
 
 !> **Diese Dokumentation ist noch nicht vollständig.** Sie deckt nicht alles ab,
@@ -20,7 +20,7 @@ etwas vermissen oder nicht weiterkommen: kurz melden, dann wird es ergänzt.
 MesseSync ist mit `0.9.x` eine **Vorabversion in Entwicklung** – keine fertige
 Software. Das ist keine Floskel, sondern heißt praktisch:
 
-**Stand: Version 0.9.8 (11. Dezember 2026)**
+**Stand: Version 0.9.9 (Dezember 2026)**
 
 | Bereich | Stand |
 | --- | --- |
@@ -28,7 +28,7 @@ Software. Das ist keine Floskel, sondern heißt praktisch:
 | **Druck und Excel-Export** | vollständig – inklusive Reise- und Spesenaufstellung |
 | **Leads, Reise & Spesen, Mitarbeiterleitfaden** | **fertig für den Alltag** (seit 0.9.6/0.9.7): Lead-Import mit Spaltenzuordnung, Spesen mit Belegen, zweisprachiger Leitfaden mit „Mit Daten füllen" |
 | **KI-Assistent** | **arbeitet:** Nachfass-Mails an Leads und an den Veranstalter, Vorwort, Staffguide-Entwurf, Prompt-Bibliothek, „Messen finden" – auch **ohne** Schlüssel nutzbar (Prompt zum Kopieren) |
-| **Server-Ablage** *(neu in 0.9.8)* | eine Messe auf den **eigenen Server** spiegeln, mit Versionen und Abgleich – optional, die App bleibt lokal |
+| **Server-Ablage** *(0.9.8, erweitert in 0.9.9)* | Messen **und** Stammdaten (Adressliste, Katalog, Jahresbudgets) auf den **eigenen Server** spiegeln – mit Versionen, Abgleich über den Dateiinhalt und einer Leiste direkt in Adressbuch, Budget und Katalog. Einzige Voraussetzung: ein Ordner als **Netzlaufwerk mit Schreibrecht** |
 | **Oberfläche** | seit 0.9.8 einheitlich: gleiche Dialoggrößen, Darstellung 85 / 100 / 115 %, Fenster ab 1100 × 700, Dark Mode – Feinschliff läuft an vier Stellen |
 | **Sicherung, Import/Export, In-App-Update** | funktionieren – **vor jedem Versionswechsel sichern** |
 
@@ -53,6 +53,7 @@ was bis Version 1.0 gebaut wird.
 | Personal und Exponate pflegen | [Personal & Exponate](personal-exponate.md) |
 | eine Messe in ein anderes Jahr übernehmen | [Import & Export](import-export.md) |
 | den KI-Assistenten einrichten | [KI-Assistent](ki-assistent.md) |
+| Messen und Stammdaten auf den eigenen Server sichern | [Server-Ablage](server-ablage.md) |
 | ein Problem lösen | [Fragen & Antworten](faq.md) |
 | die aktuelle Version herunterladen | [Downloads](https://github.com/BehnamKaraj/messesync-releases/releases/latest) |
 
@@ -78,7 +79,7 @@ Standleitung – oben rechts Gesamtsumme und Jahresbudget.*
 
 ## Stand dieser Dokumentation
 
-Diese Anleitung beschreibt **Version 0.9.6** (Dezember 2026). Screenshots zeigen
+Diese Anleitung beschreibt **Version 0.9.9** (Dezember 2026). Screenshots zeigen
 den mitgelieferten Demo-Datensatz, nicht echte Kundendaten.
 
 Im Programm selbst gibt es unter **Dokumentation** (Fragezeichen-Symbol) eine

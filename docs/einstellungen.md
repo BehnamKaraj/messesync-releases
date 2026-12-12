@@ -14,6 +14,7 @@ E-Mail-Versand.*
 | **Darstellung** | Größe der Oberfläche: Kompakt (85 %), Normal, Groß, automatisch |
 | **E-Mail-Versand (SMTP)** | nötig für „Messe senden“ und „E-Mail an Team“; mit Test-E-Mail prüfbar |
 | **Protokoll & Diagnose** | schreibt ein Protokoll für die Fehlersuche und speichert es als Datei |
+| **Server-Ablage** | optional: einen Ordner auf dem eigenen Server als Sicherung nutzen – nur als **Netzlaufwerk mit Laufwerksbuchstaben** und Schreibrecht, siehe [Server-Ablage](server-ablage.md) |
 
 ## Anzeigeeinstellungen
 

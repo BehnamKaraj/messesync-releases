@@ -64,3 +64,8 @@ für Exponate.*
 Der Katalog liegt zentral im Hauptfenster (**Produktkatalog**) und gilt für alle
 Messen. Aus ihm übernehmen Sie Exponate über den Tab *Katalog durchsuchen* in der
 Exponaten-Liste – inklusive Bild, Maßen und Artikelnummer.
+
+Bei eingeschalteter **Server-Ablage** steht oben im Katalog die Leiste mit dem
+Serverstand und den Knöpfen **Auf dem Server sichern** und **Vom Server holen** –
+so pflegt das Team denselben Katalog. Nach dem Holen zeigt die Tabelle sofort den
+geholten Stand. Siehe [Server-Ablage](server-ablage.md).

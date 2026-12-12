@@ -32,13 +32,33 @@ ist eine Kopie dieses Ordners. Bequemer: **Backup Verwaltung** in der Kopfleiste
 
 ## Kann ich MesseSync auf zwei Rechnern gleichzeitig nutzen?
 
-Es gibt keinen Server und keine Sperre, deshalb **nicht** gleichzeitig. Zwei
-Rechner mit demselben Datenordner (etwa auf einem Netzlaufwerk) überschreiben
-sich gegenseitig.
+**Nicht** gleichzeitig an denselben Daten: Es gibt keine Sperre, zwei Rechner mit
+demselben Datenordner (etwa auf einem Netzlaufwerk) überschreiben sich
+gegenseitig.
 
 Sauberer Weg: pro Rechner ein eigener Datenordner, Austausch über **Export und
-Import** einzelner Messen – oder eine Sicherung hinüberkopieren, wenn nur einer
-arbeitet.
+Import** einzelner Messen – oder die **Server-Ablage**: Dort wird bewusst
+gesichert und geholt, und vor jedem Überschreiben entsteht eine lokale Sicherung.
+Die Ablage ist eine Sicherung, **kein Arbeitsplatz** – dieselben Daten also nicht
+auf zwei Rechnern gleichzeitig bearbeiten.
+
+## Muss ich im Firmennetz sein, um MesseSync zu benutzen?
+
+Nein – die App arbeitet vollständig lokal, auch unterwegs ohne Netz. Nur die
+**Server-Ablage** braucht den Zugang zum Firmennetz: im Büro über das verbundene
+Netzlaufwerk, unterwegs über das VPN. Fehlt die Verbindung, sagt die Ablage-Leiste
+amber „**Server nicht erreichbar**“ und bietet **Erneut prüfen** – gesichert und
+geholt wird erst, wenn das Laufwerk wieder da ist. Nichts wird dabei gelöscht.
+Siehe [Server-Ablage](server-ablage.md).
+
+## Kann ich die Server-Ablage in OneDrive, SharePoint oder Dropbox legen?
+
+Nein. Die Ablage braucht einen Ordner auf einer **Windows-Freigabe (SMB)**, der als
+**Netzlaufwerk mit Laufwerksbuchstaben** verbunden ist – mit Lese- und
+Schreibrecht. Sync-Ordner ersetzen bei Konflikten Dateien und sperren sie
+zwischendurch; MesseSync würde dann gegen einen halbfertigen Stand sichern. Was
+außerdem nicht geht und wie man es richtig einrichtet, steht unter
+[Server-Ablage](server-ablage.md).
 
 ## Werden Daten ins Internet übertragen?
 
