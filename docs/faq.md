@@ -17,12 +17,20 @@ Firmen-IT ist.
 
 ## Wie aktualisiere ich MesseSync?
 
-Steht eine neue Version bereit, erscheint in der Kopfleiste ein blauer Knopf.
-Darüber lässt sich das Update direkt in der App herunterladen, prüfen und nach
-einem Neustart einspielen. Der bisherige Stand bleibt als Rollback-Kopie im
-Ordner `messesync-updates`.
+**Derzeit manuell.** Die Update-Prüfung in der App ist **vorübergehend abgeschaltet**
+(12.12.2026): Es gibt keinen Update-Knopf, und die App fragt nicht nach neuen Versionen. Grund:
+Die Prüfung hing an einer Tages-Bremse, dadurch wurde eine neue Version erst am nächsten Tag
+sichtbar (und ein fehlgeschlagener Versuch zählte wie ein erfolgreicher).
 
-Ohne Update-Knopf ist die App aktuell – geprüft wird höchstens einmal pro Tag.
+So geht es jetzt: die neue `MesseSync-win_x64.exe` von der
+[Download-Seite](https://github.com/BehnamKaraj/messesync-releases/releases/latest) laden, die
+App beenden, die alte Datei ersetzen, App starten. Der Datenordner `messesync-data` bleibt
+unberührt – **vorher sichern** schadet trotzdem nie.
+
+Sobald die Prüfung wieder eingeschaltet ist, erscheint bei einer neuen Version ein blauer Knopf
+in der Kopfleiste: darüber lässt sich das Update in der App herunterladen, prüfen und nach einem
+Neustart einspielen. Der bisherige Stand bleibt als Rollback-Kopie im Ordner
+`messesync-updates`.
 
 ## Wo liegen meine Daten, und was muss ich sichern?
 

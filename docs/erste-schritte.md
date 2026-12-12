@@ -65,11 +65,23 @@ darüber und rechts oben Gesamtsumme und Jahresbudget.*
 
 ## Aktualisieren
 
+> [!IMPORTANT]
+> **Die Update-Prüfung in der App ist vorübergehend abgeschaltet (12.12.2026).**
+> In der Kopfleiste gibt es **keinen Update-Knopf** und keine automatische
+> Prüfung. Grund: Die Prüfung hing an einer Tages-Bremse – eine neue Version
+> wurde dadurch erst am nächsten Tag sichtbar.
+>
+> **So aktualisieren Sie jetzt:** neue `MesseSync-win_x64.exe` von der
+> [Download-Seite](https://github.com/BehnamKaraj/messesync-releases/releases/latest)
+> laden, die App beenden und die alte Datei ersetzen. Der Datenordner
+> `messesync-data` bleibt unberührt.
+
 ![Update-Dialog mit verfügbarer Version und Neuerungen](img/update.png)
 
-*Der Update-Dialog: neue Version, Neuerungen und die Datei, die geladen wird.*
+*Der Update-Dialog (sobald die Prüfung wieder eingeschaltet ist): neue Version, Neuerungen
+und die Datei, die geladen wird.*
 
-Steht eine neue Version bereit, erscheint in der Kopfleiste ein blauer
+Wenn die Prüfung wieder an ist, erscheint bei einer neuen Version in der Kopfleiste ein blauer
 Update-Knopf. Ein Klick öffnet den Update-Dialog:
 
 - **Herunterladen** lädt die neue Programmdatei nach `messesync-updates\`, prüft
