@@ -207,6 +207,25 @@ Zum Ausprobieren der KI-Funktionen ist ein eigener API-Schlüssel nötig
 
 ## 🔄 Updates
 
+> [!IMPORTANT]
+> **Die Update-Prüfung in der App ist vorübergehend abgeschaltet (12.12.2026).**
+> Es gibt in der Kopfleiste **keinen Update-Knopf**, und die App fragt **nicht**
+> nach neuen Versionen. Grund: Die Prüfung hing an einer Tages-Bremse – eine
+> neuere Version wurde dadurch erst am nächsten Tag sichtbar (und ein
+> fehlgeschlagener Versuch zählte wie ein erfolgreicher). Bis das behoben ist:
+> **die EXE hier herunterladen und die alte Datei ersetzen.** Der Ordner
+> `messesync-data` bleibt dabei unberührt, Ihre Daten bleiben also erhalten.
+
+**So aktualisieren Sie jetzt (manuell, drei Schritte):**
+
+1. Oben die aktuelle `MesseSync-win_x64.exe` herunterladen (Prüfsumme steht beim
+   Asset).
+2. Die App beenden und die vorhandene EXE damit ersetzen (gleicher Dateiname,
+   gleicher Ordner – die `messesync-data` daneben bleibt liegen).
+3. App starten. Im Info-Dialog steht die laufende Version.
+
+**So funktioniert es, sobald die Prüfung wieder eingeschaltet ist:**
+
 MesseSync prüft selbst, ob eine neuere Version vorliegt:
 
 - **Wann:** beim Start – höchstens einmal pro 24 Stunden – und jederzeit über
@@ -225,7 +244,7 @@ MesseSync prüft selbst, ob eine neuere Version vorliegt:
 Ein Release mit derselben Versionsnummer wie die laufende App gilt **nicht** als
 Update – ein Hinweis erscheint erst bei einer echt höheren Version.
 
-**Ablauf beim Aktualisieren (ab 0.9.5 direkt in der App):**
+**Ablauf beim Aktualisieren in der App (sobald die Prüfung wieder aktiv ist):**
 
 1. Optional vorher ein Backup anlegen (Download-Symbol → *Neues Backup*).
 2. Im Update-Dialog auf **Herunterladen** klicken – die Datei landet in
