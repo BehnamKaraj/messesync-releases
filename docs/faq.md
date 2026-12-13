@@ -88,12 +88,35 @@ Zwei Ausnahmen, beide nur auf Ihre Veranlassung:
   Rechner nicht – ohne eingerichtete KI lässt sich der Prompt stattdessen
   kopieren und die Antwort einfügen.
 
-## Warum warnt Windows beim Start („SmartScreen“)?
+## Windows warnt beim ersten Start („SmartScreen“) – was tun?
 
-Die Programmdatei ist noch nicht signiert (Code-Signing folgt). Windows zeigt
-deshalb beim ersten Start eine Warnung: **Weitere Informationen → Trotzdem
-ausführen**. Die Prüfsumme der Datei steht in den Release-Notizen, damit Sie sie
-vergleichen können.
+Die Programmdatei ist **nicht signiert** – ein Zertifikat kostet jährlich Geld,
+das Signieren ist eingeplant. Windows zeigt deshalb beim **ersten** Start einen
+Hinweis. Das ist kein Fund und kein Virus, es ist die fehlende Unterschrift.
+Zwei Klicks genügen:
+
+**1.** Im Fenster „Der Computer wurde durch Windows geschützt“ auf
+**„Weitere Informationen“** klicken.
+
+![Windows warnt beim ersten Start – Schritt 1: Weitere Informationen](img/smartscreen-1-weitere-informationen.png)
+
+**2.** Jetzt erscheint der Knopf **„Trotzdem ausführen“** – dort klicken.
+
+![Windows warnt beim ersten Start – Schritt 2: Trotzdem ausführen](img/smartscreen-2-trotzdem-ausfuehren.png)
+
+**Warum ist „Trotzdem ausführen“ nicht sofort da?** Microsoft blendet den Knopf
+absichtlich erst nach dem Aufklappen ein. Wer ihn nicht findet, sucht meist an
+der falschen Stelle – im ersten Bild gibt es ihn noch nicht.
+
+**Variante 2 – „Windows hat den Start dieser App verhindert“ (blockiert):** Hier
+fehlt der Link. Dann: **Rechtsklick auf die Datei → Eigenschaften → unten
+„Zulassen“ ankreuzen → Übernehmen**. Danach startet die EXE normal.
+
+**Prüfen statt vertrauen:** Die SHA256-Summe jeder Datei steht in den
+Release-Notizen und im Abschnitt *Integrität* der Download-Seite.
+
+**Variante 3 – es passiert gar nichts:** Meist fehlt dann die
+**WebView2-Runtime** – siehe Seite *Erste Schritte*.
 
 ## Der Import erkennt meine Spalten nicht
 

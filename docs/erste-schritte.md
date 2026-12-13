@@ -23,9 +23,12 @@
 
 ## Starten
 
-Doppelklick auf die EXE. Windows zeigt beim ersten Start eventuell den
-SmartScreen-Hinweis, weil die Datei (noch) nicht signiert ist:
-**Weitere Informationen → Trotzdem ausführen**.
+Doppelklick auf die EXE. **Windows warnt beim ersten Start** – das ist normal,
+weil die Datei (noch) nicht signiert ist: **Weitere Informationen → Trotzdem
+ausführen**. Der Knopf „Trotzdem ausführen“ erscheint **erst**, nachdem Sie
+„Weitere Informationen“ angeklickt haben.
+
+![Windows warnt beim ersten Start – nach „Weitere Informationen“ erscheint „Trotzdem ausführen“](img/smartscreen-2-trotzdem-ausfuehren.png)
 
 Beim ersten Start legt MesseSync den Ordner `messesync-data` neben der
 Programmdatei an – dort liegen alle Ihre Daten.
