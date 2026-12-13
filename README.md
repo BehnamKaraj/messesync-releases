@@ -74,7 +74,7 @@ Bildungseinrichtungen bleibt die Nutzung kostenlos. Details:
 
 | Plattform | Datei | Hinweis |
 |-----------|-------|---------|
-| **Windows 11, Windows 10 (x64)** | [`MesseSync-win_x64.exe`](../../releases/latest/download/MesseSync-win_x64.exe) | eine Datei, ca. 18 MB, keine Installation – setzt die **WebView2-Runtime** voraus (siehe *Systemanforderungen*) |
+| **Windows 11, Windows 10 (x64)** | [`MesseSync-win_x64.zip`](../../releases/latest/download/MesseSync-win_x64.zip) | ZIP mit zwei Dateien (ca. 4 MB), keine Installation – setzt die **WebView2-Runtime** voraus (siehe *Systemanforderungen*) |
 | **Alle** | [`LIZENZ.txt`](../../releases/latest/download/LIZENZ.txt) | Lizenztext zum Aufbewahren und Weitergeben – gehört laut Lizenz § 2 in jede Weitergabe |
 
 - Immer die **neueste** Version: [Latest Release](../../releases/latest)
@@ -131,10 +131,12 @@ WebView2 nicht mehr unterstützt und damit auch nicht von MesseSync.
 
 ## 🚀 Installation (Windows)
 
-1. `MesseSync-win_x64.exe` herunterladen.
+1. `MesseSync-win_x64.zip` herunterladen und **entpacken** – im ZIP liegen
+   `MesseSync-win_x64.exe` und `resources.neu`. Beide Dateien gehören zusammen in
+   denselben Ordner; die App startet nur, wenn beide da sind.
 2. In einen **beschreibbaren** Ordner legen, z. B. `Dokumente\MesseSync\` oder
    `D:\MesseSync\`.
-3. Doppelklick – die App startet ohne Setup, ohne Installation und ohne
+3. Doppelklick auf die EXE – die App startet ohne Setup, ohne Installation und ohne
    Administratorrechte.
 4. Beim ersten Start legt die App ihre Datenordner selbst an.
 
@@ -143,7 +145,8 @@ Programmordner (Arbeitsverzeichnis):
 
 ```
 MesseSync\                     ← hier liegt die EXE
-├── MesseSync-win_x64.exe
+├── MesseSync-win_x64.exe      ← Programm (ca. 2,4 MB)
+├── resources.neu              ← Oberfläche, Sprachen, 7zip (ca. 7,2 MB)
 ├── LIZENZ.txt                 ← Lizenztext (bitte mitgeben)
 ├── messesync-data\            ← Messen, Katalog, settings.json
 ├── messesync-backups\         ← ZIP-Backups
@@ -190,6 +193,7 @@ Adressbuch – ausschließlich mit **fiktiven Beispieldaten**.
 ```
 MesseSync\
 ├── MesseSync-win_x64.exe
+├── resources.neu              ← gehört dazu (aus demselben ZIP)
 ├── messesync-data\            ← aus dem Demo-ZIP entpackt
 └── messesync-backups\
 ```
@@ -208,27 +212,35 @@ Zum Ausprobieren der KI-Funktionen ist ein eigener API-Schlüssel nötig
 ## 🔄 Updates
 
 > [!IMPORTANT]
-> **Die Update-Prüfung in der App ist vorübergehend abgeschaltet (12.12.2026).**
-> Es gibt in der Kopfleiste **keinen Update-Knopf**, und die App fragt **nicht**
-> nach neuen Versionen. Grund: Die Prüfung hing an einer Tages-Bremse – eine
-> neuere Version wurde dadurch erst am nächsten Tag sichtbar (und ein
-> fehlgeschlagener Versuch zählte wie ein erfolgreicher). Bis das behoben ist:
-> **die EXE hier herunterladen und die alte Datei ersetzen.** Der Ordner
-> `messesync-data` bleibt dabei unberührt, Ihre Daten bleiben also erhalten.
+> **Seit 0.9.10 aktualisiert sich die App selbst – ohne die EXE zu ersetzen.**
+> Der Update-Knopf in der Kopfleiste ist wieder da. Er lädt nur die
+> `MesseSync-win-resources.neu` (ca. 7 MB), prüft sie gegen die SHA256-Summe aus
+> dem Release und ersetzt damit die Ressourcen-Datei neben der EXE. Die App
+> startet anschließend neu – `messesync-data` bleibt unberührt.
+>
+> **Einmalig von Hand:** Installationen bis 0.9.9 haben die Ressourcen noch **in**
+> der EXE eingebettet und können das kleine Update nicht einspielen. Dort einmal
+> das ZIP von hier laden und EXE **und** `resources.neu` in den Programmordner
+> legen – danach laufen alle weiteren Updates automatisch.
 
-**So aktualisieren Sie jetzt (manuell, drei Schritte):**
+**So aktualisieren Sie von Hand (drei Schritte):**
 
-1. Oben die aktuelle `MesseSync-win_x64.exe` herunterladen (Prüfsumme steht beim
+1. Oben das aktuelle `MesseSync-win_x64.zip` herunterladen (Prüfsumme steht beim
    Asset).
-2. Die App beenden und die vorhandene EXE damit ersetzen (gleicher Dateiname,
-   gleicher Ordner – die `messesync-data` daneben bleibt liegen).
+2. Die App beenden und **beide** Dateien in den Programmordner legen –
+   `MesseSync-win_x64.exe` und `resources.neu` ersetzen die alten.
 3. App starten. Im Info-Dialog steht die laufende Version.
+
+**Nur die Ressourcen erneuern** (wenn die EXE schon aktuell ist, z. B. nach einem
+abgebrochenen Download): [`MesseSync-win-resources.neu`](../../releases/latest/download/MesseSync-win-resources.neu)
+herunterladen, die App beenden, die Datei als `resources.neu` neben die EXE legen
+(die alte überschreiben) und die App neu starten.
 
 **So funktioniert es, sobald die Prüfung wieder eingeschaltet ist:**
 
 MesseSync prüft selbst, ob eine neuere Version vorliegt:
 
-- **Wann:** beim Start – höchstens einmal pro 24 Stunden – und jederzeit über
+- **Wann:** beim Start – höchstens einmal pro 6 Stunden – und jederzeit über
   den **Update-Button** (Download-Symbol) in der Kopfleiste.
 - **Wie:** ein einzelner HTTPS-Aufruf an die GitHub-API dieses Repositories
   (`releases/latest`), ohne Anmeldung und ohne Token, mit 8 Sekunden Deadline.
@@ -271,10 +283,12 @@ Jedes Release-Asset hat bei GitHub einen **SHA256-Digest** (`sha256:…`), sicht
 auf der Release-Seite. Prüfen in PowerShell:
 
 ```powershell
-Get-FileHash .\MesseSync-win_x64.exe -Algorithm SHA256
+Get-FileHash .\MesseSync-win_x64.zip -Algorithm SHA256
 ```
 
-Der ausgegebene Hash muss mit dem Digest des Assets übereinstimmen.
+Der ausgegebene Hash muss mit dem Digest des Assets übereinstimmen. Die
+`MesseSync-win-resources.neu` (Update-Paket der App) hat einen **eigenen** Digest –
+er wird beim In-App-Update automatisch geprüft.
 
 ---
 
@@ -388,20 +402,24 @@ catalog – including printing and Excel export.
 > added and may change, and data formats may change between versions. If you
 > already use it with real trade fairs, **back up regularly** (backup as ZIP).
 
-**Download:** [`MesseSync-win_x64.exe`](../../releases/latest/download/MesseSync-win_x64.exe)
-– Windows 10/11 (x64), a single portable file, no installer, no admin rights.
+**Download:** [`MesseSync-win_x64.zip`](../../releases/latest/download/MesseSync-win_x64.zip)
+– Windows 10/11 (x64), portable, no installer, no admin rights. The ZIP contains
+two files that belong together: `MesseSync-win_x64.exe` (the program, ~2.4 MB)
+and `resources.neu` (UI, languages, 7zip, ~7.2 MB).
 
 **Requires the Microsoft Edge WebView2 Runtime.** It is included in Windows 11; on
 Windows 10 it is usually present through Edge but *not guaranteed* (LTSC or
 Server images, machines without Edge). See *Systemanforderungen* for the
 one-line PowerShell check and the official Microsoft installer links.
 
-Put the EXE into a writable folder (e.g. `Documents\MesseSync\`) and start it.
-The app creates its data folders next to the EXE:
+Put the EXE **and** `resources.neu` into a writable folder (e.g.
+`Documents\MesseSync\`) and start the EXE. The app creates its data folders next
+to the program:
 
 ```
 MesseSync\
-├── MesseSync-win_x64.exe
+├── MesseSync-win_x64.exe  ← program (~2.4 MB)
+├── resources.neu          ← UI, languages, 7zip (~7.2 MB)
 ├── LIZENZ.txt             ← licence text (please keep and pass it on)
 ├── messesync-data\        ← events, catalog, settings.json
 ├── messesync-backups\     ← ZIP backups
@@ -412,20 +430,25 @@ Every release also ships `LIZENZ.txt`, the plain-text version of the project's
 `LICENSE` – section 2 allows passing the pre-release on only unchanged and
 together with that licence text.
 
-**Updating:** from 0.9.5 the app updates itself – the update dialog downloads the
-new EXE into `messesync-updates\`, verifies it against the release's `sha256`
-digest and swaps it after **Restart now** (the previous EXE is kept as a rollback
-copy). If the folder is not writable, the release has no checksum or the app runs
-as a development build, use **Download in browser**, then close MesseSync,
-replace the old EXE and start the new one – the data folders stay untouched.
-Installations **up to 0.9.4** must switch manually once.
+**Updating:** from 0.9.10 the app updates itself without touching the EXE – the
+update dialog downloads the release's `MesseSync-win-resources.neu` (~7 MB) into
+`messesync-updates\`, verifies it against the release's `sha256` digest, replaces
+`resources.neu` (the previous one is kept as `resources.neu.bak` for rollback) and
+restarts via `restartProcess()`. If the folder is not writable, the release has no
+checksum or the app runs as a development build, use **Download in browser**,
+then close MesseSync, replace the files and start the new EXE – the data folders
+stay untouched.
+Installations **up to 0.9.9** embed their resources in the EXE and must switch to
+the two-file layout manually **once** (download the ZIP, replace EXE and
+`resources.neu`); afterwards they receive the small updates automatically.
 This repository is the official update channel: the app checks
-`releases/latest` at most once per day (it can be disabled with
+`releases/latest` at most once per 6 hours (it can be disabled with
 `"updateCheckEnabled": false` in `messesync-data\settings.json`) and only
 highlights the header's update button when a genuinely newer version exists.
 
 Every release asset ships with a `sha256` digest; verify it with
-`Get-FileHash .\MesseSync-win_x64.exe -Algorithm SHA256`.
+`Get-FileHash .\MesseSync-win_x64.zip -Algorithm SHA256` (the update payload
+`MesseSync-win-resources.neu` has its own digest, checked by the app itself).
 
 **Licence:** proprietary software, all rights reserved. The current `0.9.x`
 pre-release is free to use – including in companies – for testing, evaluation
