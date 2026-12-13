@@ -63,7 +63,7 @@ praktisch bedeutet, steht in der Tabelle direkt darunter.
 
 ### Was schon trägt – und was sich noch bewegt
 
-**Stand: Version 0.9.9 (Dezember 2026)**
+**Stand: Version 0.9.10 (Dezember 2026)**
 
 | Bereich | Stand |
 | --- | --- |
@@ -73,7 +73,8 @@ praktisch bedeutet, steht in der Tabelle direkt darunter.
 | **KI-Assistent** | **arbeitet:** Nachfass-Mails an Leads und an den Veranstalter, Vorwort, Staffguide-Entwurf, Prompt-Bibliothek, „Messen finden“ – auch **ohne** Schlüssel nutzbar (Prompt zum Kopieren) |
 | **Server-Ablage** *(0.9.8, erweitert in 0.9.9)* | Messen **und** Stammdaten (Adressliste, Produktkatalog, Jahresbudgets) auf den **eigenen Server** spiegeln – mit Versionen, Abgleich über den Dateiinhalt, „Vom Server (n)“ und einer Leiste direkt in Adressbuch, Budget und Katalog. Voraussetzung: ein Ordner als **Netzlaufwerk mit Schreibrecht** |
 | **Oberfläche** | seit 0.9.8 einheitlich: gleiche Dialoggrößen, Darstellung 85 / 100 / 115 %, Fenster ab 1100 × 700, Dark Mode – Feinschliff läuft an vier Stellen |
-| **Sicherung, Import/Export, In-App-Update** | funktionieren – **vor jedem Versionswechsel sichern** |
+| **In-App-Update** *(neu in 0.9.10)* | **läuft:** der Knopf in der Kopfleiste meldet neue Versionen (Prüfung bei jedem Öffnen, höchstens alle 6 Stunden), lädt **ca. 7 MB** (`resources.neu`), prüft die **SHA256-Prüfsumme** und startet nach dem Austausch neu – die EXE wird dabei **nicht** angefasst. Installationen **bis 0.9.9** einmalig von Hand (siehe oben) |
+| **Sicherung, Import/Export** | funktionieren – **vor jedem Versionswechsel sichern** |
 
 Das ist bewusst kein Kleingedrucktes: Die App ersetzt weder ERP noch
 Buchhaltung. Sie nimmt Ihnen die Zettelwirtschaft rund um die Messe ab – und
@@ -124,10 +125,10 @@ Bildungseinrichtungen bleibt die Nutzung kostenlos. Details:
 | **Betriebssystem** | Windows 11 oder Windows 10 (x64) |
 | **WebView2-Runtime** | **erforderlich** – darin läuft die Oberfläche |
 | **Rechte** | keine Administratorrechte, nur ein **beschreibbarer** Ordner |
-| **Platz** | ca. 20 MB (EXE und Daten); mit eigenem Produktkatalog entsprechend mehr |
+| **Platz** | ca. 10 MB Programm (EXE + `resources.neu`) plus Daten; mit eigenem Produktkatalog entsprechend mehr |
 
 MesseSync bringt **kein eigenes Chromium** mit – das ist der Grund, warum die App
-18 MB statt 100+ MB groß ist. Die Oberfläche läuft in der
+unter 10 MB statt 100+ MB groß ist. Die Oberfläche läuft in der
 **Microsoft Edge WebView2**-Komponente des Systems:
 
 - **Windows 11:** ist bereits enthalten – nichts zu tun.
