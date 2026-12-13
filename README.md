@@ -46,6 +46,25 @@
 > ausschließlich hier führen. Rückmeldungen sind genau dafür willkommen – sie
 > entscheiden mit, was bis Version 1.0 noch gebaut wird.
 
+> [!TIP]
+> **🛡️ Windows warnt beim ersten Start? Das ist normal – zwei Klicks weiter.**
+>
+> MesseSync ist eine junge Anwendung und **(noch) nicht mit einem kostenpflichtigen
+> Zertifikat signiert**. Deshalb zeigt Windows beim **ersten** Start einen Hinweis.
+> Es ist dieselbe Datei, die Sie hier herunterladen – prüfbar über die
+> **SHA256-Summe** (Abschnitt *Integrität*).
+>
+> **1.** Im Hinweisfenster auf **„Weitere Informationen“** klicken.
+> **2.** Jetzt erscheint der Knopf **„Trotzdem ausführen“** – darauf klicken.
+> Fertig: ab dem zweiten Start kommt die Frage nicht wieder.
+>
+> *Wichtig:* „Trotzdem ausführen“ ist **erst nach Schritt 1** sichtbar. Vorher gibt
+> es nur „Nicht ausführen“ – das verunsichert viele, deshalb steht es hier.
+
+| 1 · „Weitere Informationen“ | 2 · „Trotzdem ausführen“ |
+| --- | --- |
+| ![Windows warnt beim ersten Start – Schritt 1: Weitere Informationen](smartscreen-1-weitere-informationen.png) | ![Windows warnt beim ersten Start – Schritt 2: Trotzdem ausführen](smartscreen-2-trotzdem-ausfuehren.png) |
+
 **MesseSync** ist eine leichtgewichtige Desktop-Anwendung zur Verwaltung von
 Messebeteiligungen: Messen, Kosten, Personal, Exponate, Adressbuch und
 Produktkatalog – inklusive Druck- und Excel-Export. Dazu kommen **Leads mit
@@ -63,7 +82,7 @@ praktisch bedeutet, steht in der Tabelle direkt darunter.
 
 ### Was schon trägt – und was sich noch bewegt
 
-**Stand: Version 0.9.10 (Dezember 2026)**
+**Stand: Version 0.9.11 (Dezember 2026)**
 
 | Bereich | Stand |
 | --- | --- |
@@ -75,6 +94,7 @@ praktisch bedeutet, steht in der Tabelle direkt darunter.
 | **Oberfläche** | seit 0.9.8 einheitlich: gleiche Dialoggrößen, Darstellung 85 / 100 / 115 %, Fenster ab 1100 × 700, Dark Mode – Feinschliff läuft an vier Stellen |
 | **In-App-Update** *(neu in 0.9.10)* | **läuft:** der Knopf in der Kopfleiste meldet neue Versionen (Prüfung bei jedem Öffnen, höchstens alle 6 Stunden), lädt **ca. 7 MB** (`resources.neu`), prüft die **SHA256-Prüfsumme** und startet nach dem Austausch neu – die EXE wird dabei **nicht** angefasst. Installationen **bis 0.9.9** einmalig von Hand (siehe oben) |
 | **Sicherung, Import/Export** | funktionieren – **vor jedem Versionswechsel sichern** |
+| **Bedienung** *(neu in 0.9.11)* | **ruhiger:** Erfolgsmeldungen erscheinen als kurze Einblendung (kein Wegklicken), Löschen lässt sich **5 Sekunden zurücknehmen** („Rückgängig") statt vorher nachzufragen, **Leads sind im PDF**, der Status „bestätigt/abgesagt" bleibt zuverlässig gespeichert |
 
 Das ist bewusst kein Kleingedrucktes: Die App ersetzt weder ERP noch
 Buchhaltung. Sie nimmt Ihnen die Zettelwirtschaft rund um die Messe ab – und
@@ -202,11 +222,10 @@ Aktualisieren wird nur die EXE ersetzt – diese Ordner bleiben unberührt.
 > älter** installiert hat, muss **einmal** manuell wechseln – diese Versionen
 > kennen den In-App-Download noch nicht.
 
-> **SmartScreen-Hinweis:** Der Build ist nicht mit einem kostenpflichtigen
-> Zertifikat signiert. Windows zeigt beim ersten Start eventuell „Windows hat
-> den Start dieser App verhindert“ → **Weitere Informationen** →
-> **Trotzdem ausführen**. Die Datei lässt sich vorher per SHA256 prüfen
-> (siehe *Integrität*).
+> **Windows warnt beim ersten Start:** Der Build ist nicht mit einem
+> kostenpflichtigen Zertifikat signiert. Im Hinweisfenster **Weitere
+> Informationen → Trotzdem ausführen** – beide Bildschirme stehen im Kasten
+> ganz oben. Die Datei lässt sich vorher per SHA256 prüfen (siehe *Integrität*).
 
 ---
 
@@ -399,9 +418,14 @@ was als Nächstes gebaut wird.
 - **Am schnellsten:** [`MesseSync-Demo-Daten.zip`](../../releases/latest/download/MesseSync-Demo-Daten.zip)
   neben die EXE entpacken, mit erfundenen Messen ausprobieren – und dann schreiben,
   was gefehlt hat. Ohne Anmeldung, ohne dass Daten irgendwohin gehen.
-- **Fehler melden:** [Issue anlegen](https://github.com/BehnamKaraj/messesync-releases/issues).
-  Hilfreich sind die **Version** aus dem Info-Dialog (❓-Knopf), das Betriebssystem
-  und ein Satz dazu, was Sie gerade getan haben.
+- **Fragen und Ideen:** [Diskussionen](https://github.com/BehnamKaraj/messesync-releases/discussions).
+  In **„Fragen & Hilfe“** gehört alles, was mit „wie mache ich …“ beginnt – eine passende
+  Antwort lässt sich als **beste Antwort** markieren. In **„Ideen & Wünsche“** fehlende
+  Funktionen, einen Vorschlag pro Thema, damit man dafür stimmen kann. Bitte **keine**
+  Kunden-, Kontakt- oder Zugangsdaten posten – der Bereich ist öffentlich.
+- **Fehler melden:** ebenfalls als Diskussion in **„Fragen & Hilfe“**. Hilfreich sind die
+  **Version** aus dem Info-Dialog (❓-Knopf), das Betriebssystem und ein Satz dazu, was Sie
+  gerade getan haben.
 - **Protokoll mitschicken:** In der App unter **Einstellungen → Protokoll &
   Diagnose → „Protokoll speichern …“**. Die Datei bleibt auf Ihrem Rechner – Sie
   entscheiden, ob Sie sie anhängen.
@@ -441,6 +465,11 @@ catalog – including printing and Excel export.
 – Windows 10/11 (x64), portable, no installer, no admin rights. The ZIP contains
 two files that belong together: `MesseSync-win_x64.exe` (the program, ~2.4 MB)
 and `resources.neu` (UI, languages, 7zip, ~7.2 MB).
+
+> **Windows warns on first start – that is normal.** The build is not signed with
+> a paid certificate. Click **More info**, then **Run anyway**; both screens are
+> shown at the top of this page. (The "Run anyway" button appears **only after**
+> clicking "More info".) The file can be verified by its SHA256 sum.
 
 **Requires the Microsoft Edge WebView2 Runtime.** It is included in Windows 11; on
 Windows 10 it is usually present through Edge but *not guaranteed* (LTSC or
