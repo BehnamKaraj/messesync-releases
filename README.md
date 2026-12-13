@@ -2,6 +2,40 @@
 
 ![MesseSync](logo_messesync.png)
 
+> [!IMPORTANT]
+> **➡️ Die eine Datei, die Sie brauchen: `MesseSync-win_x64.zip`**
+>
+> Im ZIP liegen **zwei** Dateien: **`MesseSync-win_x64.exe`** (das Programm) und
+> **`resources.neu`** (Oberfläche, Sprachen, 7zip). **Beide** gehören in
+> **denselben** Ordner – die App startet nur, wenn beide da sind.
+>
+> **⛔ `MesseSync-win-resources.neu` bitte NICHT von Hand herunterladen**
+>
+> Das ist das **Update-Paket der App**. Die lädt es selbst über den Knopf in der
+> Kopfleiste und prüft dabei die Prüfsumme. Von Hand geladen passiert damit
+> **nichts**: die Datei lässt sich weder öffnen noch starten – sie ist kein
+> Programm. (Nur die App kann sie verarbeiten.)
+>
+> **🔁 Sie haben MesseSync schon (Version bis 0.9.9)? Dann einmal von Hand umstellen**
+>
+> Bis 0.9.9 steckten die Ressourcen **in** der EXE – deshalb kann sich eine solche
+> Installation nicht selbst auf den neuen Weg bringen. Das ist einmalig nötig,
+> danach läuft es automatisch:
+>
+> 1. **`MesseSync-win_x64.zip`** herunterladen.
+> 2. **App schließen.**
+> 3. **Beide** Dateien aus dem ZIP in den Programmordner legen – die alte
+>    `MesseSync-win_x64.exe` **und** die neue `resources.neu` (die alte EXE
+>    überschreiben, `LIZENZ.txt` daneben liegen lassen).
+> 4. **App starten** – im Info-Dialog muss die neue Version stehen.
+>
+> **Ihre Daten bleiben:** der Ordner **`messesync-data`** wird dabei **nicht**
+> angefasst (Messen, Adressen, Katalog, Einstellungen). Trotzdem gilt: vor jedem
+> Versionswechsel **sichern**.
+>
+> **Ab dann:** Die App meldet sich selbst, wenn eine neue Version da ist (Knopf
+> wird blau), lädt nur noch **ca. 7 MB** und startet nach dem Austausch neu.
+
 > [!WARNING]
 > **Vorabversion – MesseSync befindet sich in aktiver Entwicklung.**
 > Die hier angebotenen Versionen sind Entwicklungsstände (`0.9.x`), **keine
