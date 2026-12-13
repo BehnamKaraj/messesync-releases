@@ -17,15 +17,22 @@ Firmen-IT ist.
 
 ## Wie aktualisiere ich MesseSync?
 
-**Derzeit manuell.** Die Update-Prüfung in der App ist **vorübergehend abgeschaltet**
-(12.12.2026): Es gibt keinen Update-Knopf, und die App fragt nicht nach neuen Versionen. Grund:
-Die Prüfung hing an einer Tages-Bremse, dadurch wurde eine neue Version erst am nächsten Tag
-sichtbar (und ein fehlgeschlagener Versuch zählte wie ein erfolgreicher).
+**Seit 0.9.10 über den Knopf in der App.** Ist eine neuere Version da, färbt sich der
+Update-Knopf (Download-Symbol) in der Kopfleiste blau. Ein Klick öffnet den Dialog:
+Die App lädt die `MesseSync-win-resources.neu` (ca. 7 MB), prüft sie gegen die
+SHA256-Summe aus dem Release, ersetzt die Ressourcen-Datei neben der EXE und startet
+neu. Die alte Datei bleibt als `resources.neu.bak` für einen Rückweg liegen; der
+Datenordner `messesync-data` wird nicht angefasst – **vorher sichern** schadet trotzdem nie.
 
-So geht es jetzt: die neue `MesseSync-win_x64.exe` von der
-[Download-Seite](https://github.com/BehnamKaraj/messesync-releases/releases/latest) laden, die
-App beenden, die alte Datei ersetzen, App starten. Der Datenordner `messesync-data` bleibt
-unberührt – **vorher sichern** schadet trotzdem nie.
+**Einmalig von Hand** (Installationen bis 0.9.9, deren Ressourcen noch in der EXE
+stecken): das ZIP von der
+[Download-Seite](https://github.com/BehnamKaraj/messesync-releases/releases/latest) laden,
+die App beenden, `MesseSync-win_x64.exe` **und** `resources.neu` in den Programmordner
+legen und die App neu starten. Danach kommen alle weiteren Updates automatisch.
+
+Die Prüfung läuft beim Start höchstens alle 6 Stunden (abschaltbar über
+`"updateCheckEnabled": false` in `messesync-data\settings.json`). Ein fehlgeschlagener
+Versuch blockiert die nächste Prüfung nicht mehr.
 
 Sobald die Prüfung wieder eingeschaltet ist, erscheint bei einer neuen Version ein blauer Knopf
 in der Kopfleiste: darüber lässt sich das Update in der App herunterladen, prüfen und nach einem

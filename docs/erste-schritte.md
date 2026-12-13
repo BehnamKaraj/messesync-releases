@@ -11,9 +11,10 @@
 ## Herunterladen und ablegen
 
 1. Die [Release-Seite](https://github.com/BehnamKaraj/messesync-releases/releases/latest)
-   öffnen und `MesseSync-win_x64.exe` herunterladen.
-2. Die Datei in einen **eigenen Ordner** verschieben – zum Beispiel
-   `Dokumente\MesseSync\MesseSync-win_x64.exe`.
+   öffnen und `MesseSync-win_x64.zip` herunterladen.
+2. Das ZIP in einen **eigenen Ordner** entpacken – zum Beispiel
+   `Dokumente\MesseSync\`. Darin liegen zwei Dateien, die zusammengehören:
+   `MesseSync-win_x64.exe` (Programm) und `resources.neu` (Oberfläche, Sprachen).
 3. Optional die Demo-Daten daneben entpacken (siehe unten).
 
 > **Bitte nicht nach `C:\Program Files`.** Dort dürfen nur Administratoren
@@ -66,20 +67,21 @@ darüber und rechts oben Gesamtsumme und Jahresbudget.*
 ## Aktualisieren
 
 > [!IMPORTANT]
-> **Die Update-Prüfung in der App ist vorübergehend abgeschaltet (12.12.2026).**
-> In der Kopfleiste gibt es **keinen Update-Knopf** und keine automatische
-> Prüfung. Grund: Die Prüfung hing an einer Tages-Bremse – eine neue Version
-> wurde dadurch erst am nächsten Tag sichtbar.
+> **Seit 0.9.10 aktualisiert sich die App selbst.** Der Update-Knopf in der
+> Kopfleiste ist wieder da: Er lädt nur die `resources.neu` (ca. 7 MB), prüft die
+> Prüfsumme und startet nach dem Austausch neu. Der Datenordner `messesync-data`
+> bleibt unberührt.
 >
-> **So aktualisieren Sie jetzt:** neue `MesseSync-win_x64.exe` von der
+> **Einmalig von Hand:** Versionen bis 0.9.9 tragen ihre Ressourcen noch in der EXE
+> und können das kleine Update nicht einspielen. Dort einmal das ZIP von der
 > [Download-Seite](https://github.com/BehnamKaraj/messesync-releases/releases/latest)
-> laden, die App beenden und die alte Datei ersetzen. Der Datenordner
-> `messesync-data` bleibt unberührt.
+> laden, die App beenden und **beide** Dateien (`MesseSync-win_x64.exe` und
+> `resources.neu`) in den Programmordner legen – danach läuft es automatisch.
 
 ![Update-Dialog mit verfügbarer Version und Neuerungen](img/update.png)
 
-*Der Update-Dialog (sobald die Prüfung wieder eingeschaltet ist): neue Version, Neuerungen
-und die Datei, die geladen wird.*
+*Der Update-Dialog: neue Version, Neuerungen und die Datei, die geladen wird
+(`MesseSync-win-resources.neu`).*
 
 Wenn die Prüfung wieder an ist, erscheint bei einer neuen Version in der Kopfleiste ein blauer
 Update-Knopf. Ein Klick öffnet den Update-Dialog:
