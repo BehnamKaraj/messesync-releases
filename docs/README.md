@@ -41,13 +41,18 @@ zählt (kopieren genügt).
 
 **Was das für Rückmeldungen bedeutet:** Fehlt eine Funktion oder hakt ein Ablauf,
 ist das in dieser Phase erwartbar. Melden Sie es – Rückmeldungen entscheiden mit,
-was bis Version 1.0 gebaut wird.
+was bis Version 1.0 gebaut wird. Dafür gibt es die
+[Diskussionen](https://github.com/BehnamKaraj/messesync-releases/discussions):
+**„Fragen & Hilfe"** für alles, was mit „wie mache ich …" beginnt,
+**„Ideen & Wünsche"** für fehlende Funktionen. Der Bereich ist öffentlich – bitte
+**keine** Kunden-, Kontakt- oder Zugangsdaten posten.
 
 ## Wo fange ich an?
 
 | Ich möchte … | Seite |
 | --- | --- |
 | MesseSync zum ersten Mal starten | [Erste Schritte](erste-schritte.md) |
+| eine Frage stellen oder eine Idee melden | [Diskussionen](https://github.com/BehnamKaraj/messesync-releases/discussions) |
 | wissen, was die vier Tabs im Messe-Dialog machen | [Der Messe-Dialog](messe-dialog.md) |
 | Budget und Kosten planen | [Budget & Kosten](budget.md) |
 | Personal und Exponate pflegen | [Personal & Exponate](personal-exponate.md) |
