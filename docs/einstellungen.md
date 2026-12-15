@@ -14,7 +14,7 @@ E-Mail-Versand.*
 | **Darstellung** | Größe der Oberfläche: Kompakt (85 %), Normal, Groß, automatisch |
 | **E-Mail-Versand (SMTP)** | nötig für „Messe senden“ und „E-Mail an Team“; mit Test-E-Mail prüfbar |
 | **Protokoll & Diagnose** | schreibt ein Protokoll für die Fehlersuche und speichert es als Datei |
-| **Server-Ablage** | optional: einen Ordner auf dem eigenen Server als Sicherung nutzen – nur als **Netzlaufwerk mit Laufwerksbuchstaben** und Schreibrecht, siehe [Server-Ablage](server-ablage.md) |
+| **Firmenordner** | optional: einen Ordner auf dem eigenen Server als Sicherung nutzen – nur als **Netzlaufwerk mit Laufwerksbuchstaben** und Schreibrecht, siehe [Firmenordner](server-ablage.md) |
 
 ## Anzeigeeinstellungen
 
@@ -54,9 +54,9 @@ des Messe-Dialogs auf zwei Reihen um, ebenso die Einstellungen und die Werkzeugl
 ## Dialoggrößen
 
 Dialoge, die nicht das ganze Fenster brauchen (Backup, Info, Anzeigeeinstellungen,
-Update, Messe senden, E-Mail-Entwurf, Staffguide-Messeangaben, Server-Ablage,
-Beleg-Vorschau), haben **eine gemeinsame Größe**: 860 Pixel breit und mindestens 60 %
-der Fensterhöhe. Kleine Bestätigungen bleiben schmal (520 Pixel).
+Update, Messe senden, E-Mail-Entwurf, Firmenordner, Beleg-Vorschau), haben **eine
+gemeinsame Größe**: 1000 Pixel breit und mindestens 60 % der Fensterhöhe. Kleine
+Bestätigungen bleiben schmal (520 Pixel).
 
 **Die PDF-Druckvorschau ist die Ausnahme:** Sie öffnet **so groß wie die
 Arbeitsflächen** – also praktisch im ganzen Fenster, mit demselben Abstand zum Rand und

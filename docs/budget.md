@@ -6,9 +6,9 @@ Kostenpositionen der Messe – Plan und Ist stehen dadurch immer nebeneinander.
 
 ## Jahresbudget
 
-![Jahresbudget 2027 mit Ablage-Leiste, Dach-Budget, Puffer und Tabelle je Messe](img/budget.png)
+![Jahresbudget 2027 mit Firmenordner-Leiste, Dach-Budget, Puffer und Tabelle je Messe](img/budget.png)
 
-*Das Jahresbudget: oben die Ablage-Leiste mit dem Serverstand (hier amber „Server-Version 2 ·
+*Das Jahresbudget: oben die Firmenordner-Leiste mit dem Serverstand (hier amber „Server-Version 2 ·
 bei dir Version 1 – der Server ist weiter"), darunter Dach-Budget mit Puffer, verplant,
 Ist-Kosten, frei und Auslastung – darunter jede Messe des Jahres.*
 
@@ -19,10 +19,10 @@ Ist-Kosten, frei und Auslastung – darunter jede Messe des Jahres.*
 - Ein Klick auf eine Zeile öffnet den **Budgetplan dieser Messe**; abgesagte
   Messen stehen als „nicht geplant“ darin
 
-Ist die **Server-Ablage** eingeschaltet, steht über dem Jahresbudget dieselbe
+Ist der **Firmenordner** eingeschaltet, steht über dem Jahresbudget dieselbe
 Leiste wie im Adressbuch: Serverstand, **Auf dem Server sichern**, **Vom Server
 holen** – damit liegen die Jahresbudgets auf mehreren Rechnern gleich. Nach dem
-Holen rechnet der Dialog sofort neu. Siehe [Server-Ablage](server-ablage.md).
+Holen rechnet der Dialog sofort neu. Siehe [Firmenordner](server-ablage.md).
 
 ## Budgetplan je Messe
 

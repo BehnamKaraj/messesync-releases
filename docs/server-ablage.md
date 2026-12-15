@@ -1,17 +1,17 @@
-# Server-Ablage
+# Firmenordner
 
-MesseSync arbeitet **immer lokal** – ohne Server, ohne Internet, ohne Cloud. Die
-Server-Ablage ist die optionale Zugabe: eine Messe lässt sich auf Wunsch in einen
+MesseSync arbeitet **immer lokal** – ohne Server, ohne Internet, ohne Cloud. Der
+Firmenordner ist die optionale Zugabe: eine Messe lässt sich auf Wunsch in einen
 Ordner auf dem Firmen-Server spiegeln, mit Versionsstand. Nichts passiert dabei
 von selbst, und nichts verlässt den Rechner ungefragt.
 
-!> **Das brauchen Sie – sonst gibt es keine Server-Ablage:** einen Ordner auf
+!> **Das brauchen Sie – sonst gibt es keinen Firmenordner:** einen Ordner auf
 !> einer **Windows-Freigabe (SMB)**, verbunden als **Netzlaufwerk mit
 !> Laufwerksbuchstaben** und **Lese- und Schreibrecht**. In MesseSync steht am Ende
-!> dieser Laufwerksbuchstabe. Kein Laufwerksbuchstabe, kein Schreibrecht – keine
-!> Ablage.
+!> dieser Laufwerksbuchstabe. Kein Laufwerksbuchstabe, kein Schreibrecht – kein
+!> Firmenordner.
 
-| Was die Ablage **ist** | Was sie **nicht** ist |
+| Was der Firmenordner **ist** | Was er **nicht** ist |
 | --- | --- |
 | eine Sicherung auf dem eigenen Server | keine Cloud, kein Dienst eines Drittanbieters |
 | ein Versionsarchiv (die letzten fünf Stände) | kein gemeinsames Bearbeiten derselben Messe |
@@ -42,10 +42,10 @@ Der Laufwerksbuchstabe darf auf jedem Rechner anders heißen – der Speicherort
 | OneDrive, SharePoint, Dropbox, Google Drive | Das sind Sync-Ordner: Bei Konflikten ersetzt der Dienst Dateien und sperrt sie zwischendurch – MesseSync würde gegen einen halbfertigen Stand sichern |
 | WebDAV, FTP, SFTP | MesseSync spricht nur Ordner an, die Windows als Laufwerk zeigt |
 | NAS-Apps (Synology Drive, Qsync …) | Sie synchronisieren, statt einen Ordner bereitzustellen – siehe erste Zeile |
-| USB-Stick oder E-Mail als „Ablage“ | Ein Stick ist kein Server: Zwei Rechner sehen nie denselben Stand |
+| USB-Stick oder E-Mail als „Firmenordner“ | Ein Stick ist kein Server: Zwei Rechner sehen nie denselben Stand |
 
-> **Ein Satz zum Merken:** Ein Netzlaufwerk mit Schreibrecht **ist** die Ablage.
-> Alles andere ist keine.
+> **Ein Satz zum Merken:** Ein Netzlaufwerk mit Schreibrecht **ist** der Firmenordner.
+> Alles andere ist keiner.
 
 ## Einrichten
 
@@ -59,10 +59,10 @@ Der Laufwerksbuchstabe darf auf jedem Rechner anders heißen – der Speicherort
    Häkchen bei „Verbindung bei Anmeldung wiederherstellen“.
    Meldet Windows „Zugriff verweigert“: *Verbindung mit anderen
    Anmeldeinformationen herstellen* und die Zugangsdaten der Freigabe eintragen.
-3. **In MesseSync eintragen** – *Einstellungen → Server-Ablage*: Schalter
-   **Server-Ablage verwenden** einschalten, **Speicherort** über **Ordner
+3. **In MesseSync eintragen** – *Einstellungen → Firmenordner*: Schalter
+   **Firmenordner verwenden** einschalten, **Speicherort** über **Ordner
    wählen …** auf das Laufwerk zeigen lassen (z. B. `M:\MesseSync`), **Ihr Name für
-   die Ablage** eintragen, dann **Verbindung testen** – es muss **beschreibbar**
+   den Firmenordner** eintragen, dann **Verbindung testen** – es muss **beschreibbar**
    melden.
 
 ### Für die IT
@@ -76,7 +76,7 @@ Der Laufwerksbuchstabe darf auf jedem Rechner anders heißen – der Speicherort
   zwei Rechner überschreiben sich.
 - **SMB2/3 genügt**, SMB1 wird nicht gebraucht. DFS-Namen funktionieren, solange
   Windows sie als Laufwerk verbindet.
-- **Kein Dienst, keine Sperrdatei:** Die Ablage ist ein Ordner mit Dateien. Ein
+- **Kein Dienst, keine Sperrdatei:** Der Firmenordner ist ein Ordner mit Dateien. Ein
   Virenscanner, der neue Dateien kurz blockiert, kann eine Sicherung scheitern
   lassen – MesseSync meldet das, statt still weiterzulaufen.
 
@@ -84,14 +84,14 @@ Der Test schreibt eine kleine Probe und löscht sie sofort wieder. Ist der Ordne
 nicht erreichbar, antwortet MesseSync nach wenigen Sekunden – das Fenster bleibt
 bedienbar.
 
-> **Tipp:** Ist der Schalter **Server-Ablage verwenden** aus, bleibt die Ablage
-> überall unsichtbar: kein Knopf „Server-Ablage …“ am Messedatensatz, kein
+> **Tipp:** Ist der Schalter **Firmenordner verwenden** aus, bleibt der Firmenordner
+> überall unsichtbar: kein Knopf „Firmenordner …“ am Messedatensatz, kein
 > „Vom Server (n)“ über der Tabelle und keine Leiste in Adressbuch, Jahresbudget
 > und Produktkatalog. Eine gespeicherte Adresse allein schaltet nichts frei.
 
 ## Im Büro, unterwegs, mit VPN
 
-Die Ablage liegt im **Firmennetz**. Daraus folgen drei Zustände – und die Leiste
+Der Firmenordner liegt im **Firmennetz**. Daraus folgen drei Zustände – und die Leiste
 sagt, welcher gerade gilt:
 
 | Zustand | Was die Leiste zeigt | Was Sie tun können |
@@ -104,7 +104,7 @@ sagt, welcher gerade gilt:
 Holen sind gesperrt; es wird nichts gelöscht und nichts überschrieben.
 
 > **Falle beim Anmelden:** Windows verbindet Laufwerke beim Anmelden. Steht das
-> VPN da noch nicht, fehlt das Laufwerk (rotes Kreuz) – die Ablage ist dann „nicht
+> VPN da noch nicht, fehlt das Laufwerk (rotes Kreuz) – der Firmenordner ist dann „nicht
 > erreichbar“, obwohl alles richtig eingerichtet ist. Zwei Auswege: das Laufwerk
 > **nicht** automatisch verbinden, sondern nach dem VPN per Verknüpfung oder
 > Skript – oder ein **Always-On-VPN**, das vor der Anmeldung steht. Das klärt die
@@ -112,11 +112,11 @@ Holen sind gesperrt; es wird nichts gelöscht und nichts überschrieben.
 
 ## Sichern
 
-Messe öffnen → Tab **Messe** → Spalte **Messedaten** → **Server-Ablage …** →
+Messe öffnen → Tab **Messe** → Spalte **Messedaten** → **Firmenordner …** →
 **Jetzt sichern**.
 
 Gesichert wird der **komplette Messe-Ordner**: Stammdaten, Kosten, Personal,
-Exponate, Checkliste, Reise & Spesen, Leads, Staffguide, Dokumente, Pläne,
+Ausstellungsstücke, Checkliste, Reise & Spesen, Messekontakte, Team-Infoblatt, Dokumente, Pläne,
 Belege und Bilder. Der vorherige Serverstand wird dabei **nicht überschrieben,
 sondern als Version abgelegt**.
 
@@ -151,11 +151,11 @@ nach einer lokalen Sicherung.
 ## Messen vom Server holen
 
 Über der Tabelle sitzt der Knopf **Vom Server (n)**. Die Zahl nennt die Messen, die
-auf der Ablage liegen und hier fehlen (oder älter sind als der Server). Ohne
-Ablage, ohne erreichbaren Ordner oder bei abgeschalteter Liste bleibt der Knopf
+im Firmenordner liegen und hier fehlen (oder älter sind als der Server). Ohne
+Firmenordner, ohne erreichbaren Ordner oder bei abgeschalteter Liste bleibt der Knopf
 aus – ein Knopf, der nichts tun kann, wäre nur Lärm.
 
-Der Dialog zeigt die Messen der Ablage mit Termin, Version und Datum.
+Der Dialog zeigt die Messen im Firmenordner mit Termin, Version und Datum.
 **Übernehmen** holt eine Messe nach Rückfrage; auf dem Server wird dabei **nur
 gelesen**. Liegt dieselbe Messe schon lokal, führt der Weg über **auch lokal –
 vergleichen** in den Abgleich – mit lokaler Sicherung vor jedem Überschreiben.
@@ -166,24 +166,24 @@ Nach dem Übernehmen bleibt der Dialog offen und nennt das Ergebnis;
 
 MesseSync merkt sich pro Messe und Jahr, bis zu welcher Version dieser Rechner
 abgeglichen hat (`messesync-data/.server-mirror/state/…`). Ist der Server weiter,
-steht das amber in der Ablage-Zeile („Server-Version 8 · bei dir 6“). Ein frisch
+steht das amber in der Firmenordner-Zeile („Server-Version 8 · bei dir 6“). Ein frisch
 eingerichteter Rechner behauptet nichts, was er nicht weiß – dort fehlt der
 Vergleichswert und es wird nicht gewarnt.
 
 ## Stammdaten: Adressliste, Katalog, Jahresbudgets
 
 Diese drei Daten gehören keinem einzelnen Messe-Ordner. Sie liegen deshalb
-eigenständig auf der Ablage (unter `stammdaten/`) und lassen sich aus zwei
-Stellen sichern und holen: **Einstellungen → Server-Ablage → Stammdaten …**
+eigenständig im Firmenordner (unter `stammdaten/`) und lassen sich aus zwei
+Stellen sichern und holen: **Einstellungen → Firmenordner → Stammdaten …**
 oder über die **Leiste** oben in Adressbuch, Jahresbudget und Produktkatalog.
-Die Leiste erscheint **nur**, wenn die Server-Ablage in den Einstellungen
+Die Leiste erscheint **nur**, wenn der Firmenordner in den Einstellungen
 eingeschaltet ist – ist der Schalter aus, sieht man in diesen Dialogen nichts
-von der Ablage. Eingeschaltet, aber ohne Speicherort, bleibt sie sichtbar und
+vom Firmenordner. Eingeschaltet, aber ohne Speicherort, bleibt sie sichtbar und
 gesperrt.
 
 | Anzeige | Bedeutung |
 | --- | --- |
-| „Server: Version 4 · 12.12.2026 · Behnam“ | letzter Stand auf der Ablage |
+| „Server: Version 4 · 12.12.2026 · Behnam“ | letzter Stand im Firmenordner |
 | amber „Server-Version 5 · bei dir Version 4“ | der Server ist weiter als dieser Rechner |
 | „noch nicht gesichert“ | auf dem Server liegt nichts – **Holen** ist gesperrt |
 
@@ -192,7 +192,7 @@ lokale Sicherung) und lädt den offenen Dialog sofort neu. **Auf dem Server
 sichern** fragt nur nach, wenn der Serverstand nachweislich neuer ist – er
 bliebe dann als ältere Version erhalten.
 
-Auch hier gilt der Grundsatz: MesseSync arbeitet **lokal**. Die Ablage ist eine
+Auch hier gilt der Grundsatz: MesseSync arbeitet **lokal**. Der Firmenordner ist eine
 Sicherung, kein Arbeitsplatz – dieselben Stammdaten bitte nicht gleichzeitig auf
 zwei Rechnern bearbeiten.
 
@@ -200,7 +200,7 @@ zwei Rechnern bearbeiten.
 
 ```
 \\Server\MesseSync\
-├── _team.json                          Marker der Ablage (Firmenname)
+├── _team.json                          Marker des Firmenordners (Firmenname)
 ├── _index\{jahr}.json                  Messeliste des Jahres (Cache, wird neu gebaut)
 ├── events\{jahr}\{slug}\               Messe-Ordner, exakt wie lokal
 ├── _meta\{jahr}\{slug}.json            Version, wer/wann/Rechner, Dateiliste mit Prüfwert
@@ -227,7 +227,7 @@ eigene Datenbank und kein Containerformat.
 - `messesync-data\.server-mirror\` – der lokale Abgleich-Stand und die lokalen
   Sicherungen beschreiben genau diesen Rechner.
 - Adressliste, Produktkatalog und Jahresbudgets gehen als **eigener Bereich**
-  (`stammdaten\…`, siehe oben) auf die Ablage – nicht in einen Messe-Ordner.
+  (`stammdaten\…`, siehe oben) in den Firmenordner – nicht in einen Messe-Ordner.
 
 ## Grenzen, die bewusst so sind
 

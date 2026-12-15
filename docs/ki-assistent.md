@@ -42,15 +42,15 @@ ungeprüft“ – Bestätigen bleibt Handarbeit.
 
 ## E-Mail-Entwürfe
 
-Der Assistent schreibt Nachfass-Mails – an einen **Lead** aus der Lead-Liste
+Der Assistent schreibt Nachfass-Mails – an einen **Messekontakt** aus der Messekontakt-Liste
 (Blitz-Knopf je Zeile) oder an den **Veranstalter** im Tab „Veranstalter“
 (Blitz neben der E-Mail-Adresse). Den Prompt baut die App aus der Messe und dem
-Kontakt: Messename, Zeitraum, Ort, Halle und Stand, beim Lead zusätzlich die
+Kontakt: Messename, Zeitraum, Ort, Halle und Stand, beim Messekontakt zusätzlich die
 Gesprächsnotiz.
 
 ![Der Mail-Dialog mit gefülltem Prompt](img/ki-mail-dialog.png)
 
-*Der Mail-Dialog: Der Prompt ist mit Messe und Lead gefüllt. Ohne eingerichtete
+*Der Mail-Dialog: Der Prompt ist mit Messe und Messekontakt gefüllt. Ohne eingerichtete
 KI bleibt „Entwurf erzeugen“ grau – der Weg über die Zwischenablage funktioniert
 trotzdem.*
 
@@ -65,16 +65,6 @@ trotzdem.*
   vorher nach, statt Ihre Änderung still zu verwerfen
 - **Als E-Mail senden** öffnet das Mailprogramm mit Empfänger, Betreff und Text.
   **Gesendet wird dort, von Hand** – die App übergibt nur den Text
-
-## Vorwort für den Staffguide
-
-Über der Editor-Fläche des Mitarbeiterleitfadens steht die Zeile **Vorwort /
-Preface**. Sie entwirft das Vorwort in **beiden Sprachen** – aus Messename,
-Zeitraum, Halle und Team, im Ton eines Grußworts der Leitung.
-
-Die KI bekommt dafür ausschließlich Fakten aus der App und soll **keine Zahlen,
-Namen, Termine oder Orte erfinden**; fehlt eine Angabe, formuliert sie allgemein.
-Eingesetzt wird nur das Vorwort – der übrige Text bleibt unangetastet.
 
 ## Was die KI nicht tut
 

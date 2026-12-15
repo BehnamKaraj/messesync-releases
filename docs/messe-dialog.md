@@ -11,7 +11,7 @@ Oben stehen Name, Ort und Zeitraum, darunter vier Tabs:
 | **Messe** | Stammdaten, Messedaten, Management, Zusatzinfos, Notizen – zusätzlich Status, Kostenrahmen und die PDF-Druckauswahl |
 | **Veranstalter** | Ausrichter, Ansprechpartner, Dokumente des Veranstalters |
 | **Reise & Spesen** | Reisepositionen je Person mit Datum, Kategorie, Betrag und Beleg |
-| **Leads** | Kontakte vom Messestand – erfassen, importieren, nachfassen |
+| **Messekontakte** | Kontakte vom Messestand – erfassen, importieren, nachfassen |
 
 ## Tab „Messe“
 
@@ -25,12 +25,12 @@ Der bisherige Dialog, unverändert vollständig:
 
 - **Stammdaten:** Name, Stadt, Land, Zeitraum, Status
 - **Messedaten:** Halle, Stand, Standgröße, Standnummer
-- **Management:** Kosten, Personal, Exponate, Mitarbeiterleitfaden, Checkliste
+- **Management:** Kosten, Personal, Ausstellungsstücke, Team-Infoblatt, Checkliste
 - **Zusatzinfos und Notizen**
 
 Rechts neben den Notizen liegen **Status und Budget** (Plan · Ist · Rest) sowie
 die **PDF-Druckauswahl**: Sie bestimmen mit Häkchen, welche Bereiche im Bericht
-landen – zum Beispiel Kosten, Personal, Exponate oder der Reise-Abschnitt.
+landen – zum Beispiel Kosten, Personal, Ausstellungsstücke oder der Reise-Abschnitt.
 
 ![Rahmen mit Status, Budget und PDF-Druckauswahl](img/messe-status-budget.png)
 
@@ -83,15 +83,15 @@ nachvollziehen, statt nur eine Summe je Person zu führen.
 - im PDF-Bericht erscheint der Abschnitt *Reise & Spesen*, wenn das Häkchen in
   der Druckauswahl gesetzt ist
 
-## Tab „Leads“
+## Tab „Messekontakte“
 
-![Der Tab „Leads“ mit Suche, Filtern und der Lead-Tabelle](img/messe-tab-leads.png)
+![Der Tab „Messekontakte“ mit Suche, Filtern und der Messekontakt-Tabelle](img/messe-tab-leads.png)
 
-*Der Tab „Leads“: oben Suche und Filter (Qualität, Nachbereitung, Reihenfolge),
+*Der Tab „Messekontakte“: oben Suche und Filter (Qualität, Nachbereitung, Reihenfolge),
 darunter die Tabelle mit E-Mail, Telefon und den Knöpfen Auge, Mail, Blitz und Löschen.*
 
-Leads sind Kontakte vom Messestand – Interessenten, mit denen Sie nachfassen
-wollen. Sie liegen getrennt vom Adressbuch, damit ein Lead kein Kundenkontakt
+Messekontakte sind Kontakte vom Messestand – Interessenten, mit denen Sie nachfassen
+wollen. Sie liegen getrennt vom Adressbuch, damit ein Messekontakt kein Kundenkontakt
 wird, nur weil er auf der Liste steht.
 
 - **Import-Assistent:** Excel- oder CSV-Datei wählen, Blatt und Kopfzeile
@@ -103,9 +103,9 @@ wird, nur weil er auf der Liste steht.
 - **Suche, Filter und Sortierung:** über alle Felder, nach Qualität (A–C) und
   Nachbereitungsstatus
 
-- **Nachfass-Mail entwerfen:** der **Blitz** je Zeile baut aus Messe und Lead einen fertigen Prompt – kopieren oder von der KI schreiben lassen; „Als E-Mail senden“ öffnet das Mailprogramm mit Empfänger, Betreff und Text (siehe [KI-Assistent](ki-assistent.md))
+- **Nachfass-Mail entwerfen:** der **Blitz** je Zeile baut aus Messe und Messekontakt einen fertigen Prompt – kopieren oder von der KI schreiben lassen; „Als E-Mail senden“ öffnet das Mailprogramm mit Empfänger, Betreff und Text (siehe [KI-Assistent](ki-assistent.md))
 
-![Notiz-Fenster mit dem vollständigen Text eines Leads](img/leads-notiz.png)
+![Notiz-Fenster mit dem vollständigen Text eines Messekontakts](img/leads-notiz.png)
 
 *Das Auge öffnet die ganze Notiz – in der Tabellenzelle wäre sie abgeschnitten.*
 
@@ -113,7 +113,7 @@ wird, nur weil er auf der Liste steht.
 
 Am Fuß des Dialogs erzeugt **PDF erstellen** den Messebericht. Vorher wird er als
 Vorschau gezeigt: oben die Messe-Details, darunter die Bereiche, die in der
-Druckauswahl ein Häkchen haben – Budgetplan, Kosten, Personal, Exponate,
+Druckauswahl ein Häkchen haben – Budgetplan, Kosten, Personal, Ausstellungsstücke,
 Checkliste und Reise & Spesen.
 
 ![PDF-Vorschau mit Messe-Details und Budgetplan](img/pdf-vorschau.png)

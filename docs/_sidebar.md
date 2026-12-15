@@ -5,15 +5,15 @@
 - **Im Programm**
   - [Der Messe-Dialog](messe-dialog.md)
   - [Budget & Kosten](budget.md)
-  - [Personal & Exponate](personal-exponate.md)
-  - [Staffguide & Produktkatalog](staffguide-katalog.md)
+  - [Personal & Ausstellungsstücke](personal-exponate.md)
+  - [Team-Infoblatt & Produktkatalog](staffguide-katalog.md)
   - [Adressbuch](adressbuch.md)
 
 - **Daten & Einrichtung**
   - [Import & Export](import-export.md)
   - [Einstellungen](einstellungen.md)
   - [KI-Assistent](ki-assistent.md)
-  - [Server-Ablage](server-ablage.md)
+  - [Firmenordner](server-ablage.md)
 
 - **Hilfe**
   - [Fragen & Antworten](faq.md)

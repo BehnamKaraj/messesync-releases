@@ -1,7 +1,7 @@
-# Personal & Exponate
+# Personal & Ausstellungsstücke
 
 Beides hängt an der Messe und wird im Messe-Dialog unter *Management* geöffnet –
-Personal über **Details**, Exponate über **Details**.
+Personal über **Details**, Ausstellungsstücke über **Details**.
 
 ## Personalaufstellung
 
@@ -19,15 +19,15 @@ Personen kommen direkt aus dem Adressbuch.*
 Dieselben Personen tauchen im Tab *Reise & Spesen* auf: **Personal übernehmen**
 setzt sie mit einem Klick in die Positionszeile.
 
-## Exponate
+## Ausstellungsstücke
 
-![Exponaten-Liste mit Gruppen und wählbaren Spalten](img/exponatenliste.png)
+![Liste der Ausstellungsstücke mit Gruppen und wählbaren Spalten](img/exponatenliste.png)
 
-*Die Exponaten-Liste: Gruppen als Klammern, frei wählbare Spalten und je Zeile
+*Die Liste der Ausstellungsstücke: Gruppen als Klammern, frei wählbare Spalten und je Zeile
 Bearbeiten, Löschen und Verschieben.*
 
 - **Sichtbare Spalten** blenden ein, was Sie brauchen (Maße, Gewicht, Anschluss,
   Strom, Standort, Kontakt …)
-- **Gruppe erstellen** fasst Exponate zusammen – praktisch für Standbereiche
-- **Manuelles Exponat** trägt etwas ein, das nicht im Katalog steht; der zweite
+- **Gruppe erstellen** fasst Ausstellungsstücke zusammen – praktisch für Standbereiche
+- **Manuelles Ausstellungsstück** trägt etwas ein, das nicht im Katalog steht; der zweite
   Tab *Katalog durchsuchen* übernimmt Produkte direkt aus dem Produktkatalog

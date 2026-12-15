@@ -52,28 +52,28 @@ demselben Datenordner (etwa auf einem Netzlaufwerk) überschreiben sich
 gegenseitig.
 
 Sauberer Weg: pro Rechner ein eigener Datenordner, Austausch über **Export und
-Import** einzelner Messen – oder die **Server-Ablage**: Dort wird bewusst
+Import** einzelner Messen – oder der **Firmenordner**: Dort wird bewusst
 gesichert und geholt, und vor jedem Überschreiben entsteht eine lokale Sicherung.
-Die Ablage ist eine Sicherung, **kein Arbeitsplatz** – dieselben Daten also nicht
+Der Firmenordner ist eine Sicherung, **kein Arbeitsplatz** – dieselben Daten also nicht
 auf zwei Rechnern gleichzeitig bearbeiten.
 
 ## Muss ich im Firmennetz sein, um MesseSync zu benutzen?
 
-Nein – die App arbeitet vollständig lokal, auch unterwegs ohne Netz. Nur die
-**Server-Ablage** braucht den Zugang zum Firmennetz: im Büro über das verbundene
-Netzlaufwerk, unterwegs über das VPN. Fehlt die Verbindung, sagt die Ablage-Leiste
+Nein – die App arbeitet vollständig lokal, auch unterwegs ohne Netz. Nur der
+**Firmenordner** braucht den Zugang zum Firmennetz: im Büro über das verbundene
+Netzlaufwerk, unterwegs über das VPN. Fehlt die Verbindung, sagt die Firmenordner-Leiste
 amber „**Server nicht erreichbar**“ und bietet **Erneut prüfen** – gesichert und
 geholt wird erst, wenn das Laufwerk wieder da ist. Nichts wird dabei gelöscht.
-Siehe [Server-Ablage](server-ablage.md).
+Siehe [Firmenordner](server-ablage.md).
 
-## Kann ich die Server-Ablage in OneDrive, SharePoint oder Dropbox legen?
+## Kann ich den Firmenordner in OneDrive, SharePoint oder Dropbox legen?
 
-Nein. Die Ablage braucht einen Ordner auf einer **Windows-Freigabe (SMB)**, der als
+Nein. Der Firmenordner braucht einen Ordner auf einer **Windows-Freigabe (SMB)**, der als
 **Netzlaufwerk mit Laufwerksbuchstaben** verbunden ist – mit Lese- und
 Schreibrecht. Sync-Ordner ersetzen bei Konflikten Dateien und sperren sie
 zwischendurch; MesseSync würde dann gegen einen halbfertigen Stand sichern. Was
 außerdem nicht geht und wie man es richtig einrichtet, steht unter
-[Server-Ablage](server-ablage.md).
+[Firmenordner](server-ablage.md).
 
 ## Werden Daten ins Internet übertragen?
 

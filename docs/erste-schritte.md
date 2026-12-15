@@ -65,7 +65,7 @@ darüber und rechts oben Gesamtsumme und Jahresbudget.*
 3. Name, Stadt, Land und Zeitraum eintragen, Status wählen, speichern.
 4. **Details** in der Zeile der Messe öffnet den
    [Messe-Dialog](messe-dialog.md) – dort hängen Kosten, Personal, Reisepositionen
-   und Leads an der Messe.
+   und Messekontakte an der Messe.
 
 ## Aktualisieren
 

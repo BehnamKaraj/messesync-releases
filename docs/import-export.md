@@ -5,7 +5,7 @@
 Im Messe-Dialog am Fuß:
 
 - **Export Messe** schreibt die komplette Messe (Stammdaten, Kosten, Personal,
-  Exponate, Checkliste, Dokumente) in eine Datei
+  Ausstellungsstücke, Checkliste, Dokumente) in eine Datei
 - **Messe senden** verschickt sie per E-Mail – dafür muss in den Einstellungen ein
   SMTP-Server hinterlegt sein
 - **In Folgejahr kopieren** legt dieselbe Messe im nächsten Jahr neu an
@@ -29,9 +29,9 @@ entscheiden, was übernommen wird.*
 
 ## Excel und CSV
 
-- **CSV Exportieren** im Tab *Leads* schreibt die Lead-Tabelle als CSV
-- **Excel Export** gibt es für Personal, Exponate und Reise & Spesen
-- **Excel/CSV importieren** im Tab *Leads* liest Ausstellerlisten ein (siehe
+- **CSV Exportieren** im Tab *Messekontakte* schreibt die Messekontakt-Tabelle als CSV
+- **Excel Export** gibt es für Personal, Ausstellungsstücke und Reise & Spesen
+- **Excel/CSV importieren** im Tab *Messekontakte* liest Ausstellerlisten ein (siehe
   [Der Messe-Dialog](messe-dialog.md))
 
 ## Sicherung
