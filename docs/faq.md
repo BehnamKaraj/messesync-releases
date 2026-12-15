@@ -19,7 +19,7 @@ Firmen-IT ist.
 
 **Seit 0.9.10 über den Knopf in der App.** Ist eine neuere Version da, färbt sich der
 Update-Knopf (Download-Symbol) in der Kopfleiste blau. Ein Klick öffnet den Dialog:
-Die App lädt die `MesseSync-win-resources.neu` (ca. 7 MB), prüft sie gegen die
+Die App lädt die `MesseSync-win-resources.neu` (ca. 8,5 MB), prüft sie gegen die
 SHA256-Summe aus dem Release, ersetzt die Ressourcen-Datei neben der EXE und startet
 neu. Die alte Datei bleibt als `resources.neu.bak` für einen Rückweg liegen; der
 Datenordner `messesync-data` wird nicht angefasst – **vorher sichern** schadet trotzdem nie.
