@@ -85,7 +85,7 @@ praktisch bedeutet, steht in der Tabelle direkt darunter.
 
 ### Was schon trägt – und was sich noch bewegt
 
-**Stand: Version 0.9.11 (Dezember 2026)**
+**Stand: Version 0.9.12 (Dezember 2026)**
 
 | Bereich | Stand |
 | --- | --- |
@@ -98,6 +98,8 @@ praktisch bedeutet, steht in der Tabelle direkt darunter.
 | **In-App-Update** *(neu in 0.9.10)* | **läuft:** der Knopf in der Kopfleiste meldet neue Versionen (Prüfung bei jedem Öffnen, höchstens alle 6 Stunden), lädt **ca. 7 MB** (`resources.neu`), prüft die **SHA256-Prüfsumme** und startet nach dem Austausch neu – die EXE wird dabei **nicht** angefasst. Installationen **bis 0.9.9** einmalig von Hand (siehe oben) |
 | **Sicherung, Import/Export** | funktionieren – **vor jedem Versionswechsel sichern** |
 | **Bedienung** *(neu in 0.9.11)* | **ruhiger:** Erfolgsmeldungen erscheinen als kurze Einblendung (kein Wegklicken), Löschen lässt sich **5 Sekunden zurücknehmen** („Rückgängig") statt vorher nachzufragen, **Leads sind im PDF**, der Status „bestätigt/abgesagt" bleibt zuverlässig gespeichert |
+| **Einfach-Modus** *(neu in 0.9.12)* | **aufgeräumt:** Startbildschirm mit 6 statt 21 Bedienelementen (Rest über „Mehr …"), Messe-Dialog mit „Messe" + „Mehr …", neue Messe in 3 Feldern, Beispielmesse, Hilfe am Feld, 44-px-Knöpfe; Bestandsnutzer behalten „Alle Funktionen" |
+| **PDF & Ausgabe** *(neu in 0.9.12)* | Ausgabe-Knöpfe (PDF, Excel, E-Mail) einheitlich im Dialogfuß; Checkliste als eigenes PDF und im Messebericht gleich sortiert; Team-Infoblatt-PDF mit Titel-Seite, Seite je Abschnitt und Logo-Zeile |
 
 Das ist bewusst kein Kleingedrucktes: Die App ersetzt weder ERP noch
 Buchhaltung. Sie nimmt Ihnen die Zettelwirtschaft rund um die Messe ab – und
