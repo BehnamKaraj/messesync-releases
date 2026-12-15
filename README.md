@@ -2,6 +2,7 @@
 
 [![Neueste Version](https://img.shields.io/github/v/release/BehnamKaraj/messesync-releases?label=neueste%20Version&color=0284c7)](../../releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/BehnamKaraj/messesync-releases/total?label=Downloads&color=10b981)](../../releases)
+[![Dokumentation & Tutorials](https://img.shields.io/badge/Dokumentation%20%26%20Tutorials-ansehen-8b5cf6)](https://behnamkaraj.github.io/messesync-releases/)
 
 ![MesseSync](logo_messesync.png)
 
