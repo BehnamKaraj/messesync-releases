@@ -71,7 +71,7 @@ darüber und rechts oben Gesamtsumme und Jahresbudget.*
 
 > [!IMPORTANT]
 > **Seit 0.9.10 aktualisiert sich die App selbst.** Der Update-Knopf in der
-> Kopfleiste ist wieder da: Er lädt nur die `resources.neu` (ca. 8,5 MB), prüft die
+> Kopfleiste ist wieder da: Er lädt nur die `resources.neu` (ca. 7,9 MB), prüft die
 > Prüfsumme und startet nach dem Austausch neu. Der Datenordner `messesync-data`
 > bleibt unberührt.
 >
