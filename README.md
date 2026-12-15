@@ -37,7 +37,7 @@
 > Versionswechsel **sichern**.
 >
 > **Ab dann:** Die App meldet sich selbst, wenn eine neue Version da ist (Knopf
-> wird blau), lädt nur noch **ca. 7 MB** und startet nach dem Austausch neu.
+> wird blau), lädt nur noch **ca. 8,5 MB** und startet nach dem Austausch neu.
 
 > [!WARNING]
 > **Vorabversion – MesseSync befindet sich in aktiver Entwicklung.**
@@ -95,7 +95,7 @@ praktisch bedeutet, steht in der Tabelle direkt darunter.
 | **KI-Assistent** | **arbeitet:** Nachfass-Mails an Leads und an den Veranstalter, Vorwort, Staffguide-Entwurf, Prompt-Bibliothek, „Messen finden“ – auch **ohne** Schlüssel nutzbar (Prompt zum Kopieren) |
 | **Server-Ablage** *(0.9.8, erweitert in 0.9.9)* | Messen **und** Stammdaten (Adressliste, Produktkatalog, Jahresbudgets) auf den **eigenen Server** spiegeln – mit Versionen, Abgleich über den Dateiinhalt, „Vom Server (n)“ und einer Leiste direkt in Adressbuch, Budget und Katalog. Voraussetzung: ein Ordner als **Netzlaufwerk mit Schreibrecht** |
 | **Oberfläche** | seit 0.9.8 einheitlich: gleiche Dialoggrößen, Darstellung 85 / 100 / 115 %, Fenster ab 1100 × 700, Dark Mode – Feinschliff läuft an vier Stellen |
-| **In-App-Update** *(neu in 0.9.10)* | **läuft:** der Knopf in der Kopfleiste meldet neue Versionen (Prüfung bei jedem Öffnen, höchstens alle 6 Stunden), lädt **ca. 7 MB** (`resources.neu`), prüft die **SHA256-Prüfsumme** und startet nach dem Austausch neu – die EXE wird dabei **nicht** angefasst. Installationen **bis 0.9.9** einmalig von Hand (siehe oben) |
+| **In-App-Update** *(neu in 0.9.10)* | **läuft:** der Knopf in der Kopfleiste meldet neue Versionen (Prüfung bei jedem Öffnen, höchstens alle 6 Stunden), lädt **ca. 8,5 MB** (`resources.neu`), prüft die **SHA256-Prüfsumme** und startet nach dem Austausch neu – die EXE wird dabei **nicht** angefasst. Installationen **bis 0.9.9** einmalig von Hand (siehe oben) |
 | **Sicherung, Import/Export** | funktionieren – **vor jedem Versionswechsel sichern** |
 | **Bedienung** *(neu in 0.9.11)* | **ruhiger:** Erfolgsmeldungen erscheinen als kurze Einblendung (kein Wegklicken), Löschen lässt sich **5 Sekunden zurücknehmen** („Rückgängig") statt vorher nachzufragen, **Leads sind im PDF**, der Status „bestätigt/abgesagt" bleibt zuverlässig gespeichert |
 | **Einfach-Modus** *(neu in 0.9.12)* | **aufgeräumt:** Startbildschirm mit 6 statt 21 Bedienelementen (Rest über „Mehr …"), Messe-Dialog mit „Messe" + „Mehr …", neue Messe in 3 Feldern, Beispielmesse, Hilfe am Feld, 44-px-Knöpfe; Bestandsnutzer behalten „Alle Funktionen" |
@@ -134,7 +134,7 @@ Bildungseinrichtungen bleibt die Nutzung kostenlos. Details:
 
 | Plattform | Datei | Hinweis |
 |-----------|-------|---------|
-| **Windows 11, Windows 10 (x64)** | [`MesseSync-win_x64.zip`](../../releases/latest/download/MesseSync-win_x64.zip) | ZIP mit zwei Dateien (ca. 4 MB), keine Installation – setzt die **WebView2-Runtime** voraus (siehe *Systemanforderungen*) |
+| **Windows 11, Windows 10 (x64)** | [`MesseSync-win_x64.zip`](../../releases/latest/download/MesseSync-win_x64.zip) | ZIP mit zwei Dateien (ca. 4,4 MB), keine Installation – setzt die **WebView2-Runtime** voraus (siehe *Systemanforderungen*) |
 | **Alle** | [`LIZENZ.txt`](../../releases/latest/download/LIZENZ.txt) | Lizenztext zum Aufbewahren und Weitergeben – gehört laut Lizenz § 2 in jede Weitergabe |
 
 - Immer die **neueste** Version: [Latest Release](../../releases/latest)
@@ -206,7 +206,7 @@ Programmordner (Arbeitsverzeichnis):
 ```
 MesseSync\                     ← hier liegt die EXE
 ├── MesseSync-win_x64.exe      ← Programm (ca. 2,4 MB)
-├── resources.neu              ← Oberfläche, Sprachen, 7zip (ca. 7,2 MB)
+├── resources.neu              ← Oberfläche, Sprachen, 7zip (ca. 8,5 MB)
 ├── LIZENZ.txt                 ← Lizenztext (bitte mitgeben)
 ├── messesync-data\            ← Messen, Katalog, settings.json
 ├── messesync-backups\         ← ZIP-Backups
@@ -273,7 +273,7 @@ Zum Ausprobieren der KI-Funktionen ist ein eigener API-Schlüssel nötig
 > [!IMPORTANT]
 > **Seit 0.9.10 aktualisiert sich die App selbst – ohne die EXE zu ersetzen.**
 > Der Update-Knopf in der Kopfleiste ist wieder da. Er lädt nur die
-> `MesseSync-win-resources.neu` (ca. 7 MB), prüft sie gegen die SHA256-Summe aus
+> `MesseSync-win-resources.neu` (ca. 8,5 MB), prüft sie gegen die SHA256-Summe aus
 > dem Release und ersetzt damit die Ressourcen-Datei neben der EXE. Die App
 > startet anschließend neu – `messesync-data` bleibt unberührt.
 >
@@ -469,7 +469,7 @@ catalog – including printing and Excel export.
 **Download:** [`MesseSync-win_x64.zip`](../../releases/latest/download/MesseSync-win_x64.zip)
 – Windows 10/11 (x64), portable, no installer, no admin rights. The ZIP contains
 two files that belong together: `MesseSync-win_x64.exe` (the program, ~2.4 MB)
-and `resources.neu` (UI, languages, 7zip, ~7.2 MB).
+and `resources.neu` (UI, languages, 7zip, ~8.5 MB).
 
 > **Windows warns on first start – that is normal.** The build is not signed with
 > a paid certificate. Click **More info**, then **Run anyway**; both screens are
@@ -488,7 +488,7 @@ to the program:
 ```
 MesseSync\
 ├── MesseSync-win_x64.exe  ← program (~2.4 MB)
-├── resources.neu          ← UI, languages, 7zip (~7.2 MB)
+├── resources.neu          ← UI, languages, 7zip (~8.5 MB)
 ├── LIZENZ.txt             ← licence text (please keep and pass it on)
 ├── messesync-data\        ← events, catalog, settings.json
 ├── messesync-backups\     ← ZIP backups
@@ -500,7 +500,7 @@ Every release also ships `LIZENZ.txt`, the plain-text version of the project's
 together with that licence text.
 
 **Updating:** from 0.9.10 the app updates itself without touching the EXE – the
-update dialog downloads the release's `MesseSync-win-resources.neu` (~7 MB) into
+update dialog downloads the release's `MesseSync-win-resources.neu` (~8.5 MB) into
 `messesync-updates\`, verifies it against the release's `sha256` digest, replaces
 `resources.neu` (the previous one is kept as `resources.neu.bak` for rollback) and
 restarts via `restartProcess()`. If the folder is not writable, the release has no
