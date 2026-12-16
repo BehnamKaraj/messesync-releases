@@ -40,6 +40,11 @@ Der Assistent recherchiert Messen und legt sie als **Vorschläge** an. Übernomm
 Messen gelten bewusst als *nicht bestätigt* und tragen die Notiz „KI-Recherche,
 ungeprüft“ – Bestätigen bleibt Handarbeit.
 
+Im Leerzustand der Startseite führt **Mit KI Messen finden** direkt hierher. Der
+Prompt bittet die KI um einen **JSON-Codeblock** – ChatGPT, Gemini und Copilot
+zeigen dafür einen Kopier-Knopf; die kopierte Antwort wird unten eingefügt und
+ausgewertet, ohne dass die Liste von Hand markiert werden muss.
+
 ## E-Mail-Entwürfe
 
 Der Assistent schreibt Nachfass-Mails – an einen **Messekontakt** aus der Messekontakt-Liste
