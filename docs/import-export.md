@@ -29,7 +29,7 @@ entscheiden, was übernommen wird.*
 
 ## Excel und CSV
 
-- **CSV Exportieren** im Tab *Messekontakte* schreibt die Messekontakt-Tabelle als CSV
+- **Excel exportieren** im Tab *Messekontakte* schreibt die Messekontakt-Tabelle als `.xlsx`-Datei
 - **Excel Export** gibt es für Personal, Ausstellungsstücke und Reise & Spesen
 - **Excel/CSV importieren** im Tab *Messekontakte* liest Ausstellerlisten ein (siehe
   [Der Messe-Dialog](messe-dialog.md))

@@ -88,7 +88,8 @@ nachvollziehen, statt nur eine Summe je Person zu führen.
 ![Der Tab „Messekontakte“ mit Suche, Filtern und der Messekontakt-Tabelle](img/messe-tab-leads.png)
 
 *Der Tab „Messekontakte“: oben Suche und Filter (Qualität, Nachbereitung, Reihenfolge),
-darunter die Tabelle mit E-Mail, Telefon und den Knöpfen Auge, Mail, Blitz und Löschen.*
+darunter die Tabelle mit E-Mail, Telefon, Mitarbeiter und den Knöpfen Auge, Mail, Blitz
+und Löschen.*
 
 Messekontakte sind Kontakte vom Messestand – Interessenten, mit denen Sie nachfassen
 wollen. Sie liegen getrennt vom Adressbuch, damit ein Messekontakt kein Kundenkontakt
@@ -98,8 +99,9 @@ wird, nur weil er auf der Liste steht.
   festlegen, Spalten einzeln einem Zielfeld zuordnen. Der Assistent prüft
   Dubletten, zeigt vorher, wie viele Zeilen übernommen werden, und überspringt
   Zeilen ohne Name und Firma
-- **Tabelle:** E-Mail und Telefon als eigene Spalten, Mail-Knopf je Zeile, ein
-  Klick aufs **Auge** zeigt die vollständige Notiz
+- **Tabelle:** E-Mail, Telefon und Mitarbeiter als eigene Spalten; der Mitarbeiter wird
+  aus dem Personal der Messe gewählt, der Mail-Knopf steht je Zeile bereit und ein Klick
+  aufs **Auge** zeigt die vollständige Notiz
 - **Suche, Filter und Sortierung:** über alle Felder, nach Qualität (A–C) und
   Nachbereitungsstatus
 
@@ -120,4 +122,3 @@ Checkliste und Reise & Spesen.
 
 *Die PDF-Vorschau vor dem Speichern: Messe-Details, danach der Budgetplan mit
 seinen Kategorien.*
-
