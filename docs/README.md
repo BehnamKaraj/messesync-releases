@@ -29,7 +29,7 @@ Software. Das ist keine Floskel, sondern heißt praktisch:
 | **Messekontakte, Reise & Spesen, Team-Infoblatt** | **fertig für den Alltag** (seit 0.9.6/0.9.7): Messekontakt-Import mit Spaltenzuordnung, Spesen mit Belegen, zweisprachiges Team-Infoblatt mit Eckdaten-Tab und Editor (automatisch aus den Messe-Daten gefüllt) |
 | **KI-Assistent** | **arbeitet:** Nachfass-Mails an Messekontakte und an den Veranstalter, Prompt-Bibliothek, „Messen finden" – auch **ohne** Schlüssel nutzbar (Prompt zum Kopieren) |
 | **Firmenordner** *(0.9.8, erweitert in 0.9.9)* | Messen **und** Stammdaten (Adressliste, Katalog, Jahresbudgets) auf den **eigenen Server** spiegeln – mit Versionen, Abgleich über den Dateiinhalt und einer Leiste direkt in Adressbuch, Budget und Katalog. Einzige Voraussetzung: ein Ordner als **Netzlaufwerk mit Schreibrecht** |
-| **Oberfläche** | seit 0.9.8 einheitlich: gleiche Dialoggrößen, Darstellung 85 / 100 / 115 %, Fenster ab 1100 × 700, Dark Mode – Feinschliff läuft an vier Stellen |
+| **Oberfläche** | einheitliche Dialoggrößen, fester Kompakt-Standard (88 %), Fenster ab 960 × 560, Dark Mode – Feinschliff läuft an vier Stellen |
 | **Sicherung, Import/Export, In-App-Update** | funktionieren – **vor jedem Versionswechsel sichern** |
 
 **Was das für Ihre Daten bedeutet:** Datenformate können sich zwischen Versionen
