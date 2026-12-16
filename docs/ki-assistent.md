@@ -4,6 +4,10 @@ Der KI-Assistent ist **optional und standardmäßig aus**. Ohne Einrichtung
 funktioniert MesseSync vollständig – der Assistent ist eine Arbeitserleichterung,
 keine Voraussetzung.
 
+**Stand 0.9.12:** Aktiv ist der Tab **„Messen finden“**. Die Tabs **„Verbindung“**,
+**„Meine Prompts“** und **„Vorlagen“** sind sichtbar deaktiviert und folgen in
+Version **0.9.13**.
+
 ## Verbindung einrichten
 
 ![KI-Assistent, Tab „Verbindung“ mit Anbieter, Modell und Schlüssel](img/ki-verbindungen.png)
@@ -44,6 +48,11 @@ Im Leerzustand der Startseite führt **Mit KI Messen finden** direkt hierher. De
 Prompt bittet die KI um einen **JSON-Codeblock** – ChatGPT, Gemini und Copilot
 zeigen dafür einen Kopier-Knopf; die kopierte Antwort wird unten eingefügt und
 ausgewertet, ohne dass die Liste von Hand markiert werden muss.
+
+**Automatisch suchen** erledigt Anfrage und Auswertung in einem Klick über die
+eingerichtete KI-Verbindung. Ohne aktive Verbindung ist der Knopf gesperrt; die
+kleine **?**-Hilfe daneben erklärt, was automatisch passiert, welche Vorteile das
+hat und dass dabei beim Anbieter Guthaben anfallen kann.
 
 ## E-Mail-Entwürfe
 
