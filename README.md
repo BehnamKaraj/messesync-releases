@@ -1,7 +1,6 @@
 # MesseSync – Download & Updates
 
-[![Neueste Version](https://img.shields.io/github/v/release/BehnamKaraj/messesync-releases?label=neueste%20Version&color=0284c7)](../../releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/BehnamKaraj/messesync-releases/total?label=Downloads&color=10b981)](../../releases)
+[![Download latest](https://img.shields.io/badge/Download-latest-10b981?logo=github)](../../releases/latest/download/MesseSync-win_x64.zip)
 [![Dokumentation & Tutorials](https://img.shields.io/badge/Dokumentation%20%26%20Tutorials-ansehen-8b5cf6)](https://behnamkaraj.github.io/messesync-releases/)
 
 ![MesseSync](logo_messesync.png)
@@ -95,7 +94,7 @@ praktisch bedeutet, steht in der Tabelle direkt darunter.
 | **Leads, Reise & Spesen, Mitarbeiterleitfaden** | **fertig für den Alltag** (seit 0.9.6/0.9.7): Lead-Import mit Spaltenzuordnung, Spesen mit Belegen, zweisprachiger Leitfaden mit „Mit Daten füllen“ |
 | **KI-Assistent** | **arbeitet:** Nachfass-Mails an Leads und an den Veranstalter, Vorwort, Staffguide-Entwurf, Prompt-Bibliothek, „Messen finden“ – auch **ohne** Schlüssel nutzbar (Prompt zum Kopieren) |
 | **Server-Ablage** *(0.9.8, erweitert in 0.9.9)* | Messen **und** Stammdaten (Adressliste, Produktkatalog, Jahresbudgets) auf den **eigenen Server** spiegeln – mit Versionen, Abgleich über den Dateiinhalt, „Vom Server (n)“ und einer Leiste direkt in Adressbuch, Budget und Katalog. Voraussetzung: ein Ordner als **Netzlaufwerk mit Schreibrecht** |
-| **Oberfläche** | seit 0.9.8 einheitlich: gleiche Dialoggrößen, Darstellung 85 / 100 / 115 %, Fenster ab 1100 × 700, Dark Mode – Feinschliff läuft an vier Stellen |
+| **Oberfläche** | einheitliche Dialoggrößen, fester Kompakt-Standard (88 %), Fenster ab 960 × 560, Dark Mode – Feinschliff läuft an vier Stellen |
 | **In-App-Update** *(neu in 0.9.10)* | **läuft:** der Knopf in der Kopfleiste meldet neue Versionen (Prüfung bei jedem Öffnen, höchstens alle 6 Stunden), lädt **ca. 7,9 MB** (`resources.neu`), prüft die **SHA256-Prüfsumme** und startet nach dem Austausch neu – die EXE wird dabei **nicht** angefasst. Installationen **bis 0.9.9** einmalig von Hand (siehe oben) |
 | **Sicherung, Import/Export** | funktionieren – **vor jedem Versionswechsel sichern** |
 | **Bedienung** *(neu in 0.9.11)* | **ruhiger:** Erfolgsmeldungen erscheinen als kurze Einblendung (kein Wegklicken), Löschen lässt sich **5 Sekunden zurücknehmen** („Rückgängig") statt vorher nachzufragen, **Leads sind im PDF**, der Status „bestätigt/abgesagt" bleibt zuverlässig gespeichert |
@@ -118,8 +117,7 @@ Rechnung (**kein** Abo); für Privatanwender, Vereine, Hochschulen und
 Bildungseinrichtungen bleibt die Nutzung kostenlos. Details:
 [Lizenz & Nutzung](#-lizenz--nutzung).
 
-[![Neueste Version](https://img.shields.io/github/v/release/BehnamKaraj/messesync-releases?label=neueste%20Version&color=0284c7)](../../releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/BehnamKaraj/messesync-releases/total?label=Downloads&color=10b981)](../../releases)
+[![Download latest](https://img.shields.io/badge/Download-latest-10b981?logo=github)](../../releases/latest/download/MesseSync-win_x64.zip)
 
 ---
 
