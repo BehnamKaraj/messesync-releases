@@ -8,9 +8,11 @@
 > [!IMPORTANT]
 > **➡️ Die eine Datei, die Sie brauchen: `MesseSync-win_x64.zip`**
 >
-> Im ZIP liegen **zwei** Dateien: **`MesseSync-win_x64.exe`** (das Programm) und
-> **`resources.neu`** (Oberfläche, Sprachen, 7zip). **Beide** gehören in
-> **denselben** Ordner – die App startet nur, wenn beide da sind.
+> Im ZIP liegen Programm, Ressourcen und Lizenzdateien: **`MesseSync-win_x64.exe`**,
+> **`resources.neu`** (Oberfläche, Sprachen, 7zip), **`LIZENZ.txt`** und
+> **`DRITTANBIETER-LIZENZEN.txt`**. Die beiden Programmdateien gehören in
+> **denselben** Ordner – die App startet nur, wenn beide da sind; die Lizenzdateien
+> gehören in denselben Ordner dazu.
 >
 > **⛔ `MesseSync-win-resources.neu` bitte NICHT von Hand herunterladen**
 >
@@ -27,9 +29,10 @@
 >
 > 1. **`MesseSync-win_x64.zip`** herunterladen.
 > 2. **App schließen.**
-> 3. **Beide** Dateien aus dem ZIP in den Programmordner legen – die alte
+> 3. **Beide** Programmdateien aus dem ZIP in den Programmordner legen – die alte
 >    `MesseSync-win_x64.exe` **und** die neue `resources.neu` (die alte EXE
->    überschreiben, `LIZENZ.txt` daneben liegen lassen).
+>    überschreiben); die Lizenzdateien `LIZENZ.txt` und `DRITTANBIETER-LIZENZEN.txt`
+>    gehören daneben.
 > 4. **App starten** – im Info-Dialog muss die neue Version stehen.
 >
 > **Ihre Daten bleiben:** der Ordner **`messesync-data`** wird dabei **nicht**
@@ -85,18 +88,19 @@ praktisch bedeutet, steht in der Tabelle direkt darunter.
 
 ### Was schon trägt – und was sich noch bewegt
 
-**Stand: Version 0.9.12 (Dezember 2026)**
+**Stand: Version 0.9.13 (Dezember 2026)**
 
 | Bereich | Stand |
 | --- | --- |
 | **Messen, Kosten, Budget, Personal, Exponate, Adressbuch, Katalog** | Kernfunktionen; hier ist nichts mehr im Umbau |
 | **Druck und Excel-Export** | vollständig – inklusive Reise- und Spesenaufstellung |
 | **Leads, Reise & Spesen, Mitarbeiterleitfaden** | **fertig für den Alltag** (seit 0.9.6/0.9.7): Lead-Import mit Spaltenzuordnung, Spesen mit Belegen, zweisprachiger Leitfaden mit „Mit Daten füllen“ |
-| **KI-Assistent** | **arbeitet:** Nachfass-Mails an Leads und an den Veranstalter, Vorwort, Staffguide-Entwurf, Prompt-Bibliothek, „Messen finden“ – auch **ohne** Schlüssel nutzbar (Prompt zum Kopieren) |
+| **KI-Assistent** | **arbeitet:** Verbindung, Meine Prompts mit Vorlagen-Galerie, Prompt-Runner mit Ergebnis-Fenster, Nachfass-Mails an Messekontakte und Veranstalter, Checklisten-KI, „Messen finden“ – auch **ohne** Schlüssel nutzbar (Prompt zum Kopieren) |
+| **E-Mail-Versand** *(neu in 0.9.13)* | SMTP mit Port 465/TLS und STARTTLS, Test-Mail mit aktuellen Formularwerten, MIME mit Anhang; Empfänger aus Personal, Veranstalter-Kontakten und Adressbuch plus manuelle Adressen (optional ins Team-Adressbuch) |
 | **Server-Ablage** *(0.9.8, erweitert in 0.9.9)* | Messen **und** Stammdaten (Adressliste, Produktkatalog, Jahresbudgets) auf den **eigenen Server** spiegeln – mit Versionen, Abgleich über den Dateiinhalt, „Vom Server (n)“ und einer Leiste direkt in Adressbuch, Budget und Katalog. Voraussetzung: ein Ordner als **Netzlaufwerk mit Schreibrecht** |
 | **Oberfläche** | einheitliche Dialoggrößen, fester Kompakt-Standard (88 %), Fenster ab 960 × 560, Dark Mode – Feinschliff läuft an vier Stellen |
 | **In-App-Update** *(neu in 0.9.10)* | **läuft:** der Knopf in der Kopfleiste meldet neue Versionen (Prüfung bei jedem Öffnen, höchstens alle 6 Stunden), lädt **ca. 7,9 MB** (`resources.neu`), prüft die **SHA256-Prüfsumme** und startet nach dem Austausch neu – die EXE wird dabei **nicht** angefasst. Installationen **bis 0.9.9** einmalig von Hand (siehe oben) |
-| **Sicherung, Import/Export** | funktionieren – **vor jedem Versionswechsel sichern** |
+| **Sicherung, Import/Export** | funktionieren – **vor jedem Versionswechsel sichern**; der Import erhält Kundennummer/Vertragsnummer und überschreibt bestehende sowie neuere Bereiche nicht mehr |
 | **Bedienung** *(neu in 0.9.11)* | **ruhiger:** Erfolgsmeldungen erscheinen als kurze Einblendung (kein Wegklicken), Löschen lässt sich **5 Sekunden zurücknehmen** („Rückgängig") statt vorher nachzufragen, **Leads sind im PDF**, der Status „bestätigt/abgesagt" bleibt zuverlässig gespeichert |
 | **Einfach-Modus** *(neu in 0.9.12)* | **aufgeräumt:** Startbildschirm mit 6 statt 21 Bedienelementen (Rest über „Mehr …"), Messe-Dialog mit „Messe" + „Mehr …", neue Messe in 3 Feldern, Beispielmesse, Hilfe am Feld, 44-px-Knöpfe; Bestandsnutzer behalten „Alle Funktionen" |
 | **PDF & Ausgabe** *(neu in 0.9.12)* | Ausgabe-Knöpfe (PDF, Excel, E-Mail) einheitlich im Dialogfuß; Checkliste als eigenes PDF und im Messebericht gleich sortiert; Team-Infoblatt-PDF mit Titel-Seite, Seite je Abschnitt und Logo-Zeile |
@@ -106,7 +110,7 @@ Buchhaltung. Sie nimmt Ihnen die Zettelwirtschaft rund um die Messe ab – und
 soll dabei nachvollziehbar bleiben.
 
 📖 **Dokumentation & Tutorials:** <https://behnamkaraj.github.io/messesync-releases/>
-– Erste Schritte, Messe-Dialog mit seinen vier Tabs, Lead-Import, Reise & Spesen,
+– Erste Schritte, Messe-Dialog mit seinen fünf Tabs, Lead-Import, Reise & Spesen,
 Server-Ablage und Antworten auf häufige Fragen.
 
 **Lizenz:** proprietäre Software, alle Rechte vorbehalten. Die aktuelle
@@ -133,8 +137,9 @@ Bildungseinrichtungen bleibt die Nutzung kostenlos. Details:
 
 | Plattform | Datei | Hinweis |
 |-----------|-------|---------|
-| **Windows 11, Windows 10 (x64)** | [`MesseSync-win_x64.zip`](../../releases/latest/download/MesseSync-win_x64.zip) | ZIP mit zwei Dateien (ca. 4,2 MB), keine Installation – setzt die **WebView2-Runtime** voraus (siehe *Systemanforderungen*) |
+| **Windows 11, Windows 10 (x64)** | [`MesseSync-win_x64.zip`](../../releases/latest/download/MesseSync-win_x64.zip) | ZIP mit Programm, `resources.neu` und Lizenzdateien (ca. 4,4 MB), keine Installation – setzt die **WebView2-Runtime** voraus (siehe *Systemanforderungen*) |
 | **Alle** | [`LIZENZ.txt`](../../releases/latest/download/LIZENZ.txt) | Lizenztext zum Aufbewahren und Weitergeben – gehört laut Lizenz § 2 in jede Weitergabe |
+| **Alle** | [`DRITTANBIETER-LIZENZEN.txt`](../../releases/latest/download/DRITTANBIETER-LIZENZEN.txt) | vollständige Copyright- und Lizenzhinweise der enthaltenen Open-Source-Komponenten |
 
 - Immer die **neueste** Version: [Latest Release](../../releases/latest)
 - Alle Versionen mit Änderungen: [Releases](../../releases)
@@ -207,6 +212,7 @@ MesseSync\                     ← hier liegt die EXE
 ├── MesseSync-win_x64.exe      ← Programm (ca. 2,4 MB)
 ├── resources.neu              ← Oberfläche, Sprachen, 7zip (ca. 7,9 MB)
 ├── LIZENZ.txt                 ← Lizenztext (bitte mitgeben)
+├── DRITTANBIETER-LIZENZEN.txt ← Copyright/Lizenzen der Open-Source-Komponenten
 ├── messesync-data\            ← Messen, Katalog, settings.json
 ├── messesync-backups\         ← ZIP-Backups
 └── .storage\                  ← Fenstergröße, Theme, Sprache
@@ -216,7 +222,9 @@ MesseSync\                     ← hier liegt die EXE
 der Vorabversion nur unverändert und **zusammen mit dem Lizenztext**. Die Datei
 wird bei jedem Release neu aus der `LICENSE` des Projekts erzeugt – der Wortlaut
 ist identisch, nur ohne Markdown-Zeichen, damit sie sich im Windows-Editor
-lesen lässt.
+lesen lässt. `DRITTANBIETER-LIZENZEN.txt` enthält die vollständigen Copyright- und
+Lizenzhinweise der Open-Source-Komponenten und wird bei Updates automatisch
+mit aktualisiert.
 
 Unter `C:\Program Files\` fehlen dafür in der Regel die Schreibrechte. Beim
 Aktualisieren wird nur die EXE ersetzt – diese Ordner bleiben unberührt.
@@ -467,8 +475,9 @@ catalog – including printing and Excel export.
 
 **Download:** [`MesseSync-win_x64.zip`](../../releases/latest/download/MesseSync-win_x64.zip)
 – Windows 10/11 (x64), portable, no installer, no admin rights. The ZIP contains
-two files that belong together: `MesseSync-win_x64.exe` (the program, ~2.4 MB)
-and `resources.neu` (UI, languages, 7zip, ~7.9 MB).
+the program `MesseSync-win_x64.exe`, `resources.neu` (UI, languages, 7zip),
+`LIZENZ.txt` and `DRITTANBIETER-LIZENZEN.txt`. Put the EXE and `resources.neu`
+together into the same folder; keep the licence files alongside them.
 
 > **Windows warns on first start – that is normal.** The build is not signed with
 > a paid certificate. Click **More info**, then **Run anyway**; both screens are
@@ -489,6 +498,7 @@ MesseSync\
 ├── MesseSync-win_x64.exe  ← program (~2.4 MB)
 ├── resources.neu          ← UI, languages, 7zip (~7.9 MB)
 ├── LIZENZ.txt             ← licence text (please keep and pass it on)
+├── DRITTANBIETER-LIZENZEN.txt ← third-party licences and copyright notices
 ├── messesync-data\        ← events, catalog, settings.json
 ├── messesync-backups\     ← ZIP backups
 └── .storage\              ← window size, theme, language
@@ -496,7 +506,8 @@ MesseSync\
 
 Every release also ships `LIZENZ.txt`, the plain-text version of the project's
 `LICENSE` – section 2 allows passing the pre-release on only unchanged and
-together with that licence text.
+together with that licence text – and `DRITTANBIETER-LIZENZEN.txt` with the full
+copyright and licence notices of all bundled open-source components.
 
 **Updating:** from 0.9.10 the app updates itself without touching the EXE – the
 update dialog downloads the release's `MesseSync-win-resources.neu` (~7.9 MB) into
