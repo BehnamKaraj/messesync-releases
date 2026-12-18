@@ -88,7 +88,7 @@ praktisch bedeutet, steht in der Tabelle direkt darunter.
 
 ### Was schon trägt – und was sich noch bewegt
 
-**Stand: Version 0.9.14 (Dezember 2026)**
+**Stand: Version 0.9.15 (Dezember 2026)**
 
 | Bereich | Stand |
 | --- | --- |
@@ -105,7 +105,7 @@ praktisch bedeutet, steht in der Tabelle direkt darunter.
 | **Einfach-Modus** *(neu in 0.9.12)* | **aufgeräumt:** Startbildschirm mit 6 statt 21 Bedienelementen (Rest über „Mehr …"), Messe-Dialog mit „Messe" + „Mehr …", neue Messe in 3 Feldern, Beispielmesse, Hilfe am Feld, 44-px-Knöpfe; Bestandsnutzer behalten „Alle Funktionen" |
 | **PDF & Ausgabe** *(neu in 0.9.12)* | Ausgabe-Knöpfe (PDF, Excel, E-Mail) einheitlich im Dialogfuß; Checkliste als eigenes PDF und im Messebericht gleich sortiert; Team-Infoblatt-PDF mit Titel-Seite, Seite je Abschnitt und Logo-Zeile; seit 0.9.14 Logo überall in derselben Größe |
 | **Start & Sprache** *(neu in 0.9.14)* | fragt beim ersten Start **zweisprachig** nach der Sprache (vorbelegt nach Windows-Sprache, Häkchen „nicht mehr fragen"); ruhigerer Start: Lade-Bildschirm sofort, bis die Tabelle wirklich steht |
-| **Zugangsdaten** *(neu in 0.9.14)* | KI-Schlüssel und SMTP-Passwort liegen getrennt in `messesync-data\secrets.dat`, unter Windows mit dem Windows-Benutzerkonto verschlüsselt (DPAPI); Backups enthalten sie nicht mehr |
+| **Zugangsdaten** *(neu in 0.9.14, korrigiert in 0.9.15)* | KI-Schlüssel und SMTP-Passwort liegen getrennt in `messesync-data\secrets.dat`, unter Windows mit dem Windows-Benutzerkonto verschlüsselt (DPAPI); Backups enthalten sie nicht mehr (in 0.9.14 blieb die Datei leer – in 0.9.15 behoben) |
 
 Das ist bewusst kein Kleingedrucktes: Die App ersetzt weder ERP noch
 Buchhaltung. Sie nimmt Ihnen die Zettelwirtschaft rund um die Messe ab – und
