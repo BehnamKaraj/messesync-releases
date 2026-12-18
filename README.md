@@ -88,7 +88,7 @@ praktisch bedeutet, steht in der Tabelle direkt darunter.
 
 ### Was schon trägt – und was sich noch bewegt
 
-**Stand: Version 0.9.15 (Dezember 2026)**
+**Stand: Version 0.9.16 (Dezember 2026)**
 
 | Bereich | Stand |
 | --- | --- |
@@ -96,6 +96,8 @@ praktisch bedeutet, steht in der Tabelle direkt darunter.
 | **Druck und Excel-Export** | vollständig – inklusive Reise- und Spesenaufstellung |
 | **Leads, Reise & Spesen, Mitarbeiterleitfaden** | **fertig für den Alltag** (seit 0.9.6/0.9.7): Lead-Import mit Spaltenzuordnung, Spesen mit Belegen, zweisprachiger Leitfaden mit „Mit Daten füllen“ |
 | **KI-Assistent** | **arbeitet:** Verbindung, Meine Prompts mit Vorlagen-Galerie, Prompt-Runner mit Ergebnis-Fenster, Nachfass-Mails an Messekontakte und Veranstalter, Checklisten-KI, „Messen finden“ – auch **ohne** Schlüssel nutzbar (Prompt zum Kopieren) |
+| **KI in 0.9.16** *(neu)* | **Vorwort fürs Team-Infoblatt** und **Budgetplan-Vorschlag** mit KI (Vorschau, Übernahme nur auf Klick, vorhandener Plan erst nach Rückfrage); **„Mit KI Messen finden“** direkt neben „+ Neue Messe“ (Suchjahr = offenes Arbeitsjahr, fehlende Jahre werden beim Übernehmen angelegt); Kopf-Knopf heißt **„KI einstellen“** (nur Verbindung + Meine Prompts); ist die KI aus, sind **alle KI-Knöpfe grau** |
+| **Aufgeräumt** *(neu in 0.9.16)* | Team-Infoblatt-Zeile wie Checklisten (Häkchen, kein Eingabefeld, „Bearbeiten“ nach der KI-Übernahme); „Budgetplan erstellen“ nur im Leerzustand; „Budgetplan löschen“ rot im Fuß links mit Warnung; **Rückgängig** auch für Budgetplan-Positionen und Veranstalter-Kontakte; „Gesamte Checkliste löschen“ entfernt (jede Aufgabe hat ihren Papierkorb mit Rückgängig); neue Texte stehen nach einem Neuladen sofort bereit |
 | **E-Mail-Versand** *(neu in 0.9.13)* | SMTP mit Port 465/TLS und STARTTLS, Test-Mail mit aktuellen Formularwerten, MIME mit Anhang; Empfänger aus Personal, Veranstalter-Kontakten und Adressbuch plus manuelle Adressen (optional ins Team-Adressbuch) |
 | **Server-Ablage** *(0.9.8, erweitert in 0.9.9)* | Messen **und** Stammdaten (Adressliste, Produktkatalog, Jahresbudgets) auf den **eigenen Server** spiegeln – mit Versionen, Abgleich über den Dateiinhalt, „Vom Server (n)“ und einer Leiste direkt in Adressbuch, Budget und Katalog. Voraussetzung: ein Ordner als **Netzlaufwerk mit Schreibrecht** |
 | **Oberfläche** | einheitliche Dialoggrößen, fester Kompakt-Standard (88 %), Fenster ab 960 × 560, Dark Mode – Feinschliff läuft an vier Stellen |
