@@ -88,7 +88,7 @@ praktisch bedeutet, steht in der Tabelle direkt darunter.
 
 ### Was schon trägt – und was sich noch bewegt
 
-**Stand: Version 0.9.13 (Dezember 2026)**
+**Stand: Version 0.9.14 (Dezember 2026)**
 
 | Bereich | Stand |
 | --- | --- |
@@ -100,10 +100,12 @@ praktisch bedeutet, steht in der Tabelle direkt darunter.
 | **Server-Ablage** *(0.9.8, erweitert in 0.9.9)* | Messen **und** Stammdaten (Adressliste, Produktkatalog, Jahresbudgets) auf den **eigenen Server** spiegeln – mit Versionen, Abgleich über den Dateiinhalt, „Vom Server (n)“ und einer Leiste direkt in Adressbuch, Budget und Katalog. Voraussetzung: ein Ordner als **Netzlaufwerk mit Schreibrecht** |
 | **Oberfläche** | einheitliche Dialoggrößen, fester Kompakt-Standard (88 %), Fenster ab 960 × 560, Dark Mode – Feinschliff läuft an vier Stellen |
 | **In-App-Update** *(neu in 0.9.10)* | **läuft:** der Knopf in der Kopfleiste meldet neue Versionen (Prüfung bei jedem Öffnen, höchstens alle 6 Stunden), lädt **ca. 7,9 MB** (`resources.neu`), prüft die **SHA256-Prüfsumme** und startet nach dem Austausch neu – die EXE wird dabei **nicht** angefasst. Installationen **bis 0.9.9** einmalig von Hand (siehe oben) |
-| **Sicherung, Import/Export** | funktionieren – **vor jedem Versionswechsel sichern**; der Import erhält Kundennummer/Vertragsnummer und überschreibt bestehende sowie neuere Bereiche nicht mehr |
+| **Sicherung, Import/Export** | funktionieren – **vor jedem Versionswechsel sichern**; der Import erhält Kundennummer/Vertragsnummer, überschreibt bestehende sowie neuere Bereiche nicht mehr und vergleicht seit 0.9.14 auch Checkliste, Reise & Spesen, Messekontakte, Nachbearbeitung, Budget, Team-Infoblatt und Belege (Inhalt statt laufender Nummer); Dateien einer **neueren** Version werden mit Hinweis abgelehnt |
 | **Bedienung** *(neu in 0.9.11)* | **ruhiger:** Erfolgsmeldungen erscheinen als kurze Einblendung (kein Wegklicken), Löschen lässt sich **5 Sekunden zurücknehmen** („Rückgängig") statt vorher nachzufragen, **Leads sind im PDF**, der Status „bestätigt/abgesagt" bleibt zuverlässig gespeichert |
 | **Einfach-Modus** *(neu in 0.9.12)* | **aufgeräumt:** Startbildschirm mit 6 statt 21 Bedienelementen (Rest über „Mehr …"), Messe-Dialog mit „Messe" + „Mehr …", neue Messe in 3 Feldern, Beispielmesse, Hilfe am Feld, 44-px-Knöpfe; Bestandsnutzer behalten „Alle Funktionen" |
-| **PDF & Ausgabe** *(neu in 0.9.12)* | Ausgabe-Knöpfe (PDF, Excel, E-Mail) einheitlich im Dialogfuß; Checkliste als eigenes PDF und im Messebericht gleich sortiert; Team-Infoblatt-PDF mit Titel-Seite, Seite je Abschnitt und Logo-Zeile |
+| **PDF & Ausgabe** *(neu in 0.9.12)* | Ausgabe-Knöpfe (PDF, Excel, E-Mail) einheitlich im Dialogfuß; Checkliste als eigenes PDF und im Messebericht gleich sortiert; Team-Infoblatt-PDF mit Titel-Seite, Seite je Abschnitt und Logo-Zeile; seit 0.9.14 Logo überall in derselben Größe |
+| **Start & Sprache** *(neu in 0.9.14)* | fragt beim ersten Start **zweisprachig** nach der Sprache (vorbelegt nach Windows-Sprache, Häkchen „nicht mehr fragen"); ruhigerer Start: Lade-Bildschirm sofort, bis die Tabelle wirklich steht |
+| **Zugangsdaten** *(neu in 0.9.14)* | KI-Schlüssel und SMTP-Passwort liegen getrennt in `messesync-data\secrets.dat`, unter Windows mit dem Windows-Benutzerkonto verschlüsselt (DPAPI); Backups enthalten sie nicht mehr |
 
 Das ist bewusst kein Kleingedrucktes: Die App ersetzt weder ERP noch
 Buchhaltung. Sie nimmt Ihnen die Zettelwirtschaft rund um die Messe ab – und
@@ -282,7 +284,9 @@ Zum Ausprobieren der KI-Funktionen ist ein eigener API-Schlüssel nötig
 > Der Update-Knopf in der Kopfleiste ist wieder da. Er lädt nur die
 > `MesseSync-win-resources.neu` (ca. 7,9 MB), prüft sie gegen die SHA256-Summe aus
 > dem Release und ersetzt damit die Ressourcen-Datei neben der EXE. Die App
-> startet anschließend neu – `messesync-data` bleibt unberührt.
+> startet anschließend neu – `messesync-data` bleibt unberührt. Läuft die neue
+> Oberfläche, entfernt sie die Rückfallkopie `resources.neu.bak` und den
+> Update-Ordner selbst; es bleibt kein alter Stand liegen.
 >
 > **Einmalig von Hand:** Installationen bis 0.9.9 haben die Ressourcen noch **in**
 > der EXE eingebettet und können das kleine Update nicht einspielen. Dort einmal
@@ -512,7 +516,8 @@ copyright and licence notices of all bundled open-source components.
 **Updating:** from 0.9.10 the app updates itself without touching the EXE – the
 update dialog downloads the release's `MesseSync-win-resources.neu` (~7.9 MB) into
 `messesync-updates\`, verifies it against the release's `sha256` digest, replaces
-`resources.neu` (the previous one is kept as `resources.neu.bak` for rollback) and
+`resources.neu` (the previous one is kept as `resources.neu.bak` until the new version has
+started; then the backup and the update folder are removed automatically) and
 restarts via `restartProcess()`. If the folder is not writable, the release has no
 checksum or the app runs as a development build, use **Download in browser**,
 then close MesseSync, replace the files and start the new EXE – the data folders
