@@ -88,7 +88,7 @@ praktisch bedeutet, steht in der Tabelle direkt darunter.
 
 ### Was schon trägt – und was sich noch bewegt
 
-**Stand: Version 0.9.18 (Dezember 2026)**
+**Stand: Version 0.9.19 (Dezember 2026)**
 
 | Bereich | Stand |
 | --- | --- |
@@ -96,7 +96,8 @@ praktisch bedeutet, steht in der Tabelle direkt darunter.
 | **Druck und Excel-Export** | vollständig – inklusive Reise- und Spesenaufstellung |
 | **Leads, Reise & Spesen, Mitarbeiterleitfaden** | **fertig für den Alltag** (seit 0.9.6/0.9.7): Lead-Import mit Spaltenzuordnung, Spesen mit Belegen, zweisprachiger Leitfaden mit „Mit Daten füllen“ |
 | **KI-Assistent** | **arbeitet:** Verbindung, Meine Prompts mit Vorlagen-Galerie, Prompt-Runner mit Ergebnis-Fenster, Nachfass-Mails an Messekontakte und Veranstalter, Checklisten-KI, „Messen finden“ – auch **ohne** Schlüssel nutzbar (Prompt zum Kopieren) |
-| **Korrektur in 0.9.18** *(neu)* | **Reise & Spesen:** kein horizontaler Balken mehr in der Positionstabelle – Datum, Kategorie und Beleg wieder vollständig lesbar, Betrag kompakt, Notiz breit; Eingabezeile oben ausgewogen |
+| **Statusleiste & Oberfläche in 0.9.19** *(neu)* | **Statusleiste** über der Tabelle: Statuszahlen der Jahresübersicht als Text („12 geplant", „4 kommend", „8 bestätigt", „2 abgesagt" …), Meldungen (ausgeblendete Messen, Firmenordner, Update) mit Punkten und Klapp-Knopf, Summen rechts – alles rollt im selben Takt, **Wechseltempo 10–60 s** einstellbar; **Anzeigeeinstellungen** mit drei Schaltern (Budget/Gesamtkosten, Nachrichten, Zahlen); **Kopf** in beiden Ansichten gleich hoch, weicher Ansichtwechsel (0,34 s), KI-Knopf heißt **„KI Einstellungen"**; **Firmenordner**: Abgleich erkennt Inhaltsänderungen zuverlässig, Badge „Firmenordner weiter", „Jetzt alle sichern", Suchfeld in der Server-Liste; **PDF-Tabellen** auf Prozent-Spalten (nichts läuft mehr über den Rand) |
+| **Korrektur in 0.9.18** | **Reise & Spesen:** kein horizontaler Balken mehr in der Positionstabelle – Datum, Kategorie und Beleg wieder vollständig lesbar, Betrag kompakt, Notiz breit; Eingabezeile oben ausgewogen |
 | **KI & Reise in 0.9.17** | **Reise & Spesen mit KI vorschlagen**: Positionen je Person und Kategorie, editierbare Vorschau, Personen-Auswahl (Alle übernehmen + Dropdown mit Suche), Prompt-Dropdown; **Übernahme hängt an, die Gesamtsumme wandert automatisch in die Kostenaufstellung** (vorhandene Reise-Kostenzeile wird aktualisiert); Betrag-Spalte kompakt, Notiz breiter; **Messekontakte:** nur noch **ein** KI-Knopf (Nachfass-Mail); **Veranstalter:** KI-Knopf mit Text „KI anwenden“; Kopf-Knopf **KI einstellen** mit eigenem Icon |
 | **Firmenordner & Einstellungen in 0.9.17** | „Verbindung testen“ erkennt einen Marker ohne Namen; Wolken-Badge pulsiert bei neuerem Serverstand und öffnet die markierte Serverzeile; Fokus-Prüfung meldet fehlenden Ordner und räumt alte Server-Angaben auf; Warnung in den Einstellungen oben im Bereich „Firmenordner“; einheitliche Hinweisboxen; Schalter „Firmenordner verwenden“ sperrt die Felder, neuer Schalter **„E-Mail-Versand aktivieren“** (aus = Standard-Mailprogramm) |
 | **KI in 0.9.16** | **Vorwort fürs Team-Infoblatt** und **Budgetplan-Vorschlag** mit KI (Vorschau, Übernahme nur auf Klick, vorhandener Plan erst nach Rückfrage); **„Mit KI Messen finden“** direkt neben „+ Neue Messe“ (Suchjahr = offenes Arbeitsjahr, fehlende Jahre werden beim Übernehmen angelegt); Kopf-Knopf heißt **„KI einstellen“** (nur Verbindung + Meine Prompts); ist die KI aus, sind **alle KI-Knöpfe grau** |
