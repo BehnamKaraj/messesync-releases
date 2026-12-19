@@ -2,18 +2,19 @@
 
 ![Einstellungen mit Währung, Darstellung, Sprache und SMTP](img/einstellungen.png)
 
-*Die Einstellungen: Währung, Darstellung, Vorschauzeitraum, Sprache – rechts der
-E-Mail-Versand.*
+*Die Einstellungen: links Programm-Optionen und E-Mail-Versand, rechts Firmenordner
+und Protokoll.*
 
 | Bereich | Wirkung |
 | --- | --- |
 | **Standard-Währung** | wird bei neuen Kostenpositionen vorausgewählt |
 | **Dark Mode** | dunkle Oberfläche; wirkt sofort, nicht nur nach dem Neustart |
+| **Hilfetexte an Knöpfen** | erklärt Knöpfe in Kopf- und Werkzeugleiste in der Vollansicht per Tooltip |
 | **Vorschauzeitraum** | legt fest, ab wann eine Messe den Status „Kommend“ bekommt |
 | **Sprache** | Deutsch oder Englisch für die gesamte Oberfläche |
-| **E-Mail-Versand (SMTP)** | nötig für „Messe senden“ und „E-Mail an Team“; mit Test-E-Mail prüfbar |
+| **E-Mail-Versand (SMTP)** | Schalter **E-Mail-Versand aktivieren**: aus → alle SMTP-Felder und der Test-Knopf sind gesperrt (Werte bleiben gespeichert; „Messe senden“ nutzt dann das Standard-Mailprogramm). Alte Einstellungen ohne Schalter gelten als an, sobald Server und Absender eingetragen sind. SMTP ist nötig für „Messe senden“ und „E-Mail an Team“; mit Test-E-Mail prüfbar (prüft die aktuell eingetragenen Werte, Speichern nicht nötig, zeigt während des Versands einen Lade-Hinweis), Felder stehen zweispaltig; Port 465 nutzt implizites SSL/TLS, andere SSL-Ports STARTTLS. Das **Passwort** liegt nicht in `settings.json`, sondern in `messesync-data\secrets.dat` (unter Windows mit dem Benutzerkonto verschlüsselt, **nicht** im Backup) |
 | **Protokoll & Diagnose** | schreibt ein Protokoll für die Fehlersuche und speichert es als Datei |
-| **Firmenordner** | optional: einen Ordner auf dem eigenen Server als Sicherung nutzen – nur als **Netzlaufwerk mit Laufwerksbuchstaben** und Schreibrecht, siehe [Firmenordner](server-ablage.md) |
+| **Firmenordner** | optional: einen Ordner auf dem eigenen Server als Sicherung nutzen – nur als **Netzlaufwerk mit Laufwerksbuchstaben** und Schreibrecht, siehe [Firmenordner](server-ablage.md); „Server-Messen anzeigen“ steuert Liste und Wolken-Badge. Schalter **Firmenordner verwenden** aus → Speicherort, Name, Knöpfe und „Server-Messen anzeigen“ sind gesperrt (Werte bleiben gespeichert). Beim Öffnen der Einstellungen wird der Ordner nur lesend geprüft; fehlt er, warnt der Bereich ganz oben (vor den Feldern, mit Warn-Icon), die Angaben bleiben gespeichert |
 
 ## Anzeigeeinstellungen
 
@@ -25,6 +26,23 @@ wird.*
 Über **Anzeigeeinstellungen** in der Kopfleiste bestimmen Sie, welche Spalten die
 Messe-Tabelle zeigt – praktisch, wenn auf einem kleinen Bildschirm nur Stand und
 Kosten interessieren.
+
+Der Bereich **Budget, Gesamtkosten und Statusleiste** hat **drei** Schalter:
+**Budget und Gesamtkosten anzeigen** steuert die Spalte „Budget“ und die
+Gesamtkosten (Summen in der Statusleiste und im PDF), **Nachrichten in der
+Statusleiste anzeigen** die Nachrichten (ausgeblendete Messen, Firmenordner,
+Update) und **Zahlen in der Statusleiste anzeigen** die Statuszahlen der
+Jahresübersicht links („12 geplant“, „4 kommend“, „8 bestätigt“, „2 abgesagt“ …
+– alle Messen des Jahres nach derselben Badge-Logik wie in der Tabelle,
+unabhängig von Tabellenfilter und Suche). Darunter stellt der Schieberegler
+**Wechseltempo der Statusleiste** ein, wie lange jede Zeile stehen bleibt
+(10–60 s, Vorgabe 10 s); das Tempo gilt gemeinsam für Zahlen, Meldungen und
+Summen. Was aus ist, wird nicht angezeigt und nichts erzeugt – ohne
+Budget/Gesamtkosten fehlen Spalte und Summenzeile im PDF, die Nachrichten
+bleiben; ohne Nachrichten bleiben Summen und Zahlen; ohne Zahlen bleibt der
+linke Ausgleichsplatz; sind **alle drei** aus, fehlt die Statusleiste samt
+Abstand. Das Speichern hier lässt die übrigen Einstellungen (Firmenordner,
+SMTP, Sprache, Darstellung, Währung, Vorschauzeitraum) unangetastet.
 
 ## Protokoll speichern
 
@@ -46,9 +64,9 @@ Werkzeugleiste.
 ## Dialoggrößen
 
 Dialoge, die nicht das ganze Fenster brauchen (Backup, Info, Anzeigeeinstellungen,
-Update, Messe senden, E-Mail-Entwurf, Firmenordner, Beleg-Vorschau), haben **eine
-gemeinsame Größe**: 1000 Pixel breit und mindestens 60 % der Fensterhöhe. Kleine
-Bestätigungen bleiben schmal (520 Pixel).
+Update, Messe senden, E-Mail-Entwurf, Checklisten-KI, Firmenordner, Beleg-Vorschau),
+haben **eine gemeinsame Größe**: 1000 Pixel breit und mindestens 60 % der
+Fensterhöhe. Kleine Bestätigungen bleiben schmal (520 Pixel).
 
 **Die PDF-Druckvorschau ist die Ausnahme:** Sie öffnet **so groß wie die
 Arbeitsflächen** – also praktisch im ganzen Fenster, mit demselben Abstand zum Rand und

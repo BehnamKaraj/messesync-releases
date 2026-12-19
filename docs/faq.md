@@ -21,8 +21,10 @@ Firmen-IT ist.
 Update-Knopf (Download-Symbol) in der Kopfleiste blau. Ein Klick öffnet den Dialog:
 Die App lädt die `MesseSync-win-resources.neu` (ca. 7,9 MB), prüft sie gegen die
 SHA256-Summe aus dem Release, ersetzt die Ressourcen-Datei neben der EXE und startet
-neu. Die alte Datei bleibt als `resources.neu.bak` für einen Rückweg liegen; der
-Datenordner `messesync-data` wird nicht angefasst – **vorher sichern** schadet trotzdem nie.
+neu. Sobald die neue Oberfläche läuft, räumt MesseSync selbst auf: die Rückfallkopie
+`resources.neu.bak` und der Update-Ordner `messesync-updates` werden gelöscht – es bleibt
+kein alter Stand liegen. Der Datenordner `messesync-data` wird nicht angefasst – **vorher
+sichern** schadet trotzdem nie.
 
 **Einmalig von Hand** (Installationen bis 0.9.9, deren Ressourcen noch in der EXE
 stecken): das ZIP von der
@@ -36,14 +38,24 @@ Versuch blockiert die nächste Prüfung nicht mehr.
 
 Sobald die Prüfung wieder eingeschaltet ist, erscheint bei einer neuen Version ein blauer Knopf
 in der Kopfleiste: darüber lässt sich das Update in der App herunterladen, prüfen und nach einem
-Neustart einspielen. Der bisherige Stand bleibt als Rollback-Kopie im Ordner
-`messesync-updates`.
+Neustart einspielen. Startet die neue Oberfläche nicht, bleibt die bisherige Datei als
+`resources.neu.bak` neben der EXE liegen und kann von Hand zurückkopiert werden; läuft sie,
+entfernt MesseSync die Sicherung und den Update-Ordner beim Start selbst.
 
 ## Wo liegen meine Daten, und was muss ich sichern?
 
 Alles liegt im Ordner `messesync-data` **neben** der Programmdatei. Eine Sicherung
 ist eine Kopie dieses Ordners. Bequemer: **Backup Verwaltung** in der Kopfleiste
 – dort lässt sich ein Backup anlegen, wiederherstellen und exportieren.
+
+## Wo liegen KI-Schlüssel und SMTP-Passwort?
+
+Nicht in `settings.json`, sondern in der eigenen Datei `messesync-data\secrets.dat`.
+Unter Windows verschlüsselt Windows (DPAPI) den Inhalt mit Ihrem Benutzerkonto – wer die
+Datei kopiert, kann sie auf einem anderen Rechner nicht lesen; dort muss der Schlüssel neu
+eingegeben werden. Die Backup Verwaltung lässt `secrets.dat` bewusst draußen, und auf den
+Firmenordner geht sie nie. Wer den Datenordner von Hand weitergibt, sollte die Datei
+vorher löschen.
 
 ## Kann ich MesseSync auf zwei Rechnern gleichzeitig nutzen?
 

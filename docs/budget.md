@@ -32,7 +32,21 @@ Holen rechnet der Dialog sofort neu. Siehe [Firmenordner](server-ablage.md).
 dahinter.*
 
 Den Budgetplan erreichen Sie aus dem Jahresbudget (Zeile anklicken) oder im
-Messe-Dialog über **BUDGETPLAN** im Feld *Status & Budget*.
+Messe-Dialog über **BUDGETPLAN** im Feld *Status & Budget*. Daneben steht **KI anwenden**:
+Damit schlägt der KI-Assistent Kategorien, Positionen und Netto-Beträge aus den Messe-Daten
+vor – übernommen wird nur auf Klick, ein vorhandener Plan erst nach Rückfrage (siehe
+[KI-Assistent](ki-assistent.md)).
+
+**Budgetplan erstellen** (die Vorlage) gibt es im Budgetplan nur, solange er leer ist.
+Sobald Kategorien darin stehen – von Hand oder aus der KI –, ist der Knopf ausgeblendet;
+dann bleibt **Budgetplan löschen** (rot, ganz links in der Fußzeile) und pro Kategorie
+**Position hinzufügen**. Vor dem Löschen warnt ein Dialog, dass der **gesamte** Budgetplan
+dieser Messe gelöscht wird – alle Kategorien und Positionen; das lässt sich nicht
+rückgängig machen.
+
+Einzelne Positionen löscht der Papierkorb an der Zeile. Unten erscheint 5 Sekunden lang
+**„Gelöscht.“** mit **Rückgängig** – ein Klick setzt die Zeile an ihre alte Stelle zurück.
+Gespeichert wird erst mit **Budget speichern**.
 
 ## Ist-Kosten
 

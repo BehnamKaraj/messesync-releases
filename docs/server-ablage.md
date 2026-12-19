@@ -84,10 +84,20 @@ Der Test schreibt eine kleine Probe und löscht sie sofort wieder. Ist der Ordne
 nicht erreichbar, antwortet MesseSync nach wenigen Sekunden – das Fenster bleibt
 bedienbar.
 
+Beim Öffnen der Einstellungen prüft MesseSync den eingetragenen Ordner **nur lesend**
+(ohne Schreibprobe) und zeigt ganz oben im Bereich „Firmenordner“ (vor allen Feldern, mit
+Warn-Icon und doppeltem farbigem Rahmen) eine deutliche Warnung, wenn er nicht mehr erreichbar ist: „Der Ordner … ist
+nicht erreichbar – existiert er noch? Bitte Laufwerk prüfen oder einen anderen Ordner
+wählen.“ Das Pfadfeld ist dann markiert. Die gespeicherten Angaben bleiben stehen – ein
+Laufwerk kann vorübergehend fehlen (VPN, Firmennetz) –, die Warnung verschwindet, sobald
+der Ordner wieder da ist.
+
 > **Tipp:** Ist der Schalter **Firmenordner verwenden** aus, bleibt der Firmenordner
 > überall unsichtbar: kein Knopf „Firmenordner …“ am Messedatensatz, kein
 > „Vom Server (n)“ über der Tabelle und keine Leiste in Adressbuch, Jahresbudget
-> und Produktkatalog. Eine gespeicherte Adresse allein schaltet nichts frei.
+> und Produktkatalog. Eine gespeicherte Adresse allein schaltet nichts frei. Im
+> Einstellungen-Dialog sind dann die übrigen Firmenordner-Felder samt
+> „Server-Messen anzeigen“ gesperrt – die Werte bleiben gespeichert.
 
 ## Im Büro, unterwegs, mit VPN
 
@@ -128,19 +138,24 @@ unangetastet und es wird nichts gelöscht.
 **Abgleichen** vergleicht Dateien **und ihren Inhalt** – kein Datum (Netzwerkpfade
 runden je nach Dateisystem), sondern ein **Prüfwert je Datei**. Dadurch fällt auch
 ein Stand auf, der genauso lang ist, aber anders lautet: `1.000,00 €` → `1.250,00 €`.
-Ältere Sicherungen ohne Prüfwert vergleicht MesseSync weiter über die Größe.
+Ältere Sicherungen ohne brauchbaren Prüfwert (auch solche, deren Prüfwert aus der
+fehlerhaften Berechnung bis 0.9.18 stammt) vergleicht MesseSync weiter über die
+Größe.
 
 | Anzeige | Bedeutung |
 | --- | --- |
-| „Lokal und Server sind gleich“ | nichts zu tun |
-| „Unterschiede: 1 nur lokal · 0 nur auf dem Server · 2 mit anderem Inhalt“ | hier entscheiden **Sie** |
-| „Auf dem Server liegt noch keine Sicherung“ | zuerst sichern |
+| „Lokal und Server haben denselben Inhalt (Server-Version 2) – nichts zu übertragen.“ | nichts zu tun; ein älterer eigener Abgleich-Stand wird dabei auf die Server-Version nachgezogen |
+| „Unterschiede: 1 nur lokal · 0 nur auf dem Server · 2 geändert.“ | hier entscheiden **Sie** |
+| „Auf dem Server liegt noch keine Sicherung …“ | zuerst sichern |
 
 **Vom Server übernehmen** ersetzt den lokalen Messe-Ordner durch den Serverstand.
 Vorher legt MesseSync **automatisch eine lokale Sicherung** an
 (`messesync-data/.server-mirror/backup/…`, drei Generationen). Danach schließt
 sich der Messe-Dialog und die Tabelle lädt neu – so kann kein „Speichern“ aus dem
-alten Stand die übernommenen Daten überschreiben.
+alten Stand die übernommenen Daten überschreiben. Der eigene Abgleich-Stand ist
+danach die Server-Version: Die offene Server-Liste wird sofort neu gelesen, sodass
+„der Server ist weiter“ und das Badge **Firmenordner weiter** ohne „Aktualisieren“
+verschwinden (dasselbe gilt nach **Wiederherstellen**).
 
 ## Versionen
 
@@ -151,16 +166,37 @@ nach einer lokalen Sicherung.
 ## Messen vom Server holen
 
 Über der Tabelle sitzt der Knopf **Vom Server (n)**. Die Zahl nennt die Messen, die
-im Firmenordner liegen und hier fehlen (oder älter sind als der Server). Ohne
+im Firmenordner liegen und hier fehlen (oder älter sind als der Server) – über alle
+Jahre, unabhängig davon, welches Jahr gerade in der Tabelle geöffnet ist. Ohne
 Firmenordner, ohne erreichbaren Ordner oder bei abgeschalteter Liste bleibt der Knopf
 aus – ein Knopf, der nichts tun kann, wäre nur Lärm.
 
-Der Dialog zeigt die Messen im Firmenordner mit Termin, Version und Datum.
+Liegt eine Messe **sowohl lokal als auch im Firmenordner**, erscheint in der Tabelle und in der Kartenansicht neben den Status-Badges ein kleines **Wolken-Badge** (Tooltip: „Auch im Firmenordner auf dem Server gespeichert“). So sieht man auf einen Blick, welche Messen zusätzlich gesichert sind. Das Symbol folgt denselben Einstellungen wie die Serverliste: Ist der Firmenordner aus, die Liste abgeschaltet oder der Server nicht erreichbar, wird keine Wolke gezeigt.
+
+Die Wolke ist ein **Knopf**: Ein Klick öffnet die Server-Liste und hebt dort die Zeile dieser Messe hervor (sie wird in die Mitte gescrollt). Ist der Serverstand neuer als der eigene Abgleichstand, **pulsiert** die Wolke und der Tooltip lautet „Neuer Serverstand – klicken zum Vergleichen“ (bei `prefers-reduced-motion` bleibt sie ruhig). In der **Statusleiste** über der Tabelle steht dazu eine Meldung mit Wolken-Icon: Liegen Messen im Firmenordner, heißt sie „Im Firmenordner liegen {anzahl} Messe(n)“; fehlen davon welche lokal, nennt sie die Zahl („Im Firmenordner liegen {anzahl} Messe(n) – {fehlend} nicht lokal“); ist ein Stand neuer als der eigene Abgleichstand, steht vorn „Neuer Stand im Firmenordner: {anzahl} Messe(n)“. Ist die Ablage leer oder nicht erreichbar, verschwindet die Meldung.
+
+Wird der Firmenordner gelöscht, das Netzlaufwerk getrennt oder ist der Server nicht mehr erreichbar, merkt MesseSync das beim Zurückkehren ins Fenster: Wolken-Badge und „Vom Server (n)“ verschwinden, und war der Ordner vorher erreichbar, sagt ein Hinweis deutlich, dass der Firmenordner nicht mehr erreichbar ist. Kommt er zurück, erscheinen Wolke und Liste beim nächsten Zurückkehren wieder. (Ohne Firmennetz ist „nicht erreichbar“ normal – siehe unten; dort bleibt es beim stillen Hinweis am Toolbar-Knopf.)
+
+Der Dialog zeigt **alle** Messen im Firmenordner mit Termin, Version und Datum; liegen
+Messen aus mehreren Jahren vor, lässt sich oben über **Jahr** filtern („Alle Jahre“ ist
+die Standardansicht). Ist der Serverstand neuer als der eigene Abgleich-Stand, steht
+neben dem **SERVER**-Badge ein amber **Firmenordner weiter** (darunter beide Versionen:
+„Server-Version 2 · bei dir Version 1 – der Server ist weiter“). Neben dem Jahr-Filter
+sitzt ein **Suchfeld** („Messe suchen …“): Es filtert nach dem Namen (auch Teiltreffer,
+ohne Groß/Klein) und wirkt mit dem Jahr zusammen; passt nichts, steht dort „Keine Messe
+gefunden – Suche oder Jahr ändern.“ (bei nur einer Messe bleibt die Suchzeile aus).
 **Übernehmen** holt eine Messe nach Rückfrage; auf dem Server wird dabei **nur
 gelesen**. Liegt dieselbe Messe schon lokal, führt der Weg über **auch lokal –
 vergleichen** in den Abgleich – mit lokaler Sicherung vor jedem Überschreiben.
 Nach dem Übernehmen bleibt der Dialog offen und nennt das Ergebnis;
-**Aktualisieren** liest die Liste neu.
+**Aktualisieren** liest die Liste neu – eine über die Wolke angesteuerte Zeile bleibt
+dabei markiert.
+
+**Jetzt alle sichern** (im Fuß des Dialogs) sichert **alle lokalen Messen aller Jahre**
+in einem Lauf auf den Firmenordner – jede Messe wie beim Einzelknopf mit neuer Version
+(die letzten fünf bleiben). Vorher fragt MesseSync nach und nennt die Zahl; eine Messe,
+die sich nicht sichern lässt, bricht den Lauf nicht ab – das Ergebnis nennt, wie viele
+gesichert wurden und wie viele nicht (Einzelheiten im Protokoll).
 
 ## Eigener Abgleich-Stand
 
@@ -169,6 +205,12 @@ abgeglichen hat (`messesync-data/.server-mirror/state/…`). Ist der Server weit
 steht das amber in der Firmenordner-Zeile („Server-Version 8 · bei dir 6“). Ein frisch
 eingerichteter Rechner behauptet nichts, was er nicht weiß – dort fehlt der
 Vergleichswert und es wird nicht gewarnt.
+
+Sichert ein Kollege denselben Stand noch einmal (Inhalt gleich, Version höher),
+meldet der Abgleich **gleichen Inhalt**. Mit **Abgleichen** holen Sie den Stand auf
+die Server-Version ein – die amber Warnung und das Badge **Firmenordner weiter**
+verstummen, weil es nichts zu übertragen gibt. Das **Öffnen** des Dialogs allein
+ändert den Stand nicht; bei echten Unterschieden bleibt er stehen.
 
 ## Stammdaten: Adressliste, Katalog, Jahresbudgets
 
@@ -200,7 +242,7 @@ zwei Rechnern bearbeiten.
 
 ```
 \\Server\MesseSync\
-├── _team.json                          Marker des Firmenordners (Firmenname)
+├── _team.json                          Marker des Firmenordners (Name, der ihn angelegt hat)
 ├── _index\{jahr}.json                  Messeliste des Jahres (Cache, wird neu gebaut)
 ├── events\{jahr}\{slug}\               Messe-Ordner, exakt wie lokal
 ├── _meta\{jahr}\{slug}.json            Version, wer/wann/Rechner, Dateiliste mit Prüfwert
@@ -215,14 +257,21 @@ zwei Rechnern bearbeiten.
 `_index\{jahr}.json` ist **nur** eine Abkürzung, damit die Messeliste schnell
 erscheint. Fehlt sie, baut MesseSync sie aus den `_meta`-Dateien neu auf.
 
+`_team.json` legt die erste Sicherung an und trägt den Namen aus „Ihr Name für den
+Firmenordner“ ein. War der Name beim ersten Sichern noch leer, gilt der Ordner
+trotzdem als **angelegt** („Verbindung testen“ meldet dann „angelegt (noch kein Name
+hinterlegt)“); die nächste Sicherung trägt den Namen nach. Ein vorhandener Name
+bleibt stehen – er sagt, wer die Ablage angelegt hat.
+
 Alles sind gewöhnliche Dateien: Die IT kann den Ordner im Explorer ansehen, mit
 jedem Werkzeug sichern und zur Not mit einem ZIP weitergeben. Es gibt keine
 eigene Datenbank und kein Containerformat.
 
 ## Was **nicht** auf den Server geht
 
-- `settings.json` – enthält den Schlüssel des KI-Assistenten und das
-  SMTP-Passwort. Er wird **nie** kopiert.
+- `settings.json` und `secrets.dat` – in `secrets.dat` stehen der Schlüssel des
+  KI-Assistenten und das SMTP-Passwort (unter Windows verschlüsselt). Beide werden **nie**
+  kopiert.
 - `app_config.json` – „zuletzt gewähltes Jahr“ ist pro Rechner sinnvoll.
 - `messesync-data\.server-mirror\` – der lokale Abgleich-Stand und die lokalen
   Sicherungen beschreiben genau diesen Rechner.

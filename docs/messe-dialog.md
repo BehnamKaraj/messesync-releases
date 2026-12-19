@@ -4,14 +4,15 @@ Der Messe-Dialog ist das Herz von MesseSync: Alles, was zu einer Messe gehört,
 hängt hier an einem Ort. Sie öffnen ihn über **Details** in der Zeile einer
 Messe.
 
-Oben stehen Name, Ort und Zeitraum, darunter vier Tabs:
+Oben stehen Name, Ort und Zeitraum, darunter fünf Tabs:
 
 | Tab | Inhalt |
 | --- | --- |
 | **Messe** | Stammdaten, Messedaten, Management, Zusatzinfos, Notizen – zusätzlich Status, Kostenrahmen und die PDF-Druckauswahl |
 | **Veranstalter** | Ausrichter, Ansprechpartner, Dokumente des Veranstalters |
-| **Reise & Spesen** | Reisepositionen je Person mit Datum, Kategorie, Betrag und Beleg |
+| **Reise & Spesen** | Reisepositionen je Person mit Datum, Kategorie, Betrag und Beleg – mit **KI anwenden** für einen Vorschlag |
 | **Messekontakte** | Kontakte vom Messestand – erfassen, importieren, nachfassen |
+| **Nachbearbeitung** | Messeziele (Soll) und Soll-Ist-Vergleich nach der Messe |
 
 ## Tab „Messe“
 
@@ -25,7 +26,7 @@ Der bisherige Dialog, unverändert vollständig:
 
 - **Stammdaten:** Name, Stadt, Land, Zeitraum, Status
 - **Messedaten:** Halle, Stand, Standgröße, Standnummer
-- **Management:** Kosten, Personal, Ausstellungsstücke, Team-Infoblatt, Checkliste
+- **Management:** Kosten, Personal, Ausstellungsstücke, Team-Infoblatt, Checkliste – neben *Checkliste erstellen/bearbeiten* öffnet **KI anwenden** einen kleinen Dialog, der Aufgaben für die Checkliste vorschlägt (siehe [KI-Assistent](ki-assistent.md))
 - **Zusatzinfos und Notizen**
 
 Rechts neben den Notizen liegen **Status und Budget** (Plan · Ist · Rest) sowie
@@ -48,7 +49,7 @@ oder als Vorlage für die nächste Ausgabe.
 Ansprechpartner des Veranstalters und seine Dokumente.*
 
 - **Ausrichter:** Name, Website, E-Mail, Adresse, Kundennummer, Vertragsnummer
-- **E-Mail-Zeile mit zwei Knöpfen:** der Briefumschlag öffnet das Mailprogramm mit der Adresse und dem Messenamen als Betreff; der **Blitz** daneben entwirft die Nachfass-Mail aus den Daten der Messe (siehe [KI-Assistent](ki-assistent.md))
+- **E-Mail-Zeile mit zwei Knöpfen:** der Briefumschlag öffnet das Mailprogramm mit der Adresse und dem Messenamen als Betreff; der Knopf **KI anwenden** (Sparkle-Symbol) daneben entwirft die Nachfass-Mail aus den Daten der Messe (siehe [KI-Assistent](ki-assistent.md))
 - **Ansprechpartner:** die Kontakte des Veranstalters, mit einem Klick aus dem
   Adressbuch übernommen
 - **Dokumente:** Anmeldung, Standordnung, AGB – abgelegt in der eigenen Kategorie
@@ -74,8 +75,10 @@ Jede Zeile ist eine **Position**: Person · Datum · Kategorie · Betrag · Noti
 Beleg. So lassen sich Anreise, Hotel, Verpflegung und Nebenkosten einzeln
 nachvollziehen, statt nur eine Summe je Person zu führen.
 
-- **Kopfleiste über den Eingaben:** Personal übernehmen, Belege öffnen,
-  Excel-Export, Beträge in die Kosten übernehmen
+- **Kopfleiste über den Eingaben:** **KI anwenden** (schlägt Positionen je Person und
+  Kategorie vor – editierbare Vorschau, Übernahme nur auf Klick, die Gesamtsumme wandert
+  automatisch in die Kostenaufstellung; siehe [KI-Assistent](ki-assistent.md)), Personal
+  übernehmen, Belege öffnen, Excel-Export, Beträge in die Kosten übernehmen
 - **Belege** werden als Dokumente in der Kategorie *Reisebelege* abgelegt – keine
   Bilddateien in der Datendatei
 - **Duplizieren** je Zeile übernimmt eine Position ohne Betrag und Beleg
@@ -88,7 +91,7 @@ nachvollziehen, statt nur eine Summe je Person zu führen.
 ![Der Tab „Messekontakte“ mit Suche, Filtern und der Messekontakt-Tabelle](img/messe-tab-leads.png)
 
 *Der Tab „Messekontakte“: oben Suche und Filter (Qualität, Nachbereitung, Reihenfolge),
-darunter die Tabelle mit E-Mail, Telefon, Mitarbeiter und den Knöpfen Auge, Mail, Blitz
+darunter die Tabelle mit E-Mail, Telefon, Mitarbeiter und den Knöpfen Auge, Mail, Sparkle
 und Löschen.*
 
 Messekontakte sind Kontakte vom Messestand – Interessenten, mit denen Sie nachfassen
@@ -105,11 +108,20 @@ wird, nur weil er auf der Liste steht.
 - **Suche, Filter und Sortierung:** über alle Felder, nach Qualität (A–C) und
   Nachbereitungsstatus
 
-- **Nachfass-Mail entwerfen:** der **Blitz** je Zeile baut aus Messe und Messekontakt einen fertigen Prompt – kopieren oder von der KI schreiben lassen; „Als E-Mail senden“ öffnet das Mailprogramm mit Empfänger, Betreff und Text (siehe [KI-Assistent](ki-assistent.md))
+- **Nachfass-Mail entwerfen:** das **Sparkle-Symbol** je Zeile baut aus Messe und Messekontakt einen fertigen Prompt – kopieren oder von der KI schreiben lassen; „Als E-Mail senden“ öffnet das Mailprogramm mit Empfänger, Betreff und Text (siehe [KI-Assistent](ki-assistent.md))
 
 ![Notiz-Fenster mit dem vollständigen Text eines Messekontakts](img/leads-notiz.png)
 
 *Das Auge öffnet die ganze Notiz – in der Tabellenzelle wäre sie abgeschnitten.*
+
+## Tab „Nachbearbeitung“
+
+Im Tab **Nachbearbeitung** halten Sie nach der Messe fest, was erreicht wurde:
+Messeziele (Soll) und den automatischen **Soll-Ist-Vergleich** aus den
+Messekontakten (Qualität A/B/C), den Ist-Kosten, manuell erfassten Terminen und
+der Budget-Obergrenze. Dazu kommen qualitative Felder wie Wettbewerb, Logistik,
+Fazit und Empfehlung. Gespeichert wird automatisch beim Ändern; der Bericht kann
+über die Druckauswahl als eigener Abschnitt im Messe-PDF erscheinen.
 
 ## Drucken und PDF
 

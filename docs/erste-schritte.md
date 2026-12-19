@@ -33,14 +33,26 @@ ausführen**. Der Knopf „Trotzdem ausführen“ erscheint **erst**, nachdem Si
 Beim ersten Start legt MesseSync den Ordner `messesync-data` neben der
 Programmdatei an – dort liegen alle Ihre Daten.
 
+## Sprache beim ersten Start
+
+Beim ersten Start fragt MesseSync nach der Sprache der Oberfläche – der Dialog
+ist zweisprachig (Deutsch und Englisch nebeneinander) und zeigt Version und
+Lizenzhinweis. Vorbelegt ist die Sprache Ihres Windows: Deutsch nur bei deutscher
+Anzeigesprache, sonst Englisch. **Weiter** übernimmt die Auswahl, **Später**
+startet in der vorbelegten Sprache. Das Häkchen **„Beim nächsten Start nicht mehr
+fragen“** schaltet die Frage dauerhaft ab – ohne Häkchen erscheint sie beim
+nächsten Start wieder. Die Sprache lässt sich jederzeit in den **Einstellungen**
+ändern.
+
 ## Wo liegen meine Daten?
 
 | Ordner / Datei | Inhalt |
 | --- | --- |
-| `messesync-data\` | Ihre Messen (je Jahr und Messe ein eigener Ordner), Budgetpläne, `contacts.json` (Adressbuch), `settings.json` (Einstellungen), `app.log` (Protokoll) |
-| `messesync-updates\` | nur beim In-App-Update: heruntergeladene Datei, Tausch-Helfer, Rollback-Kopie |
+| `messesync-data\` | Ihre Messen (je Jahr und Messe ein eigener Ordner), Budgetpläne, `contacts.json` (Adressbuch), `settings.json` (Einstellungen), `secrets.dat` (Zugangsdaten, unter Windows verschlüsselt), `app.log` (Protokoll) |
+| `messesync-updates\` | nur während des In-App-Updates: heruntergeladene Datei, Tausch-Helfer, Rollback-Kopie – wird nach dem ersten erfolgreichen Start der neuen Version automatisch geleert |
 | `messesync-backups\` | Zwischenspeicher für Hilfsprogramme (z. B. 7-Zip) |
 | `LIZENZ.txt` | Lizenztext – gehört bei jeder Weitergabe dazu |
+| `DRITTANBIETER-LIZENZEN.txt` | vollständige Copyright- und Lizenzhinweise der Open-Source-Komponenten |
 
 Der komplette Ordner `messesync-data` ist Ihre Sicherung: kopieren, fertig.
 
@@ -91,7 +103,9 @@ Update-Knopf. Ein Klick öffnet den Update-Dialog:
 
 - **Herunterladen** lädt die neue Programmdatei nach `messesync-updates\`, prüft
   die Prüfsumme und tauscht sie nach **Jetzt neu starten** aus
-- die bisherige Datei bleibt als Rollback-Kopie liegen
+- die bisherige Datei wird bis zum ersten erfolgreichen Start der neuen Version als
+  `resources.neu.bak` aufbewahrt (Rückweg bei Startproblemen) und danach zusammen mit
+  dem Update-Ordner automatisch gelöscht
 - ist der Ordner nicht beschreibbar oder fehlt die Prüfsumme, führt
   **Im Browser herunterladen** zur Release-Seite
 

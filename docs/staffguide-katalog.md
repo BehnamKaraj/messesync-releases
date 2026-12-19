@@ -10,6 +10,13 @@ Das Team-Infoblatt öffnen Sie im Messe-Dialog im Bereich *Management*
 gefüllt, und lässt sich als PDF ausgeben – so hat das Team am Stand ein Blatt
 statt zehn Zurufe.
 
+Die Zeile **Team-Infoblatt** trägt ein Häkchen wie die Checkliste. Solange nichts
+gespeichert ist, heißt der Knopf **Erstellen**; sobald ein Dokument oder ein übernommenes
+Vorwort vorliegt, **Bearbeiten**. Daneben steht **KI anwenden**: Damit schreibt der
+KI-Assistent das **Vorwort** (Deutsch und Englisch) aus Messe, Zeitraum und Team; die
+Übernahme ersetzt nur die Vorwort-Stelle, alles andere bleibt unverändert (siehe
+[KI-Assistent](ki-assistent.md)).
+
 ![Das Team-Infoblatt mit dem zweisprachigen Aufbau](img/staffguide.png)
 
 *Das Team-Infoblatt mit den Daten aus der Messe: Vorwort, Eckdaten, Unterkunft,

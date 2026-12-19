@@ -8,7 +8,7 @@
 Software**: Funktionen kommen hinzu und können sich ändern, Datenformate können
 sich zwischen Versionen anpassen. Wenn Sie schon echte Messen damit führen,
 sichern Sie regelmäßig (Sicherung als ZIP). Was hier beschrieben ist, ist geprüft
-und beschreibt den Stand von Version **0.9.9** – der Rest kommt Schritt für
+und beschreibt den Stand von Version **0.9.19** – der Rest kommt Schritt für
 Schritt.
 
 !> **Diese Dokumentation ist noch nicht vollständig.** Sie deckt nicht alles ab,
@@ -20,16 +20,16 @@ etwas vermissen oder nicht weiterkommen: kurz melden, dann wird es ergänzt.
 MesseSync ist mit `0.9.x` eine **Vorabversion in Entwicklung** – keine fertige
 Software. Das ist keine Floskel, sondern heißt praktisch:
 
-**Stand: Version 0.9.9 (Dezember 2026)**
+**Stand: Version 0.9.19 (Dezember 2026)** – die nächsten Schritte folgen.
 
 | Bereich | Stand |
 | --- | --- |
 | **Messen, Kosten, Budget, Personal, Ausstellungsstücke, Adressbuch, Katalog** | Kernfunktionen – hier ist nichts mehr im Umbau |
 | **Druck und Excel-Export** | vollständig – inklusive Reise- und Spesenaufstellung |
 | **Messekontakte, Reise & Spesen, Team-Infoblatt** | **fertig für den Alltag** (seit 0.9.6/0.9.7): Messekontakt-Import mit Spaltenzuordnung, Spesen mit Belegen, zweisprachiges Team-Infoblatt mit Eckdaten-Tab und Editor (automatisch aus den Messe-Daten gefüllt) |
-| **KI-Assistent** | **arbeitet:** Nachfass-Mails an Messekontakte und an den Veranstalter, Prompt-Bibliothek, „Messen finden" – auch **ohne** Schlüssel nutzbar (Prompt zum Kopieren) |
-| **Firmenordner** *(0.9.8, erweitert in 0.9.9)* | Messen **und** Stammdaten (Adressliste, Katalog, Jahresbudgets) auf den **eigenen Server** spiegeln – mit Versionen, Abgleich über den Dateiinhalt und einer Leiste direkt in Adressbuch, Budget und Katalog. Einzige Voraussetzung: ein Ordner als **Netzlaufwerk mit Schreibrecht** |
-| **Oberfläche** | einheitliche Dialoggrößen, fester Kompakt-Standard (88 %), Fenster ab 960 × 560, Dark Mode – Feinschliff läuft an vier Stellen |
+| **KI-Assistent** | **arbeitet:** Nachfass-Mails an Messekontakte und an den Veranstalter, Prompt-Bibliothek, „Messen finden", Checklisten-/Budgetplan-/Team-Infoblatt-Vorschläge und **Reise- & Spesenpositionen** – auch **ohne** Schlüssel nutzbar (Prompt zum Kopieren) |
+| **Firmenordner** *(seit 0.9.8, laufend erweitert)* | Messen **und** Stammdaten (Adressliste, Katalog, Jahresbudgets) auf den **eigenen Server** spiegeln – mit Versionen, Abgleich über den Dateiinhalt und einer Leiste direkt in Adressbuch, Budget und Katalog. Messen aus allen Jahren lassen sich im Dialog „Messen im Firmenordner“ ansehen und nach Jahr filtern; lokal zusätzlich gesicherte Messen tragen ein Wolken-Badge. Einzige Voraussetzung: ein Ordner als **Netzlaufwerk mit Schreibrecht** |
+| **Oberfläche** | einheitliche Dialoggrößen, fester Kompakt-Standard (88 %), Fenster ab 960 × 560, Dark Mode, Einfach-Modus – Feinschliff läuft weiter |
 | **Sicherung, Import/Export, In-App-Update** | funktionieren – **vor jedem Versionswechsel sichern** |
 
 **Was das für Ihre Daten bedeutet:** Datenformate können sich zwischen Versionen
@@ -53,7 +53,7 @@ was bis Version 1.0 gebaut wird. Dafür gibt es die
 | --- | --- |
 | MesseSync zum ersten Mal starten | [Erste Schritte](erste-schritte.md) |
 | eine Frage stellen oder eine Idee melden | [Diskussionen](https://github.com/BehnamKaraj/messesync-releases/discussions) |
-| wissen, was die vier Tabs im Messe-Dialog machen | [Der Messe-Dialog](messe-dialog.md) |
+| wissen, was die fünf Tabs im Messe-Dialog machen | [Der Messe-Dialog](messe-dialog.md) |
 | Budget und Kosten planen | [Budget & Kosten](budget.md) |
 | Personal und Ausstellungsstücke pflegen | [Personal & Ausstellungsstücke](personal-exponate.md) |
 | eine Messe in ein anderes Jahr übernehmen | [Import & Export](import-export.md) |
@@ -70,21 +70,27 @@ Standleitung – oben rechts Gesamtsumme und Jahresbudget.*
 ## Was MesseSync kann
 
 - **Messen planen:** Stammdaten, Status, Kosten, Checklisten mit Fristen, Notizen
-- **Messe-Dialog mit vier Tabs:** Messe · Veranstalter · Reise & Spesen · Messekontakte
+- **Statusleiste über der Tabelle:** Statuszahlen der Jahresübersicht („12 geplant",
+  „4 kommend", „8 bestätigt", „2 abgesagt" …), Meldungen (ausgeblendete Messen,
+  Firmenordner, Update) und Summen – Wechseltempo 10–60 s einstellbar
+- **Messe-Dialog mit fünf Tabs:** Messe · Veranstalter · Reise & Spesen · Messekontakte · Nachbearbeitung
 - **Reise & Spesen** als einzelne Positionen (Person, Datum, Kategorie, Betrag,
-  Notiz, Beleg) – mit Summenzeile, Excel-Export und eigenem Abschnitt im PDF
+  Notiz, Beleg) – mit Summenzeile, Excel-Export, eigenem Abschnitt im PDF und
+  **KI anwenden** für einen editierbaren Vorschlag (Summe automatisch in der
+  Kostenaufstellung)
 - **Messekontakte** erfassen und aus vorhandenen Excel-Listen importieren, inklusive
   Dublettenprüfung
 - **Aussteller-Bereiche:** Personal, Ausstellungsstücke, Produktkatalog, Team-Infoblatt
 - **Adressbuch**, **Sicherung als ZIP**, **Import/Export**, **Berichte als PDF**
 - **Optionaler KI-Assistent** (lokal oder mit eigenem Schlüssel): Messen finden,
-  E-Mail-Entwürfe an Messekontakte und Veranstalter.
+  E-Mail-Entwürfe an Messekontakte und Veranstalter mit umschaltbarem Anlass,
+  Checklisten-, Budgetplan-, Team-Infoblatt- und Reise-&-Spesen-Vorschläge.
   Vorschläge werden nur nach Bestätigung übernommen – und ohne Einrichtung
   funktioniert jeder Ablauf über einen kopierten Prompt, komplett offline
 
 ## Stand dieser Dokumentation
 
-Diese Anleitung beschreibt **Version 0.9.9** (Dezember 2026). Screenshots zeigen
+Diese Anleitung beschreibt **Version 0.9.19** (Dezember 2026). Screenshots zeigen
 den mitgelieferten Demo-Datensatz, nicht echte Kundendaten.
 
 Im Programm selbst gibt es unter **Dokumentation** (Fragezeichen-Symbol) eine

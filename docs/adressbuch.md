@@ -12,6 +12,7 @@ Das Adressbuch ist die zentrale Personenliste und liegt im Hauptfenster
 - die **Personalaufstellung** einer Messe (*Aus Adressbuch*)
 - der Tab **Reise & Spesen** (*Personal übernehmen*)
 - die **Ansprechpartner** des Veranstalters im Tab *Veranstalter*
+- die **Empfänger-Auswahl** bei **Messe senden** (neben Personal und Veranstalter-Kontakten; weitere Adressen können dort von Hand eingetragen und per Häkchen ins Team-Adressbuch aufgenommen werden)
 
 **Messekontakte sind etwas anderes.** Sie liegen bewusst getrennt je Messe, damit ein
 Kontakt vom Messestand nicht automatisch im Adressbuch landet. Wenn aus einem
