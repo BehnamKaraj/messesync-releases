@@ -106,7 +106,7 @@ praktisch bedeutet, steht in der Tabelle direkt darunter.
 | **E-Mail-Versand** *(neu in 0.9.13)* | SMTP mit Port 465/TLS und STARTTLS, Test-Mail mit aktuellen Formularwerten, MIME mit Anhang; Empfänger aus Personal, Veranstalter-Kontakten und Adressbuch plus manuelle Adressen (optional ins Team-Adressbuch) |
 | **Server-Ablage** *(0.9.8, erweitert in 0.9.9)* | Messen **und** Stammdaten (Adressliste, Produktkatalog, Jahresbudgets) auf den **eigenen Server** spiegeln – mit Versionen, Abgleich über den Dateiinhalt, „Vom Server (n)“ und einer Leiste direkt in Adressbuch, Budget und Katalog. Voraussetzung: ein Ordner als **Netzlaufwerk mit Schreibrecht** |
 | **Oberfläche** | einheitliche Dialoggrößen, fester Kompakt-Standard (88 %), Fenster ab 960 × 560, Dark Mode – Feinschliff läuft an vier Stellen |
-| **In-App-Update** *(neu in 0.9.10)* | **läuft:** der Knopf in der Kopfleiste meldet neue Versionen (Prüfung bei jedem Öffnen, höchstens alle 6 Stunden), lädt **ca. 7,9 MB** (`resources.neu`), prüft die **SHA256-Prüfsumme** und startet nach dem Austausch neu – die EXE wird dabei **nicht** angefasst. Installationen **bis 0.9.9** einmalig von Hand (siehe oben) |
+| **In-App-Update** *(neu in 0.9.10)* | **läuft:** der Auslöser **System** in der Kopfleiste meldet neue Versionen (Prüfung beim Start und bei jedem Öffnen, höchstens **einmal pro Stunde**; erkennt auch ein **nachgebessertes Paket zur selben Version**), lädt **ca. 8 MB** (`resources.neu`), prüft die **SHA256-Prüfsumme** und startet nach dem Austausch neu – die EXE wird dabei **nicht** angefasst. Installationen **bis 0.9.9** einmalig von Hand (siehe oben) |
 | **Sicherung, Import/Export** | funktionieren – **vor jedem Versionswechsel sichern**; der Import erhält Kundennummer/Vertragsnummer, überschreibt bestehende sowie neuere Bereiche nicht mehr und vergleicht seit 0.9.14 auch Checkliste, Reise & Spesen, Messekontakte, Nachbearbeitung, Budget, Team-Infoblatt und Belege (Inhalt statt laufender Nummer); Dateien einer **neueren** Version werden mit Hinweis abgelehnt |
 | **Bedienung** *(neu in 0.9.11)* | **ruhiger:** Erfolgsmeldungen erscheinen als kurze Einblendung (kein Wegklicken), Löschen lässt sich **5 Sekunden zurücknehmen** („Rückgängig") statt vorher nachzufragen, **Leads sind im PDF**, der Status „bestätigt/abgesagt" bleibt zuverlässig gespeichert |
 | **Einfach-Modus** *(neu in 0.9.12)* | **aufgeräumt:** Startbildschirm mit 6 statt 21 Bedienelementen (Rest über „Mehr …"), Messe-Dialog mit „Messe" + „Mehr …", neue Messe in 3 Feldern, Beispielmesse, Hilfe am Feld, 44-px-Knöpfe; Bestandsnutzer behalten „Alle Funktionen" |
@@ -313,12 +313,12 @@ abgebrochenen Download): [`MesseSync-win-resources.neu`](../../releases/latest/d
 herunterladen, die App beenden, die Datei als `resources.neu` neben die EXE legen
 (die alte überschreiben) und die App neu starten.
 
-**So funktioniert es, sobald die Prüfung wieder eingeschaltet ist:**
+**So funktioniert die Prüfung:**
 
 MesseSync prüft selbst, ob eine neuere Version vorliegt:
 
-- **Wann:** beim Start – höchstens einmal pro 6 Stunden – und jederzeit über
-  den **Update-Button** (Download-Symbol) in der Kopfleiste.
+- **Wann:** beim Start – höchstens einmal pro Stunde – und jederzeit über
+  den **Update-Eintrag** (Download-Symbol) im Kopf-Menü **System**.
 - **Wie:** ein einzelner HTTPS-Aufruf an die GitHub-API dieses Repositories
   (`releases/latest`), ohne Anmeldung und ohne Token, mit 8 Sekunden Deadline.
 - **Anzeige:** Liegt eine neuere Version vor, färbt sich der Button **blau** und
@@ -330,10 +330,14 @@ MesseSync prüft selbst, ob eine neuere Version vorliegt:
   `"updateCheckEnabled": false`.
 - **Anderer Kanal:** in derselben Datei → `"updateRepo": "eigentuemer/repo"`.
 
-Ein Release mit derselben Versionsnummer wie die laufende App gilt **nicht** als
-Update – ein Hinweis erscheint erst bei einer echt höheren Version.
+Ein Release mit **derselben Versionsnummer** wie die laufende App gilt nur dann nicht als
+Update, wenn das Paket identisch ist: Wird ein Release in place nachgebessert (gleiches Tag,
+neu gebaute `MesseSync-win-resources.neu`), meldet die App das **nachgebesserte Paket** wie
+ein Update – sie vergleicht dafür die SHA256-Summe des Release-Pakets mit der eigenen
+`resources.neu`. Nach dem Einspielen sind beide Summen gleich, der Hinweis verschwindet
+also von selbst.
 
-**Ablauf beim Aktualisieren in der App (sobald die Prüfung wieder aktiv ist):**
+**Ablauf beim Aktualisieren in der App:**
 
 1. Optional vorher ein Backup anlegen (Download-Symbol → *Neues Backup*).
 2. Im Update-Dialog auf **Herunterladen** klicken – die Datei landet in
@@ -533,9 +537,11 @@ Installations **up to 0.9.9** embed their resources in the EXE and must switch t
 the two-file layout manually **once** (download the ZIP, replace EXE and
 `resources.neu`); afterwards they receive the small updates automatically.
 This repository is the official update channel: the app checks
-`releases/latest` at most once per 6 hours (it can be disabled with
-`"updateCheckEnabled": false` in `messesync-data\settings.json`) and only
-highlights the header's update button when a genuinely newer version exists.
+`releases/latest` at the start – at most once per hour (it can be disabled with
+`"updateCheckEnabled": false` in `messesync-data\settings.json`) – and highlights
+the header's update trigger when a genuinely newer version exists **or** when the
+release of the same version ships a refreshed package (same tag, a `sha256` digest
+that differs from the local `resources.neu`).
 
 Every release asset ships with a `sha256` digest; verify it with
 `Get-FileHash .\MesseSync-win_x64.zip -Algorithm SHA256` (the update payload
