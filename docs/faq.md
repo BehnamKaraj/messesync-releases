@@ -48,6 +48,14 @@ Alles liegt im Ordner `messesync-data` **neben** der Programmdatei. Eine Sicheru
 ist eine Kopie dieses Ordners. Bequemer: **Backup Verwaltung** in der Kopfleiste
 – dort lässt sich ein Backup anlegen, wiederherstellen und exportieren.
 
+## Bleiben meine Daten bei einem Update erhalten?
+
+Ja. Der Datenordner `messesync-data` wird beim Update nicht angefasst. Beim Start
+hält die App seinen Stand in `messesync-data\schema.json` fest
+(`"schemaVersion": 2`); ist ein Ordner älter, holt sie ihn beim nächsten Start
+nach und lässt dabei keine Datei liegen. Vor einem großen Versionswechsel trotzdem
+**Backup Verwaltung → Neues Backup** anklicken.
+
 ## Wo liegen KI-Schlüssel und SMTP-Passwort?
 
 Nicht in `settings.json`, sondern in der eigenen Datei `messesync-data\secrets.dat`.

@@ -123,6 +123,12 @@ der Budget-Obergrenze. Dazu kommen qualitative Felder wie Wettbewerb, Logistik,
 Fazit und Empfehlung. Gespeichert wird automatisch beim Ändern; der Bericht kann
 über die Druckauswahl als eigener Abschnitt im Messe-PDF erscheinen.
 
+Der Block **Messeerfolg** rechnet daraus drei Kennzahlen: **Kosten je Messekontakt**,
+**Kosten je A-Kontakt** und die **Zielerreichung** (Ist-Kontakte gegen das Ziel in Prozent).
+Steht im Vorjahr eine Messe mit demselben Namen, kommt der Vergleich dazu („Vorjahr
+(Messe …): … € je Messekontakt“ samt Prozent zum Vorjahr). Fehlt eine Größe, steht dort „–“
+statt einer erfundenen Null.
+
 ## Drucken und PDF
 
 Am Fuß des Dialogs erzeugt **PDF erstellen** den Messebericht. Vorher wird er als

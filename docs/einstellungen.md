@@ -9,7 +9,7 @@ und Protokoll.*
 | --- | --- |
 | **Standard-Währung** | wird bei neuen Kostenpositionen vorausgewählt |
 | **Dark Mode** | dunkle Oberfläche; wirkt sofort, nicht nur nach dem Neustart |
-| **Hilfetexte an Knöpfen** | erklärt Knöpfe in Kopf- und Werkzeugleiste in der Vollansicht per Tooltip |
+| **Hilfetexte an Knöpfen** | erklärt die beschrifteten Knöpfe und Menüs im Kopf beim Überfahren per Tooltip; in der kompakten Ansicht („Nur Symbole“) sind die Tooltips immer an |
 | **Vorschauzeitraum** | legt fest, ab wann eine Messe den Status „Kommend“ bekommt |
 | **Sprache** | Deutsch oder Englisch für die gesamte Oberfläche |
 | **E-Mail-Versand (SMTP)** | Schalter **E-Mail-Versand aktivieren**: aus → alle SMTP-Felder und der Test-Knopf sind gesperrt (Werte bleiben gespeichert; „Messe senden“ nutzt dann das Standard-Mailprogramm). Alte Einstellungen ohne Schalter gelten als an, sobald Server und Absender eingetragen sind. SMTP ist nötig für „Messe senden“ und „E-Mail an Team“; mit Test-E-Mail prüfbar (prüft die aktuell eingetragenen Werte, Speichern nicht nötig, zeigt während des Versands einen Lade-Hinweis), Felder stehen zweispaltig; Port 465 nutzt implizites SSL/TLS, andere SSL-Ports STARTTLS. Das **Passwort** liegt nicht in `settings.json`, sondern in `messesync-data\secrets.dat` (unter Windows mit dem Benutzerkonto verschlüsselt, **nicht** im Backup) |
@@ -58,8 +58,7 @@ auf große und kleine Monitore, Text und Symbole sind einen Tick größer als in
 früheren 85-%-Stufe. Eine Auswahl in den Einstellungen gibt es nicht mehr.
 
 Das Fenster lässt sich bis 960 × 560 verkleinern; auf schmalen Fenstern brechen die
-vier Spalten des Messe-Dialogs auf zwei Reihen um, ebenso die Einstellungen und die
-Werkzeugleiste.
+vier Spalten des Messe-Dialogs auf zwei Reihen um, ebenso die Einstellungen.
 
 ## Dialoggrößen
 

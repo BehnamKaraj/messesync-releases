@@ -54,6 +54,30 @@ Manifest lassen sich weiterhin importieren.
 - **Excel/CSV importieren** im Tab *Messekontakte* liest Ausstellerlisten ein (siehe
   [Der Messe-Dialog](messe-dialog.md))
 
+## Kalender (.ics)
+
+**Kalender (.ics)** im Kopf-Menü **Exportieren** (Eintrag „Kalender (.ics)“) speichert alle
+Messen des gewählten Jahres als Kalenderdatei: je Messe ein Ganztags-Termin von Start bis
+Ende, dazu **Aufbau** und **Abbau**, wenn die Zeiten im Messe-Dialog gepflegt sind. Abgesagte
+Messen bleiben draußen. Die Datei lässt sich in Outlook, Teams oder Google Kalender
+importieren – die Termine sind Ganztags-Ereignisse; die App bleibt die Quelle (erneut
+exportieren, wenn sich Daten ändern). In der kompakten Ansicht („Nur Symbole“) steht der
+Eintrag genauso im Menü.
+
+## Buchhaltungs-Paket (ZIP)
+
+**Buchhaltung (ZIP)** im Kopf-Menü **Exportieren** packt für alle Messen des gewählten Jahres ein
+Paket für die Buchhaltung: je Messe ein Ordner `<Datum>_<Messe>` mit
+
+- **Kosten.csv** (Datum, Kategorie, Dienstleister, Beschreibung, Netto, Währung, MwSt,
+  Brutto, Status, Beleg) und – wenn Reisekosten erfasst sind – **Reise-Spesen.csv**
+  (Person, Datum, Kategorie, Betrag, Notiz, Belege),
+- **Belege/** mit Kopien der Kosten-PDFs und Reisebelege (`Kosten-01_…`, `Reise-01_…`).
+
+Die CSV-Dateien öffnen sich in Excel (Semikolon als Trennzeichen, UTF-8 mit BOM). Fehlt ein
+Beleg, entsteht das Paket trotzdem – der Hinweis nennt die Zahl der kopierten Belege. Der
+Eintrag steht in beiden Ansichten im Kopf-Menü **Exportieren**.
+
 ## Sicherung
 
 Für das Ganze gibt es die **Backup Verwaltung** im Hauptfenster – sie sichert den

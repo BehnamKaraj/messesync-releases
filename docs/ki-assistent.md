@@ -11,8 +11,9 @@ keine Voraussetzung.
 **Welche Tabs Sie sehen, hängt vom Knopf ab:** **KI Einstellungen** in der Kopfleiste
 (das KI-Symbol, Tooltip „KI Einstellungen“) öffnet nur **Verbindung** und **Meine Prompts**
 (dort schalten Sie die KI ein).
-**Mit KI Messen finden** – in der Werkzeugleiste direkt neben **+ Neue Messe** und im
-Leerzustand der Startseite – öffnet denselben Dialog nur mit dem Tab **„Messen finden“**.
+**Mit KI Messen finden** – im Kopf-Menü **Messen** direkt unter **+ Neue Messe** (in beiden
+Ansichten) und im Leerzustand der Startseite – öffnet denselben Dialog nur mit dem Tab
+**„Messen finden“**.
 
 **KI aus heißt: KI-Knöpfe grau.** Solange die KI nicht eingeschaltet (oder unvollständig
 eingerichtet) ist, sind **alle** KI-Aktionen gesperrt: **Mit KI Messen finden**, die vier
@@ -81,8 +82,9 @@ Der Assistent recherchiert Messen und legt sie als **Vorschläge** an. Übernomm
 Messen gelten bewusst als *nicht bestätigt* und tragen die Notiz „KI-Recherche,
 ungeprüft“ – Bestätigen bleibt Handarbeit.
 
-Der Knopf **Mit KI Messen finden** steht in der Werkzeugleiste direkt neben
-**+ Neue Messe** (im Einfach-Modus unter „Mehr …“) und im Leerzustand der Startseite.
+Der Eintrag **Mit KI Messen finden** steht im Kopf-Menü **Messen** direkt unter
+**+ Neue Messe** (in der kompakten Ansicht genauso – die Menüs sind dann nur kompakter) und
+im Leerzustand der Startseite.
 Er öffnet den KI-Assistenten mit **nur diesem Tab** – Verbindung und eigene Prompts
 bleiben dabei ausgeblendet. Der
 Prompt bittet die KI um einen **JSON-Codeblock** – ChatGPT, Gemini und Copilot

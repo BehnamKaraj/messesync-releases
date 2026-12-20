@@ -79,6 +79,16 @@ darüber und rechts oben Gesamtsumme und Jahresbudget.*
    [Messe-Dialog](messe-dialog.md) – dort hängen Kosten, Personal, Reisepositionen
    und Messekontakte an der Messe.
 
+## Fristen im Blick
+
+Offene Aufgaben mit Datum aus **allen** Messen des Jahres sammelt die Statusleiste über der
+Tabelle: Sie meldet zum Beispiel „3 Aufgabe(n) überfällig · 5 Aufgabe(n) in den nächsten
+14 Tagen“ (14 Tage ist das Fenster für „bald“). Der Knopf **Mehr …** an der Meldung öffnet
+die **Fristenliste**: Messe, Aufgabe, Fälligkeit und Restzeit, Überfälliges amber
+hinterlegt. Ein Klick auf eine Aufgabe schließt die Liste und öffnet die
+[Checkliste](messe-dialog.md) dieser Messe – dort wird abgehakt, danach zählt die
+Statusleiste sofort neu. Die Leiste erscheint nur, wenn es offene Fristen gibt.
+
 ## Aktualisieren
 
 > [!IMPORTANT]
