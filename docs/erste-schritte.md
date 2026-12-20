@@ -84,10 +84,12 @@ darüber und rechts oben Gesamtsumme und Jahresbudget.*
 Offene Aufgaben mit Datum aus **allen** Messen des Jahres sammelt die Statusleiste über der
 Tabelle: Sie meldet zum Beispiel „3 Aufgabe(n) überfällig · 5 Aufgabe(n) in den nächsten
 14 Tagen“ (14 Tage ist das Fenster für „bald“). Der Knopf **Mehr …** an der Meldung öffnet
-die **Fristenliste**: Messe, Aufgabe, Fälligkeit und Restzeit, Überfälliges amber
-hinterlegt. Ein Klick auf eine Aufgabe schließt die Liste und öffnet die
-[Checkliste](messe-dialog.md) dieser Messe – dort wird abgehakt, danach zählt die
-Statusleiste sofort neu. Die Leiste erscheint nur, wenn es offene Fristen gibt.
+die **Fristenliste** – ebenso der Eintrag **Fristen** ganz unten im Kopfmenü **Messen**.
+Die Liste zeigt Messe, Aufgabe, Fälligkeit und Restzeit, Überfälliges amber hinterlegt. Ein
+Klick auf eine Aufgabe schließt die Liste und öffnet die [Checkliste](messe-dialog.md)
+dieser Messe – dort wird abgehakt, danach zählt die Statusleiste sofort neu. Die Meldung
+in der Statusleiste erscheint nur, wenn es offene Fristen gibt; die Liste über das Menü
+**Messen → Fristen** ist immer erreichbar.
 
 ## Aktualisieren
 

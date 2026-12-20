@@ -80,7 +80,8 @@ Standleitung – oben rechts Gesamtsumme und Jahresbudget.*
   Fristen, Firmenordner, Update) und Summen – Wechseltempo 10–60 s einstellbar
 - **Fristen im Blick:** offene Aufgaben mit Datum über **alle** Messen des Jahres – die
   Statusleiste meldet „3 Aufgabe(n) überfällig · 5 Aufgabe(n) in den nächsten 14 Tagen",
-  „Mehr …" öffnet die Fristenliste, ein Klick führt in die Checkliste der Messe
+  „Mehr …" oder **Messen → Fristen** öffnet die Fristenliste (auch ohne Meldung), ein Klick
+  führt in die Checkliste der Messe
 - **Messe-Dialog mit fünf Tabs:** Messe · Veranstalter · Reise & Spesen · Messekontakte · Nachbearbeitung
 - **Reise & Spesen** als einzelne Positionen (Person, Datum, Kategorie, Betrag,
   Notiz, Beleg) – mit Summenzeile, Excel-Export, eigenem Abschnitt im PDF und
