@@ -108,8 +108,10 @@ Statusleiste sofort neu. Die Leiste erscheint nur, wenn es offene Fristen gibt.
 *Der Update-Dialog: neue Version, Neuerungen und die Datei, die geladen wird
 (`MesseSync-win-resources.neu`).*
 
-Wenn die Prüfung wieder an ist, erscheint bei einer neuen Version in der Kopfleiste ein blauer
-Update-Knopf. Ein Klick öffnet den Update-Dialog:
+Die App prüft beim Start höchstens einmal pro Stunde. Liegt eine neue Version vor – oder ein
+**nachgebessertes Paket zur selben Version** –, wird der Auslöser **System** in der Kopfleiste
+blau und bekommt einen Punkt; der Update-Eintrag steht in diesem Menü. Ein Klick öffnet den
+Update-Dialog:
 
 - **Herunterladen** lädt die neue Programmdatei nach `messesync-updates\`, prüft
   die Prüfsumme und tauscht sie nach **Jetzt neu starten** aus

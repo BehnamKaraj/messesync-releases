@@ -32,15 +32,17 @@ stecken): das ZIP von der
 die App beenden, `MesseSync-win_x64.exe` **und** `resources.neu` in den Programmordner
 legen und die App neu starten. Danach kommen alle weiteren Updates automatisch.
 
-Die Prüfung läuft beim Start höchstens alle 6 Stunden (abschaltbar über
+Die Prüfung läuft beim Start höchstens einmal pro Stunde (abschaltbar über
 `"updateCheckEnabled": false` in `messesync-data\settings.json`). Ein fehlgeschlagener
 Versuch blockiert die nächste Prüfung nicht mehr.
 
-Sobald die Prüfung wieder eingeschaltet ist, erscheint bei einer neuen Version ein blauer Knopf
-in der Kopfleiste: darüber lässt sich das Update in der App herunterladen, prüfen und nach einem
-Neustart einspielen. Startet die neue Oberfläche nicht, bleibt die bisherige Datei als
-`resources.neu.bak` neben der EXE liegen und kann von Hand zurückkopiert werden; läuft sie,
-entfernt MesseSync die Sicherung und den Update-Ordner beim Start selbst.
+Liegt eine neue Version vor – oder ein **nachgebessertes Paket zur selben Version** (gleiches
+Release, neu gebaute `resources.neu`) –, erscheint im Menü **System** ein blauer Auslöser mit
+Punkt und in der Statusleiste die Update-Meldung: Ein Klick öffnet den Update-Dialog, darüber
+lässt sich das Update in der App herunterladen, prüfen und nach einem Neustart einspielen.
+Startet die neue Oberfläche nicht, bleibt die bisherige Datei als `resources.neu.bak` neben
+der EXE liegen und kann von Hand zurückkopiert werden; läuft sie, entfernt MesseSync die
+Sicherung und den Update-Ordner beim Start selbst.
 
 ## Wo liegen meine Daten, und was muss ich sichern?
 
