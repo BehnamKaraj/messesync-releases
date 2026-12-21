@@ -307,7 +307,8 @@ Zum Ausprobieren der KI-Funktionen ist ein eigener API-Schlüssel nötig
    Asset).
 2. Die App beenden und **beide** Dateien in den Programmordner legen –
    `MesseSync-win_x64.exe` und `resources.neu` ersetzen die alten.
-3. App starten. Im Info-Dialog steht die laufende Version.
+3. App starten. Im Info-Dialog steht die laufende Version mit Build-Kennung
+   (z. B. `0.9.21 (Build 2026-12-21-1540)`).
 
 **Nur die Ressourcen erneuern** (wenn die EXE schon aktuell ist, z. B. nach einem
 abgebrochenen Download): [`MesseSync-win-resources.neu`](../../releases/latest/download/MesseSync-win-resources.neu)
@@ -337,6 +338,12 @@ neu gebaute `MesseSync-win-resources.neu`), meldet die App das **nachgebesserte 
 ein Update – sie vergleicht dafür die SHA256-Summe des Release-Pakets mit der eigenen
 `resources.neu`. Nach dem Einspielen sind beide Summen gleich, der Hinweis verschwindet
 also von selbst.
+
+**Welches Paket läuft?** Seit dem nachgebesserten 0.9.21-Paket zeigt die App die
+**Build-Kennung** des installierten Pakets (z. B. `0.9.21 (Build 2026-12-21-1540)`) und die
+Kurzform der Paket-Prüfsumme (`Paket a3f8c12`) – im **Info-Dialog** (dort mit dem Knopf
+**Version kopieren** für die Support-Anfrage), im **Update-Dialog** unter „Installiert“ und
+klein in der Fußzeile.
 
 **Ablauf beim Aktualisieren in der App:**
 
@@ -452,8 +459,8 @@ was als Nächstes gebaut wird.
   Funktionen, einen Vorschlag pro Thema, damit man dafür stimmen kann. Bitte **keine**
   Kunden-, Kontakt- oder Zugangsdaten posten – der Bereich ist öffentlich.
 - **Fehler melden:** ebenfalls als Diskussion in **„Fragen & Hilfe“**. Hilfreich sind die
-  **Version** aus dem Info-Dialog (❓-Knopf), das Betriebssystem und ein Satz dazu, was Sie
-  gerade getan haben.
+  **Version mit Build-Kennung** aus dem Info-Dialog (dort auch **Version kopieren**), das
+  Betriebssystem und ein Satz dazu, was Sie gerade getan haben.
 - **Protokoll mitschicken:** In der App unter **Einstellungen → Protokoll &
   Diagnose → „Protokoll speichern …“**. Die Datei bleibt auf Ihrem Rechner – Sie
   entscheiden, ob Sie sie anhängen.
