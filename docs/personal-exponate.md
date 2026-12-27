@@ -11,7 +11,9 @@ Personal über **Details**, Ausstellungsstücke über **Details**.
 Personen kommen direkt aus dem Adressbuch.*
 
 - **Aus Adressbuch** übernimmt vorhandene Kontakte, **Person hinzufügen** legt
-  jemanden neu an
+  jemanden neu an – auf Wunsch mit dem Haken **„Diese Person auch ins Adressbuch
+  übernehmen“**: der Kontakt wandert dann beim **Speichern** ins Team-Adressbuch
+  („Abbrechen“ schreibt nichts, bekannte Adressen werden übersprungen)
 - Die **Rolle** entscheidet über die Darstellung (z. B. Standleitung); sie
   erscheint auch im PDF und in der Messe-Tabelle
 - **PDF erstellen**, **Excel Export** und **E-Mail an Team** geben die Liste weiter

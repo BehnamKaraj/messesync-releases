@@ -124,7 +124,7 @@ Update-Dialog:
   **Im Browser herunterladen** zur Release-Seite
 
 Welches Paket installiert ist, steht im **Info-Dialog**: Version mit Build-Kennung
-(z. B. `0.9.22 (Build 2026-12-27-0855)`) und die Paket-Kurzform (`Paket 8c2bed6`); der Knopf
+(z. B. `0.9.22 (Build 2026-12-27-1033)`) und die Paket-Kurzform (`Paket f992251`); der Knopf
 **Version kopieren** legt beides in die Zwischenablage.
 
 ## Sichern
