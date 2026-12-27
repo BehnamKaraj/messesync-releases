@@ -311,7 +311,7 @@ Zum Ausprobieren der KI-Funktionen ist ein eigener API-Schlüssel nötig
 2. Die App beenden und **beide** Dateien in den Programmordner legen –
    `MesseSync-win_x64.exe` und `resources.neu` ersetzen die alten.
 3. App starten. Im Info-Dialog steht die laufende Version mit Build-Kennung
-   (z. B. `0.9.22 (Build 2026-12-27-0855)`).
+   (z. B. `0.9.22 (Build 2026-12-27-1033)`).
 
 **Nur die Ressourcen erneuern** (wenn die EXE schon aktuell ist, z. B. nach einem
 abgebrochenen Download): [`MesseSync-win-resources.neu`](../../releases/latest/download/MesseSync-win-resources.neu)
@@ -343,8 +343,8 @@ ein Update – sie vergleicht dafür die SHA256-Summe des Release-Pakets mit der
 also von selbst.
 
 **Welches Paket läuft?** Seit dem nachgebesserten 0.9.21-Paket zeigt die App die
-**Build-Kennung** des installierten Pakets (z. B. `0.9.22 (Build 2026-12-27-0855)`) und die
-Kurzform der Paket-Prüfsumme (`Paket 8c2bed6`) – im **Info-Dialog** (dort mit dem Knopf
+**Build-Kennung** des installierten Pakets (z. B. `0.9.22 (Build 2026-12-27-1033)`) und die
+Kurzform der Paket-Prüfsumme (`Paket f992251`) – im **Info-Dialog** (dort mit dem Knopf
 **Version kopieren** für die Support-Anfrage), im **Update-Dialog** unter „Installiert“ und
 klein in der Fußzeile.
 
