@@ -8,7 +8,7 @@
 Software**: Funktionen kommen hinzu und können sich ändern, Datenformate können
 sich zwischen Versionen anpassen. Wenn Sie schon echte Messen damit führen,
 sichern Sie regelmäßig (Sicherung als ZIP). Was hier beschrieben ist, ist geprüft
-und beschreibt den Stand von Version **0.9.20** – der Rest kommt Schritt für
+und beschreibt den Stand von Version **0.9.22** – der Rest kommt Schritt für
 Schritt.
 
 !> **Diese Dokumentation ist noch nicht vollständig.** Sie deckt nicht alles ab,
@@ -20,7 +20,7 @@ etwas vermissen oder nicht weiterkommen: kurz melden, dann wird es ergänzt.
 MesseSync ist mit `0.9.x` eine **Vorabversion in Entwicklung** – keine fertige
 Software. Das ist keine Floskel, sondern heißt praktisch:
 
-**Stand: Version 0.9.20 (Dezember 2026)** – die nächsten Schritte folgen.
+**Stand: Version 0.9.22 (Dezember 2026)** – die nächsten Schritte folgen.
 
 | Bereich | Stand |
 | --- | --- |
@@ -29,7 +29,9 @@ Software. Das ist keine Floskel, sondern heißt praktisch:
 | **Messekontakte, Reise & Spesen, Team-Infoblatt** | **fertig für den Alltag** (seit 0.9.6/0.9.7): Messekontakt-Import mit Spaltenzuordnung, Spesen mit Belegen, zweisprachiges Team-Infoblatt mit Eckdaten-Tab und Editor (automatisch aus den Messe-Daten gefüllt) |
 | **KI-Assistent** | **arbeitet:** Nachfass-Mails an Messekontakte und an den Veranstalter, Prompt-Bibliothek, „Messen finden", Checklisten-/Budgetplan-/Team-Infoblatt-Vorschläge und **Reise- & Spesenpositionen** – auch **ohne** Schlüssel nutzbar (Prompt zum Kopieren) |
 | **Firmenordner** *(seit 0.9.8, laufend erweitert)* | Messen **und** Stammdaten (Adressliste, Katalog, Jahresbudgets) auf den **eigenen Server** spiegeln – mit Versionen, Abgleich über den Dateiinhalt und einer Leiste direkt in Adressbuch, Budget und Katalog. Messen aus allen Jahren lassen sich im Dialog „Messen im Firmenordner“ ansehen und nach Jahr filtern; lokal zusätzlich gesicherte Messen tragen ein Wolken-Badge. Einzige Voraussetzung: ein Ordner als **Netzlaufwerk mit Schreibrecht** |
-| **Kopfleiste in 0.9.20** *(neu)* | **alle Aktionen in Klappmenüs im Kopf** – links **App** (Mit Beschriftung / Nur Symbole, Neu laden, Beenden), rechts **Messen**, **Exportieren**, **Importieren**, **Stammdaten**, **Darstellung**, **System**, **Hilfe**; die Werkzeugleiste ist entfallen, die Suche steht neben der Jahresauswahl; der Erststart-Dialog fragt Sprache und Ansicht zweispaltig |
+| **Startbildschirm mit Kacheln in 0.9.22** *(neu)* | **Hauptansicht mit Kacheln** in einem **6er-Raster** (Breite und Höhe 1–6): Kennzahlen, Diagramm, Fristen, Kontakte, Messen-Liste und Katalog; **fertige Layout-Vorlagen** mit Mini-Vorschau, **Meine Layouts**, **Leeres Layout**, **Als mein Layout speichern** (die aktive Vorlage ist blau); die Ansicht **Liste** bleibt – umgeschaltet wird über den **Darstellungs-Knopf** rechts neben der Suche (Dialog mit Vorschau, das Menü „Darstellung“ entfällt); **Kopf-Menüs neu geordnet** (Ansicht, Dashboard, Adressen & Katalog, Team Adressbuch, Exponatenkatalog); im Status-Diagramm des Jahresberichts zählt **Bestätigt** als eigenes fünftes Segment, die Kopfzeile nennt „davon X bestätigt“ |
+| **Jahresbericht in 0.9.21** | **Messen → Jahresbericht**: Kennzahlen-Kacheln, Auswahl einzelner Messen per Häkchen, **sechs Diagramme** (Plan/Ist, Status, Kontakte A/B/C, Kosten je Kontakt, Ist je Monat, Dach verplant/frei), **PDF** im App-Format (A4 quer, je Diagramm eine Seite); **eigenes Logo** für alle PDF-Ausgaben (Einstellungen → „Eigenes Logo (PDF)“, 600 × 168 px, einheitlicher Seitenkopf); **Entwurf im Speicher** (Reise & Spesen, Leads, Nachbearbeitung, Ausstellungsstücke, Checkliste, Adressbuch schreiben erst mit „Speichern“), Adressbuch-Löschen mit Rückgängig |
+| **Kopfleiste in 0.9.20** | **alle Aktionen in Klappmenüs im Kopf** – links **App** (Mit Beschriftung / Nur Symbole, Neu laden, Beenden), rechts **Messen**, **Exportieren**, **Importieren**, **Stammdaten**, **Darstellung**, **System**, **Hilfe**; die Werkzeugleiste ist entfallen, die Suche steht neben der Jahresauswahl; der Erststart-Dialog fragt Sprache und Ansicht zweispaltig |
 | **Oberfläche** | einheitliche Dialoggrößen, fester Kompakt-Standard (88 %), Fenster ab 960 × 560, Dark Mode, zwei Ansichten („Mit Beschriftung“ / „Nur Symbole“) mit gleicher Kopfhöhe – Feinschliff läuft weiter |
 | **Sicherung, Import/Export, In-App-Update** | funktionieren – **vor jedem Versionswechsel sichern** |
 
@@ -71,8 +73,8 @@ Standleitung – oben rechts Gesamtsumme und Jahresbudget.*
 ## Was MesseSync kann
 
 - **Messen planen:** Stammdaten, Status, Kosten, Checklisten mit Fristen, Notizen
-- **Aufgeräumter Kopf:** alle Aktionen in Klappmenüs (App · Messen · Exportieren ·
-  Importieren · Stammdaten · Darstellung · System · Hilfe), Suche neben der Jahresauswahl,
+- **Aufgeräumter Kopf:** alle Aktionen in Klappmenüs (App · Messen · Daten ·
+  Adressen & Katalog · Ansicht · System · Hilfe), in Gruppen mit Trennlinie, Suche neben der Jahresauswahl,
   umschaltbar zwischen **Mit Beschriftung** und **Nur Symbole**
 - **Erster Start:** Sprache und Ansicht in einem Dialog – links Deutsch, rechts English
 - **Statusleiste über der Tabelle:** Statuszahlen der Jahresübersicht („12 geplant",
@@ -82,6 +84,10 @@ Standleitung – oben rechts Gesamtsumme und Jahresbudget.*
   Statusleiste meldet „3 Aufgabe(n) überfällig · 5 Aufgabe(n) in den nächsten 14 Tagen",
   „Mehr …" oder **Messen → Fristen** öffnet die Fristenliste (auch ohne Meldung), ein Klick
   führt in die Checkliste der Messe
+- **Jahresbericht:** **Messen → Jahresbericht** fasst das Messejahr mit Kennzahlen und
+  **sechs Diagrammen** zusammen – einzelne Messen sind auswählbar, das Ganze geht als
+  **PDF** (A4 quer, je Diagramm eine Seite); ein **eigenes Logo** für alle PDF-Ausgaben
+  legen Sie in den Einstellungen fest
 - **Messe-Dialog mit fünf Tabs:** Messe · Veranstalter · Reise & Spesen · Messekontakte · Nachbearbeitung
 - **Reise & Spesen** als einzelne Positionen (Person, Datum, Kategorie, Betrag,
   Notiz, Beleg) – mit Summenzeile, Excel-Export, eigenem Abschnitt im PDF und
@@ -89,7 +95,7 @@ Standleitung – oben rechts Gesamtsumme und Jahresbudget.*
   Kostenaufstellung)
 - **Messekontakte** erfassen und aus vorhandenen Excel-Listen importieren, inklusive
   Dublettenprüfung
-- **Aussteller-Bereiche:** Personal, Ausstellungsstücke, Produktkatalog, Team-Infoblatt
+- **Aussteller-Bereiche:** Personal, Ausstellungsstücke, Exponatenkatalog, Team-Infoblatt
 - **Adressbuch**, **Sicherung als ZIP**, **Import/Export**, **Berichte als PDF**
 - **Optionaler KI-Assistent** (lokal oder mit eigenem Schlüssel): Messen finden,
   E-Mail-Entwürfe an Messekontakte und Veranstalter mit umschaltbarem Anlass,
@@ -99,7 +105,7 @@ Standleitung – oben rechts Gesamtsumme und Jahresbudget.*
 
 ## Stand dieser Dokumentation
 
-Diese Anleitung beschreibt **Version 0.9.20** (Dezember 2026). Screenshots zeigen
+Diese Anleitung beschreibt **Version 0.9.22** (Dezember 2026). Screenshots zeigen
 den mitgelieferten Demo-Datensatz, nicht echte Kundendaten.
 
 Im Programm selbst gibt es unter **Dokumentation** (Fragezeichen-Symbol) eine

@@ -94,9 +94,9 @@ der Ordner wieder da ist.
 
 > **Tipp:** Ist der Schalter **Firmenordner verwenden** aus, bleibt der Firmenordner
 > überall unsichtbar: kein Knopf „Firmenordner …“ am Messedatensatz, kein
-> „Vom Server (n)“ über der Tabelle und keine Leiste in Adressbuch, Jahresbudget
-> und Produktkatalog. Eine gespeicherte Adresse allein schaltet nichts frei. Im
-> Einstellungen-Dialog sind dann die übrigen Firmenordner-Felder samt
+> „Vom Server (n)“ oder „Auf Server (n)“ im Kopfmenü **Daten** und keine Leiste in
+> Adressbuch, Jahresbudget und Exponatenkatalog. Eine gespeicherte Adresse allein schaltet
+> nichts frei. Im Einstellungen-Dialog sind dann die übrigen Firmenordner-Felder samt
 > „Server-Messen anzeigen“ gesperrt – die Werte bleiben gespeichert.
 
 ## Im Büro, unterwegs, mit VPN
@@ -165,7 +165,7 @@ nach einer lokalen Sicherung.
 
 ## Messen vom Server holen
 
-Über der Tabelle sitzt der Knopf **Vom Server (n)**. Die Zahl nennt die Messen, die
+Im Kopfmenü **Daten** sitzt der Eintrag **Vom Server (n)**. Die Zahl nennt die Messen, die
 im Firmenordner liegen und hier fehlen (oder älter sind als der Server) – über alle
 Jahre, unabhängig davon, welches Jahr gerade in der Tabelle geöffnet ist. Ohne
 Firmenordner, ohne erreichbaren Ordner oder bei abgeschalteter Liste bleibt der Knopf
@@ -198,6 +198,24 @@ in einem Lauf auf den Firmenordner – jede Messe wie beim Einzelknopf mit neuer
 die sich nicht sichern lässt, bricht den Lauf nicht ab – das Ergebnis nennt, wie viele
 gesichert wurden und wie viele nicht (Einzelheiten im Protokoll).
 
+## Messen auf den Server sichern
+
+Die Gegenrichtung steht im selben Menü: **Auf Server (n)**. Die Zahl nennt die lokalen
+Messen, die noch nicht im Firmenordner liegen – über alle Jahre. Der Dialog dahinter
+heißt **„Messen auf Server sichern“** und ist der Spiegel der Server-Liste:
+
+| Zeile | Was sie zeigt | Knopf |
+| --- | --- | --- |
+| **nur lokal** | Badge „nur lokal“, „noch nicht im Firmenordner“ | **Jetzt sichern** (neue Version, ohne Rückfrage wie im Firmenordner-Dialog) |
+| **auf dem Server** | `SERVER`-Badge, „Version 4 · 18.12.2026“ | **Vergleichen** (öffnet den Firmenordner-Dialog mit Abgleich und Versionen) |
+| **Server weiter** | zusätzlich Badge „Firmenordner weiter“ und „Server-Version 5 · bei dir Version 4 – der Server ist weiter“ | **Vergleichen** |
+
+Wie in der Server-Liste gibt es Jahr-Filter und Suchfeld, und im Fuß stehen **Jetzt alle
+sichern**, **Aktualisieren** und **Schließen**. Gesichert wird immer der komplette lokale
+Messe-Ordner als neue Version – die letzten fünf bleiben erhalten. Nach dem Sichern
+verschwindet die Zahl am Knopf, und die Zeile zeigt den neuen Serverstand. MesseSync
+arbeitet weiter lokal: Der Firmenordner ist eine Sicherung, kein Arbeitsplatz.
+
 ## Eigener Abgleich-Stand
 
 MesseSync merkt sich pro Messe und Jahr, bis zu welcher Version dieser Rechner
@@ -217,7 +235,7 @@ verstummen, weil es nichts zu übertragen gibt. Das **Öffnen** des Dialogs alle
 Diese drei Daten gehören keinem einzelnen Messe-Ordner. Sie liegen deshalb
 eigenständig im Firmenordner (unter `stammdaten/`) und lassen sich aus zwei
 Stellen sichern und holen: **Einstellungen → Firmenordner → Stammdaten …**
-oder über die **Leiste** oben in Adressbuch, Jahresbudget und Produktkatalog.
+oder über die **Leiste** oben in Adressbuch, Jahresbudget und Exponatenkatalog.
 Die Leiste erscheint **nur**, wenn der Firmenordner in den Einstellungen
 eingeschaltet ist – ist der Schalter aus, sieht man in diesen Dialogen nichts
 vom Firmenordner. Eingeschaltet, aber ohne Speicherort, bleibt sie sichtbar und
@@ -248,7 +266,7 @@ zwei Rechnern bearbeiten.
 ├── _meta\{jahr}\{slug}.json            Version, wer/wann/Rechner, Dateiliste mit Prüfwert
 ├── _versionen\{jahr}\{slug}\{20261211-1432}\   Vorgängerstände
 ├── stammdaten\contacts\contacts.json   Adressliste (eine Datei)
-├── stammdaten\catalog\…                Produktkatalog (Ordner)
+├── stammdaten\catalog\…                Exponatenkatalog (Ordner)
 ├── stammdaten\budget\{jahr}.json       Jahresbudgets
 ├── _meta\stammdaten\{slug}.json        Version, wer/wann, Dateiliste
 └── _versionen\stammdaten\{slug}\{…}\   Vorgängerstände
@@ -275,7 +293,7 @@ eigene Datenbank und kein Containerformat.
 - `app_config.json` – „zuletzt gewähltes Jahr“ ist pro Rechner sinnvoll.
 - `messesync-data\.server-mirror\` – der lokale Abgleich-Stand und die lokalen
   Sicherungen beschreiben genau diesen Rechner.
-- Adressliste, Produktkatalog und Jahresbudgets gehen als **eigener Bereich**
+- Adressliste, Exponatenkatalog und Jahresbudgets gehen als **eigener Bereich**
   (`stammdaten\…`, siehe oben) in den Firmenordner – nicht in einen Messe-Ordner.
 
 ## Grenzen, die bewusst so sind

@@ -44,6 +44,11 @@ Startet die neue Oberfläche nicht, bleibt die bisherige Datei als `resources.ne
 der EXE liegen und kann von Hand zurückkopiert werden; läuft sie, entfernt MesseSync die
 Sicherung und den Update-Ordner beim Start selbst.
 
+**Welches Paket läuft?** Der **Info-Dialog** nennt unter der Version die Build-Kennung
+(z. B. `0.9.21 (Build 2026-12-21-1540)`) und die Kurzform der Paket-Prüfsumme
+(`Paket a3f8c12`) – der Knopf **Version kopieren** legt beides für eine Support-Anfrage in
+die Zwischenablage.
+
 ## Wo liegen meine Daten, und was muss ich sichern?
 
 Alles liegt im Ordner `messesync-data` **neben** der Programmdatei. Eine Sicherung

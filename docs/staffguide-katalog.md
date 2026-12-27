@@ -1,4 +1,4 @@
-# Team-Infoblatt & Produktkatalog
+# Team-Infoblatt & Exponatenkatalog
 
 Beides sind Nachschlagewerke, die einmal gepflegt und dann je Messe genutzt
 werden.
@@ -87,14 +87,14 @@ Abschnitts-Überschrift steht **„⤓ Neue PDF-Seite · Seite 1“**, **„… 
 jede weitere Überschrift 1 beginnt im PDF eine neue Seite – auch eine selbst
 eingefügte. Formatierung, Tabellen und Bilder werden übernommen.
 
-## Produktkatalog
+## Exponatenkatalog
 
-![Produktkatalog mit Produktkarten](img/produktkatalog.png)
+![Exponatenkatalog mit Produktkarten](img/produktkatalog.png)
 
-*Der Produktkatalog: Produkte mit Hersteller, Beschreibung und Bild – die Quelle
+*Der Exponatenkatalog: Produkte mit Hersteller, Beschreibung und Bild – die Quelle
 für Ausstellungsstücke.*
 
-Der **Produktkatalog** ist Ihr zentraler Produkt-Pool (Masterdaten) – bewusst getrennt von den
+Der **Exponatenkatalog** ist Ihr zentraler Produkt-Pool (Masterdaten) – bewusst getrennt von den
 **Ausstellungsstücken**, die für eine Messe ausgewählt werden. Er liegt im Hauptfenster und gilt für
 alle Messen. Aus ihm übernehmen Sie Ausstellungsstücke über den Tab *Katalog durchsuchen* in der
 Liste der Ausstellungsstücke – inklusive Bild, Maßen und Artikelnummer.

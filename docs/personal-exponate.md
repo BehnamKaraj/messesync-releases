@@ -30,4 +30,4 @@ Bearbeiten, Löschen und Verschieben.*
   Strom, Standort, Kontakt …)
 - **Gruppe erstellen** fasst Ausstellungsstücke zusammen – praktisch für Standbereiche
 - **Manuelles Ausstellungsstück** trägt etwas ein, das nicht im Katalog steht; der zweite
-  Tab *Katalog durchsuchen* übernimmt Produkte direkt aus dem Produktkatalog
+  Tab *Katalog durchsuchen* übernimmt Produkte direkt aus dem Exponatenkatalog

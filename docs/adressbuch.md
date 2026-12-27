@@ -7,7 +7,7 @@ holen"), darunter alle Personen mit E-Mail und Telefon – die Quelle für Perso
 und Reisepositionen.*
 
 Das Adressbuch ist die zentrale Personenliste und liegt im Hauptfenster
-(**Adressbuch / Telefonliste**). Daraus bedienen sich:
+(**Team Adressbuch / Telefonliste**). Daraus bedienen sich:
 
 - die **Personalaufstellung** einer Messe (*Aus Adressbuch*)
 - der Tab **Reise & Spesen** (*Personal übernehmen*)

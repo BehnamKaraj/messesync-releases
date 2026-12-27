@@ -4,9 +4,10 @@
 
 - **Im Programm**
   - [Der Messe-Dialog](messe-dialog.md)
+  - [Dashboard](startbildschirm.md)
   - [Budget & Kosten](budget.md)
   - [Personal & Ausstellungsstücke](personal-exponate.md)
-  - [Team-Infoblatt & Produktkatalog](staffguide-katalog.md)
+  - [Team-Infoblatt & Exponatenkatalog](staffguide-katalog.md)
   - [Adressbuch](adressbuch.md)
 
 - **Daten & Einrichtung**

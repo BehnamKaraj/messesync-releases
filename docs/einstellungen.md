@@ -2,8 +2,8 @@
 
 ![Einstellungen mit Währung, Darstellung, Sprache und SMTP](img/einstellungen.png)
 
-*Die Einstellungen: links Programm-Optionen und E-Mail-Versand, rechts Firmenordner
-und Protokoll.*
+*Die Einstellungen: links Programm-Optionen und E-Mail-Versand, rechts Firmenordner,
+Eigenes Logo und Protokoll.*
 
 | Bereich | Wirkung |
 | --- | --- |
@@ -12,6 +12,7 @@ und Protokoll.*
 | **Hilfetexte an Knöpfen** | erklärt die beschrifteten Knöpfe und Menüs im Kopf beim Überfahren per Tooltip; in der kompakten Ansicht („Nur Symbole“) sind die Tooltips immer an |
 | **Vorschauzeitraum** | legt fest, ab wann eine Messe den Status „Kommend“ bekommt |
 | **Sprache** | Deutsch oder Englisch für die gesamte Oberfläche |
+| **Eigenes Logo (PDF)** | Kundenlogo für **alle** PDF-Ausgaben (seit 22.12.2026, eigener Bereich in der rechten Spalte zwischen Firmenordner und Protokoll): Vorschau in der Kopfzeilen-Optik, **Logo wählen …** (PNG, JPG oder SVG – wird rechtsbündig in den festen Kasten 150 × 42 pt eingepasst, nichts wird verzerrt) und **Entfernen**. Jede PDF-Seite trägt denselben Kopf: Titel links, Logo rechts, darunter eine feine Linie und rechtsbündig „by“ mit dem MesseSync-Logo; ohne eigenes Logo steht an der Logostelle das MesseSync-Logo groß. Abgelegt als `messesync-data\branding\logo.png` (im Backup enthalten); übernommen erst mit **Speichern**, „Abbrechen“ lässt alles, wie es war |
 | **E-Mail-Versand (SMTP)** | Schalter **E-Mail-Versand aktivieren**: aus → alle SMTP-Felder und der Test-Knopf sind gesperrt (Werte bleiben gespeichert; „Messe senden“ nutzt dann das Standard-Mailprogramm). Alte Einstellungen ohne Schalter gelten als an, sobald Server und Absender eingetragen sind. SMTP ist nötig für „Messe senden“ und „E-Mail an Team“; mit Test-E-Mail prüfbar (prüft die aktuell eingetragenen Werte, Speichern nicht nötig, zeigt während des Versands einen Lade-Hinweis), Felder stehen zweispaltig; Port 465 nutzt implizites SSL/TLS, andere SSL-Ports STARTTLS. Das **Passwort** liegt nicht in `settings.json`, sondern in `messesync-data\secrets.dat` (unter Windows mit dem Benutzerkonto verschlüsselt, **nicht** im Backup) |
 | **Protokoll & Diagnose** | schreibt ein Protokoll für die Fehlersuche und speichert es als Datei |
 | **Firmenordner** | optional: einen Ordner auf dem eigenen Server als Sicherung nutzen – nur als **Netzlaufwerk mit Laufwerksbuchstaben** und Schreibrecht, siehe [Firmenordner](server-ablage.md); „Server-Messen anzeigen“ steuert Liste und Wolken-Badge. Schalter **Firmenordner verwenden** aus → Speicherort, Name, Knöpfe und „Server-Messen anzeigen“ sind gesperrt (Werte bleiben gespeichert). Beim Öffnen der Einstellungen wird der Ordner nur lesend geprüft; fehlt er, warnt der Bereich ganz oben (vor den Feldern, mit Warn-Icon), die Angaben bleiben gespeichert |
