@@ -1,6 +1,6 @@
-# Einstellungen
+# Einstellungen & Anzeige
 
-![Einstellungen mit Währung, Darstellung, Sprache und SMTP](img/einstellungen.png)
+![Einstellungen: Währung, Dark Mode, Sprache, Firmenordner, eigenes Logo für alle PDFs und E-Mail-Versand](img/Settings_Filter_etc_01.jpg)
 
 *Die Einstellungen: links Programm-Optionen und E-Mail-Versand, rechts Firmenordner,
 Eigenes Logo und Protokoll.*
@@ -19,14 +19,14 @@ Eigenes Logo und Protokoll.*
 
 ## Anzeigeeinstellungen
 
-![Anzeigeeinstellungen für die Messe-Tabelle](img/anzeigeeinstellungen.png)
+![Anzeige & Filter: Spalten der Tabelle, Filter und die Schalter der Statusleiste](img/Settings_Filter_etc_02.jpg)
 
-*Anzeigeeinstellungen: welche Spalten die Tabelle zeigt und wie sie gefiltert
-wird.*
+*Anzeige & Filter: Spalten der Tabelle, Filter und die Schalter der Statusleiste.*
 
-Über **Anzeigeeinstellungen** in der Kopfleiste bestimmen Sie, welche Spalten die
+Über **Ansicht → Anzeige & Filter …** im Kopfmenü bestimmen Sie, welche Spalten die
 Messe-Tabelle zeigt – praktisch, wenn auf einem kleinen Bildschirm nur Stand und
-Kosten interessieren.
+Kosten interessieren. Im Dashboard ist der Eintrag gesperrt (dort gibt es keine Tabelle;
+der Tooltip sagt das).
 
 Der Bereich **Budget, Gesamtkosten und Statusleiste** hat **drei** Schalter:
 **Budget und Gesamtkosten anzeigen** steuert die Spalte „Budget“ und die
@@ -51,6 +51,18 @@ Unter **Protokoll & Diagnose** liegt der Knopf **Protokoll speichern …**. Die
 Datei enthält Version, Systemangaben, die laufende Sitzung und den Schluss des
 Protokolls – genau das, was bei einer Fehlermeldung gebraucht wird. Das Protokoll
 bleibt auf dem Rechner; nichts wird automatisch verschickt.
+
+## Dokumentation im Programm
+
+![Dokumentation: die Anleitung steckt im Programm und funktioniert auch ohne Internet](img/Settings_Filter_etc_05.jpg)
+
+*Die Anleitung steckt im Programm und funktioniert auch ohne Internet.*
+
+Im Kopfmenü **Hilfe** liegen **Hilfe** (die Anleitung im Programm, 20 Kapitel, zweisprachig)
+und **App Info**. Die Hilfe wird mitgeliefert und braucht kein Netz; sie ist die Kurzfassung
+– diese Website hier ist die ausführliche Fassung mit Screenshots und Beispielen. **App
+Info** nennt Version, Build-Kennung und Paket (`Version kopieren` legt alles für eine
+Support-Anfrage in die Zwischenablage) sowie die Open-Source-Liste.
 
 ## Darstellung des Fensters
 

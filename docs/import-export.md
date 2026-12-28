@@ -21,19 +21,20 @@ Im Messe-Dialog am Fuß:
 ## Eine Messe hereinnehmen
 
 Beim Import erscheint zuerst eine **Vorschau** der eingelesenen Messe, bevor
-irgendetwas gespeichert wird:
-
-![Import-Vorschau einer Messe](img/import.png)
-
-*Die Import-Vorschau: die eingelesene Messe mit allen Feldern, noch ohne Wirkung
-auf die vorhandenen Daten.*
+irgendetwas gespeichert wird – sie zeigt alle Felder, noch ohne Wirkung auf die
+vorhandenen Daten.
 
 Gibt es die Messe bereits, zeigt der Vergleich, was passieren würde:
 
-![Import-Vergleich mit neuen, geänderten und gleichen Einträgen](img/import-vergleich.png)
+![Import-Vergleich: welche Bereiche neu sind – Stammdaten, Checkliste, Reise & Spesen, Messekontakte, Budget, Team-Infoblatt](img/Import_01.jpg)
 
-*Der Vergleich trennt neue von geänderten und gleichen Einträgen – Sie
-entscheiden, was übernommen wird.*
+*Der Import-Vergleich: welche Bereiche neu sind – Stammdaten, Checkliste, Reise & Spesen,
+Messekontakte, Budget, Team-Infoblatt.*
+
+![Import-Vergleich aufgeklappt: Feld für Feld alt gegen neu – Sie entscheiden, was übernommen wird](img/Import_02.jpg)
+
+*Der Vergleich aufgeklappt: Feld für Feld alt gegen neu – Sie entscheiden, was übernommen
+wird.*
 
 Neben den Stammdaten zeigt der Vergleich auch die weiteren Bereiche der Messe:
 **Checkliste**, **Reise & Spesen**, **Messekontakte**, **Nachbearbeitung**, **Budget**,
@@ -56,7 +57,7 @@ Manifest lassen sich weiterhin importieren.
 
 ## Kalender (.ics)
 
-**Kalender (.ics)** im Kopf-Menü **Exportieren** (Eintrag „Kalender (.ics)“) speichert alle
+**Kalender (.ics)** im Kopf-Menü **Daten** (Eintrag „Kalender (.ics)“) speichert alle
 Messen des gewählten Jahres als Kalenderdatei: je Messe ein Ganztags-Termin von Start bis
 Ende, dazu **Aufbau** und **Abbau**, wenn die Zeiten im Messe-Dialog gepflegt sind. Abgesagte
 Messen bleiben draußen. Die Datei lässt sich in Outlook, Teams oder Google Kalender
@@ -66,7 +67,7 @@ Eintrag genauso im Menü.
 
 ## Buchhaltungs-Paket (ZIP)
 
-**Buchhaltung (ZIP)** im Kopf-Menü **Exportieren** packt für alle Messen des gewählten Jahres ein
+**Buchhaltung (ZIP)** im Kopf-Menü **Daten** packt für alle Messen des gewählten Jahres ein
 Paket für die Buchhaltung: je Messe ein Ordner `<Datum>_<Messe>` mit
 
 - **Kosten.csv** (Datum, Kategorie, Dienstleister, Beschreibung, Netto, Währung, MwSt,
@@ -76,9 +77,13 @@ Paket für die Buchhaltung: je Messe ein Ordner `<Datum>_<Messe>` mit
 
 Die CSV-Dateien öffnen sich in Excel (Semikolon als Trennzeichen, UTF-8 mit BOM). Fehlt ein
 Beleg, entsteht das Paket trotzdem – der Hinweis nennt die Zahl der kopierten Belege. Der
-Eintrag steht in beiden Ansichten im Kopf-Menü **Exportieren**.
+Eintrag steht in beiden Ansichten im Kopf-Menü **Daten**.
 
 ## Sicherung
 
-Für das Ganze gibt es die **Backup Verwaltung** im Hauptfenster – sie sichert den
+![Backup Verwaltung: Sicherung anlegen, wiederherstellen oder als Datei exportieren](img/Settings_Filter_etc_03.jpg)
+
+*Backup Verwaltung: Sicherung anlegen, wiederherstellen oder als Datei exportieren.*
+
+Für das Ganze gibt es die **Backup Verwaltung** (Kopfmenü **System**) – sie sichert den
 kompletten Datenordner, nicht nur eine Messe.

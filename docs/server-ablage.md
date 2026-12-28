@@ -11,6 +11,12 @@ von selbst, und nichts verlässt den Rechner ungefragt.
 !> dieser Laufwerksbuchstabe. Kein Laufwerksbuchstabe, kein Schreibrecht – kein
 !> Firmenordner.
 
+> **Eingeschaltet wird er in den Einstellungen:** Kopfmenü **System → Einstellungen**,
+> Bereich **Firmenordner** – Schalter **Firmenordner verwenden**, **Speicherort**
+> (über **Ordner wählen …**), **Ihr Name für den Firmenordner**, **Verbindung testen**.
+> Was der Einstellungen-Dialog sonst regelt (Logo, SMTP, Sprache, Anzeige), steht unter
+> [Einstellungen & Anzeige](einstellungen.md).
+
 | Was der Firmenordner **ist** | Was er **nicht** ist |
 | --- | --- |
 | eine Sicherung auf dem eigenen Server | keine Cloud, kein Dienst eines Drittanbieters |
@@ -59,7 +65,8 @@ Der Laufwerksbuchstabe darf auf jedem Rechner anders heißen – der Speicherort
    Häkchen bei „Verbindung bei Anmeldung wiederherstellen“.
    Meldet Windows „Zugriff verweigert“: *Verbindung mit anderen
    Anmeldeinformationen herstellen* und die Zugangsdaten der Freigabe eintragen.
-3. **In MesseSync eintragen** – *Einstellungen → Firmenordner*: Schalter
+3. **In MesseSync eintragen** – *Einstellungen → Firmenordner* (Kopfmenü **System →
+   Einstellungen**, siehe [Einstellungen & Anzeige](einstellungen.md)): Schalter
    **Firmenordner verwenden** einschalten, **Speicherort** über **Ordner
    wählen …** auf das Laufwerk zeigen lassen (z. B. `M:\MesseSync`), **Ihr Name für
    den Firmenordner** eintragen, dann **Verbindung testen** – es muss **beschreibbar**
@@ -135,6 +142,10 @@ unangetastet und es wird nichts gelöscht.
 
 ## Abgleichen und übernehmen
 
+![Abgleich: MesseSync vergleicht den Dateiinhalt und sagt, ob es Unterschiede gibt](img/Server_02.jpg)
+
+*Abgleich: MesseSync vergleicht den Dateiinhalt und sagt, ob es Unterschiede gibt.*
+
 **Abgleichen** vergleicht Dateien **und ihren Inhalt** – kein Datum (Netzwerkpfade
 runden je nach Dateisystem), sondern ein **Prüfwert je Datei**. Dadurch fällt auch
 ein Stand auf, der genauso lang ist, aber anders lautet: `1.000,00 €` → `1.250,00 €`.
@@ -147,6 +158,10 @@ Größe.
 | „Lokal und Server haben denselben Inhalt (Server-Version 2) – nichts zu übertragen.“ | nichts zu tun; ein älterer eigener Abgleich-Stand wird dabei auf die Server-Version nachgezogen |
 | „Unterschiede: 1 nur lokal · 0 nur auf dem Server · 2 geändert.“ | hier entscheiden **Sie** |
 | „Auf dem Server liegt noch keine Sicherung …“ | zuerst sichern |
+
+![Übernehmen: eine Messe aus dem Firmenordner holen – mit Rückfrage](img/Server_03.jpg)
+
+*Übernehmen: eine Messe aus dem Firmenordner holen – mit Rückfrage.*
 
 **Vom Server übernehmen** ersetzt den lokalen Messe-Ordner durch den Serverstand.
 Vorher legt MesseSync **automatisch eine lokale Sicherung** an
@@ -164,6 +179,11 @@ Datum und Uhrzeit. **Wiederherstellen** holt einen davon zurück – ebenfalls e
 nach einer lokalen Sicherung.
 
 ## Messen vom Server holen
+
+![Messen im Firmenordner: alle Messen auf dem Server mit Version und Datum – mit Jahr-Filter und Suche](img/Server_01.jpg)
+
+*Messen im Firmenordner: alle Messen auf dem Server mit Version und Datum – mit Jahr-Filter
+und Suche.*
 
 Im Kopfmenü **Daten** sitzt der Eintrag **Vom Server (n)**. Die Zahl nennt die Messen, die
 im Firmenordner liegen und hier fehlen (oder älter sind als der Server) – über alle
@@ -199,6 +219,10 @@ die sich nicht sichern lässt, bricht den Lauf nicht ab – das Ergebnis nennt, 
 gesichert wurden und wie viele nicht (Einzelheiten im Protokoll).
 
 ## Messen auf den Server sichern
+
+![Messen auf Server sichern: alle lokalen Messen, die noch nicht im Firmenordner liegen](img/Server_04.jpg)
+
+*Messen auf Server sichern: alle lokalen Messen, die noch nicht im Firmenordner liegen.*
 
 Die Gegenrichtung steht im selben Menü: **Auf Server (n)**. Die Zahl nennt die lokalen
 Messen, die noch nicht im Firmenordner liegen – über alle Jahre. Der Dialog dahinter

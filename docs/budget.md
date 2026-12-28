@@ -6,11 +6,10 @@ Kostenpositionen der Messe – Plan und Ist stehen dadurch immer nebeneinander.
 
 ## Jahresbudget
 
-![Jahresbudget 2027 mit Firmenordner-Leiste, Dach-Budget, Puffer und Tabelle je Messe](img/budget.png)
+![Jahresbudget: Dach-Budget mit Puffer, verplant, Ist-Kosten, frei und Auslastung – darunter jede Messe des Jahres](img/Budget_01.jpg)
 
-*Das Jahresbudget: oben die Firmenordner-Leiste mit dem Serverstand (hier amber „Server-Version 2 ·
-bei dir Version 1 – der Server ist weiter"), darunter Dach-Budget mit Puffer, verplant,
-Ist-Kosten, frei und Auslastung – darunter jede Messe des Jahres.*
+*Das Jahresbudget: Dach-Budget mit Puffer, verplant, Ist-Kosten, frei und Auslastung –
+darunter jede Messe des Jahres.*
 
 - **Dach (ohne Puffer)** ist der Betrag, den Sie im Jahr ausgeben möchten; der
   **Puffer** in Prozent ergibt den **Rahmen inkl. Puffer**
@@ -26,7 +25,7 @@ Holen rechnet der Dialog sofort neu. Siehe [Firmenordner](server-ablage.md).
 
 ## Budgetplan je Messe
 
-![Budgetplan einer Messe mit Kategorien und Positionen](img/messe-budget.png)
+![Budgetplan einer Messe: Kategorien mit geplanten Beträgen und den Positionen dahinter](img/Budget_02.jpg)
 
 *Der Budgetplan der Messe: Kategorien mit geplanten Beträgen und die Positionen
 dahinter.*
@@ -49,6 +48,10 @@ Einzelne Positionen löscht der Papierkorb an der Zeile. Unten erscheint 5 Sekun
 Gespeichert wird erst mit **Budget speichern**.
 
 ## Ist-Kosten
+
+![Kostenaufstellung: die Ist-Kosten mit Dienstleister, Netto und Brutto, Status und Beleg](img/Budget_03.jpg)
+
+*Kostenaufstellung: die Ist-Kosten mit Dienstleister, Netto und Brutto, Status und Beleg.*
 
 Die tatsächlichen Kosten pflegen Sie im Messe-Dialog unter *Management → Kosten*
 (**Details**). Jede Position hat Datum, Kategorie, Dienstleister, Beschreibung,

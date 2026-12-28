@@ -29,9 +29,9 @@ Software. Das ist keine Floskel, sondern heißt praktisch:
 | **Messekontakte, Reise & Spesen, Team-Infoblatt** | **fertig für den Alltag** (seit 0.9.6/0.9.7): Messekontakt-Import mit Spaltenzuordnung, Spesen mit Belegen, zweisprachiges Team-Infoblatt mit Eckdaten-Tab und Editor (automatisch aus den Messe-Daten gefüllt) |
 | **KI-Assistent** | **arbeitet:** Nachfass-Mails an Messekontakte und an den Veranstalter, Prompt-Bibliothek, „Messen finden", Checklisten-/Budgetplan-/Team-Infoblatt-Vorschläge und **Reise- & Spesenpositionen** – auch **ohne** Schlüssel nutzbar (Prompt zum Kopieren) |
 | **Firmenordner** *(seit 0.9.8, laufend erweitert)* | Messen **und** Stammdaten (Adressliste, Katalog, Jahresbudgets) auf den **eigenen Server** spiegeln – mit Versionen, Abgleich über den Dateiinhalt und einer Leiste direkt in Adressbuch, Budget und Katalog. Messen aus allen Jahren lassen sich im Dialog „Messen im Firmenordner“ ansehen und nach Jahr filtern; lokal zusätzlich gesicherte Messen tragen ein Wolken-Badge. Einzige Voraussetzung: ein Ordner als **Netzlaufwerk mit Schreibrecht** |
-| **Startbildschirm mit Kacheln in 0.9.22** *(neu)* | **Hauptansicht mit Kacheln** in einem **6er-Raster** (Breite und Höhe 1–6): Kennzahlen, Diagramm, Fristen, Kontakte, Messen-Liste und Katalog; **fertige Layout-Vorlagen** mit Mini-Vorschau, **Meine Layouts**, **Leeres Layout**, **Als mein Layout speichern** (die aktive Vorlage ist blau); die Ansicht **Liste** bleibt – umgeschaltet wird über den **Darstellungs-Knopf** rechts neben der Suche (Dialog mit Vorschau, das Menü „Darstellung“ entfällt); **Kopf-Menüs neu geordnet** (Ansicht, Dashboard, Adressen & Katalog, Team Adressbuch, Exponatenkatalog); im Status-Diagramm des Jahresberichts zählt **Bestätigt** als eigenes fünftes Segment, die Kopfzeile nennt „davon X bestätigt“ |
+| **Dashboard mit Kacheln in 0.9.22** *(neu)* | **Hauptansicht mit Kacheln** in einem **6er-Raster** (Breite und Höhe 1–6): Kennzahlen, Diagramm, Fristen, Kontakte, Messen-Liste und Katalog; **fertige Layout-Vorlagen** mit Mini-Vorschau, **Meine Layouts**, **Leeres Layout**, **Als mein Layout speichern** (die aktive Vorlage ist blau); die Ansicht **Liste** bleibt – umgeschaltet wird über das Klappmenü **Ansicht** rechts neben der Suche (Tabellenansicht · Kartenansicht · Dashboard · Dashboard einrichten … · Anzeige & Filter … · Dark/Light Mode); im Status-Diagramm des Jahresberichts zählt **Bestätigt** als eigenes fünftes Segment, die Kopfzeile nennt „davon X bestätigt“ |
 | **Jahresbericht in 0.9.21** | **Messen → Jahresbericht**: Kennzahlen-Kacheln, Auswahl einzelner Messen per Häkchen, **sechs Diagramme** (Plan/Ist, Status, Kontakte A/B/C, Kosten je Kontakt, Ist je Monat, Dach verplant/frei), **PDF** im App-Format (A4 quer, je Diagramm eine Seite); **eigenes Logo** für alle PDF-Ausgaben (Einstellungen → „Eigenes Logo (PDF)“, 600 × 168 px, einheitlicher Seitenkopf); **Entwurf im Speicher** (Reise & Spesen, Leads, Nachbearbeitung, Ausstellungsstücke, Checkliste, Adressbuch schreiben erst mit „Speichern“), Adressbuch-Löschen mit Rückgängig |
-| **Kopfleiste in 0.9.20** | **alle Aktionen in Klappmenüs im Kopf** – links **App** (Mit Beschriftung / Nur Symbole, Neu laden, Beenden), rechts **Messen**, **Exportieren**, **Importieren**, **Stammdaten**, **Darstellung**, **System**, **Hilfe**; die Werkzeugleiste ist entfallen, die Suche steht neben der Jahresauswahl; der Erststart-Dialog fragt Sprache und Ansicht zweispaltig |
+| **Kopfleiste seit 0.9.20** | **alle Aktionen in Klappmenüs im Kopf** – links **App** (Mit Beschriftung / Nur Symbole, Neu laden, Beenden), rechts **Messen**, **Daten**, **Adressen & Katalog**, **Ansicht**, **System**, **Hilfe**; die Werkzeugleiste ist entfallen, die Suche steht neben der Jahresauswahl; der Erststart-Dialog fragt Sprache und Ansicht zweispaltig |
 | **Oberfläche** | einheitliche Dialoggrößen, fester Kompakt-Standard (88 %), Fenster ab 960 × 560, Dark Mode, zwei Ansichten („Mit Beschriftung“ / „Nur Symbole“) mit gleicher Kopfhöhe – Feinschliff läuft weiter |
 | **Sicherung, Import/Export, In-App-Update** | funktionieren – **vor jedem Versionswechsel sichern** |
 
@@ -50,25 +50,35 @@ was bis Version 1.0 gebaut wird. Dafür gibt es die
 **„Ideen & Wünsche"** für fehlende Funktionen. Der Bereich ist öffentlich – bitte
 **keine** Kunden-, Kontakt- oder Zugangsdaten posten.
 
-## Wo fange ich an?
+## Die zehn Bereiche
+
+Dieselbe Reihenfolge wie auf [messesync.de](https://messesync.de) – ein Klick führt zur Seite:
+
+| # | Bereich | Seite | Was Sie dort machen |
+| --- | --- | --- | --- |
+| 1 | **Dashboard** | [Dashboard](dashboard.md) | Tabelle, Karten oder Kacheln – Ihre Hauptansicht mit Statuszahlen, Fristen und Summen |
+| 2 | **Budget & Kosten** | [Budget & Kosten](budget.md) | Jahresbudget mit Dach und Puffer, Budgetplan je Messe, Ist-Kosten |
+| 3 | **Jahresbericht** | [Jahresbericht](jahresbericht.md) | das Messejahr in sechs Diagrammen – als PDF mit Ihrem Logo |
+| 4 | **Messe** | [Der Messe-Dialog](messe-dialog.md) | die fünf Tabs: Messe, Veranstalter, Reise & Spesen, Messekontakte, Nachbearbeitung |
+| 5 | **Team** | [Team](team.md) | Team-Adressbuch und Personalaufstellung je Messe |
+| 6 | **Exponate** | [Exponate](exponate.md) | Exponatenkatalog (einmal pflegen) und die Ausstellungsstücke der Messe |
+| 7 | **Firmenordner & Import** | [Firmenordner](server-ablage.md) · [Import & Export](import-export.md) | Messen im eigenen Netz sichern, abgleichen und austauschen (Excel, Kalender, Buchhaltung) |
+| 8 | **KI-Assistent** | [KI-Assistent](ki-assistent.md) | Messen finden, E-Mails und Vorschläge – lokal oder mit eigenem Schlüssel, auch ganz ohne |
+| 9 | **Infoblatt, Checklisten & Dokumente** | [Infoblatt, Checklisten & Dokumente](infoblatt.md) | Team-Infoblatt, Aufgaben mit Frist, Dokumente der Messe |
+| 10 | **Einstellungen & Anzeige** | [Einstellungen & Anzeige](einstellungen.md) | Sprache, Firmenordner, eigenes Logo, Anzeige & Filter, Backup, Update |
 
 | Ich möchte … | Seite |
 | --- | --- |
 | MesseSync zum ersten Mal starten | [Erste Schritte](erste-schritte.md) |
 | eine Frage stellen oder eine Idee melden | [Diskussionen](https://github.com/BehnamKaraj/messesync-releases/discussions) |
-| wissen, was die fünf Tabs im Messe-Dialog machen | [Der Messe-Dialog](messe-dialog.md) |
-| Budget und Kosten planen | [Budget & Kosten](budget.md) |
-| Personal und Ausstellungsstücke pflegen | [Personal & Ausstellungsstücke](personal-exponate.md) |
-| eine Messe in ein anderes Jahr übernehmen | [Import & Export](import-export.md) |
-| den KI-Assistenten einrichten | [KI-Assistent](ki-assistent.md) |
-| Messen und Stammdaten auf den eigenen Server sichern | [Firmenordner](server-ablage.md) |
+| mit der Tastatur arbeiten | [Tastaturkürzel](tastaturkuerzel.md) |
 | ein Problem lösen | [Fragen & Antworten](faq.md) |
 | die aktuelle Version herunterladen | [Downloads](https://github.com/BehnamKaraj/messesync-releases/releases/latest) |
 
-![Hauptfenster von MesseSync mit der Messetabelle für 2027](img/hauptfenster.png)
+![Tabellenansicht: alle Messen des Jahres mit Status-Badges – oben die Statusleiste mit Statuszahlen, Fristen-Meldung und Jahresbudget](img/Dashboard_01.jpg)
 
-*Das Hauptfenster: alle Messen des gewählten Jahres mit Status, Kosten, Budget und
-Standleitung – oben rechts Gesamtsumme und Jahresbudget.*
+*Das Hauptfenster: alle Messen des gewählten Jahres mit Status-Badges – oben die
+Statusleiste mit Statuszahlen, Fristen-Meldung und Jahresbudget.*
 
 ## Was MesseSync kann
 
@@ -108,9 +118,10 @@ Standleitung – oben rechts Gesamtsumme und Jahresbudget.*
 Diese Anleitung beschreibt **Version 0.9.22** (Dezember 2026). Screenshots zeigen
 den mitgelieferten Demo-Datensatz, nicht echte Kundendaten.
 
-Im Programm selbst gibt es unter **Dokumentation** (Fragezeichen-Symbol) eine
-Kurzfassung. Sie funktioniert auch ohne Internet, weil sie mitgeliefert wird –
-diese Website hier ist die ausführliche Fassung mit Screenshots und Beispielen.
+Im Kopfmenü **Hilfe** liegt **Hilfe** – die Anleitung im Programm (20 Kapitel,
+zweisprachig). Sie funktioniert auch ohne Internet, weil sie mitgeliefert wird – diese
+Website hier ist die ausführliche Fassung mit Screenshots und Beispielen. Dort stehen
+auch die [Tastaturkürzel](tastaturkuerzel.md).
 
 ## Rechtliches
 

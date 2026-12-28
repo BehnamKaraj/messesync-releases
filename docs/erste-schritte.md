@@ -67,13 +67,13 @@ Budgetplänen.
 
 ## Die erste Messe anlegen
 
-![Hauptfenster mit fünf Messen für 2027](img/hauptfenster.png)
+![Tabellenansicht: alle Messen des Jahres mit Status-Badges – oben die Statusleiste mit Statuszahlen, Fristen-Meldung und Jahresbudget](img/Dashboard_01.jpg)
 
-*Nach dem ersten Start: die Tabelle mit dem gewählten Jahr, die Symbolleiste
-darüber und rechts oben Gesamtsumme und Jahresbudget.*
+*Nach dem ersten Start: die Tabelle mit dem gewählten Jahr, darüber die Statusleiste mit
+Statuszahlen, Fristen-Meldung und Jahresbudget – rechts oben das Budget.*
 
 1. Oben im Fenster das Jahr wählen (*Jahr wählen*).
-2. In der Symbolleiste **Neue Messe** anklicken.
+2. Im Menü **Messen** den Eintrag **+ Neue Messe** anklicken.
 3. Name, Stadt, Land und Zeitraum eintragen, Status wählen, speichern.
 4. **Details** in der Zeile der Messe öffnet den
    [Messe-Dialog](messe-dialog.md) – dort hängen Kosten, Personal, Reisepositionen
@@ -86,7 +86,8 @@ Tabelle: Sie meldet zum Beispiel „3 Aufgabe(n) überfällig · 5 Aufgabe(n) in
 14 Tagen“ (14 Tage ist das Fenster für „bald“). Der Knopf **Mehr …** an der Meldung öffnet
 die **Fristenliste** – ebenso der Eintrag **Fristen** ganz unten im Kopfmenü **Messen**.
 Die Liste zeigt Messe, Aufgabe, Fälligkeit und Restzeit, Überfälliges amber hinterlegt. Ein
-Klick auf eine Aufgabe schließt die Liste und öffnet die [Checkliste](messe-dialog.md)
+Klick auf eine Aufgabe schließt die Liste und öffnet die
+[Checkliste](infoblatt.md#checkliste-mit-fristen)
 dieser Messe – dort wird abgehakt, danach zählt die Statusleiste sofort neu. Die Meldung
 in der Statusleiste erscheint nur, wenn es offene Fristen gibt; die Liste über das Menü
 **Messen → Fristen** ist immer erreichbar.
@@ -105,7 +106,7 @@ in der Statusleiste erscheint nur, wenn es offene Fristen gibt; die Liste über 
 > laden, die App beenden und **beide** Dateien (`MesseSync-win_x64.exe` und
 > `resources.neu`) in den Programmordner legen – danach läuft es automatisch.
 
-![Update-Dialog mit verfügbarer Version und Neuerungen](img/update.png)
+![Update: MesseSync prüft selbst und zeigt, was neu ist](img/Settings_Filter_etc_04.jpg)
 
 *Der Update-Dialog: neue Version, Neuerungen und die Datei, die geladen wird
 (`MesseSync-win-resources.neu`).*
@@ -129,10 +130,12 @@ Welches Paket installiert ist, steht im **Info-Dialog**: Version mit Build-Kennu
 
 ## Sichern
 
-![Backup Verwaltung mit Liste der Sicherungen](img/backup-verwaltung.png)
+![Backup Verwaltung: Sicherung anlegen, wiederherstellen oder als Datei exportieren](img/Settings_Filter_etc_03.jpg)
 
 *Backup Verwaltung: Sicherung anlegen, wiederherstellen oder als Datei exportieren.*
 
-**Backup Verwaltung** in der Kopfleiste legt Sicherungen an (`Neues Backup`) und
-stellt sie wieder her. Vor jedem Update und vor größeren Umbauten: einmal
-sichern.
+**Backup Verwaltung** in der Kopfleiste (Menü **System**) legt Sicherungen an (`Neues Backup`)
+und stellt sie wieder her. Vor jedem Update und vor größeren Umbauten: einmal sichern.
+
+> **Gut zu wissen:** Der Update-Knopf sitzt im Menü **System** (blau mit Punkt, sobald etwas
+> wartet), das **Backup** ebenfalls – siehe [Einstellungen & Anzeige](einstellungen.md).

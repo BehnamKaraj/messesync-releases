@@ -16,34 +16,31 @@ Oben stehen Name, Ort und Zeitraum, darunter fünf Tabs:
 
 ## Tab „Messe“
 
-![Der Tab „Messe“ mit Stammdaten, Messedaten, Management und Notizen](img/messe-tab-messe.png)
+![Messe-Dialog, Tab „Messe“: Stammdaten, Halle und Stand, Management, Status & Budget und die PDF-Druckauswahl](img/Messe_01.jpg)
 
-*Der Tab „Messe“: links Stammdaten und Messedaten, in der Mitte Management und
-Dokumente, rechts Zusatzinfos – unten Notizen und der Rahmen mit Status, Budget
-und Druckauswahl.*
+*Der Tab „Messe“: Stammdaten, Halle und Stand, Management und Notizen – rechts der Rahmen
+mit Status, Budget und PDF-Druckauswahl.*
 
 Der bisherige Dialog, unverändert vollständig:
 
 - **Stammdaten:** Name, Stadt, Land, Zeitraum, Status
 - **Messedaten:** Halle, Stand, Standgröße, Standnummer
-- **Management:** Kosten, Personal, Ausstellungsstücke, Team-Infoblatt, Checkliste – neben *Checkliste erstellen/bearbeiten* öffnet **KI anwenden** einen kleinen Dialog, der Aufgaben für die Checkliste vorschlägt (siehe [KI-Assistent](ki-assistent.md))
+- **Management:** Kosten, [Personal](team.md#personalaufstellung-einer-messe), [Ausstellungsstücke](exponate.md), [Team-Infoblatt](infoblatt.md#team-infoblatt), [Checkliste](infoblatt.md#checkliste-mit-fristen) – neben *Checkliste erstellen/bearbeiten* öffnet **KI anwenden** einen kleinen Dialog, der Aufgaben für die Checkliste vorschlägt (siehe [KI-Assistent](ki-assistent.md))
 - **Zusatzinfos und Notizen**
 
 Rechts neben den Notizen liegen **Status und Budget** (Plan · Ist · Rest) sowie
 die **PDF-Druckauswahl**: Sie bestimmen mit Häkchen, welche Bereiche im Bericht
 landen – zum Beispiel Kosten, Personal, Ausstellungsstücke oder der Reise-Abschnitt.
 
-![Rahmen mit Status, Budget und PDF-Druckauswahl](img/messe-status-budget.png)
-
-*Status, Budget (Plan · Ist · Rest) und die Häkchen der PDF-Druckauswahl – alles
-rechts neben den Notizen, ohne die Seite zu strecken.*
+Der Rahmen steht rechts neben den Notizen (im Bild oben zu sehen): **Plan · Ist · Rest**
+und die Häkchen der PDF-Druckauswahl – ohne die Seite zu strecken.
 
 Der **Kopie-Knopf** im Fuß des Dialogs übernimmt die Messe in ein anderes Jahr
 oder als Vorlage für die nächste Ausgabe.
 
 ## Tab „Veranstalter“
 
-![Der Tab „Veranstalter“ mit Ausrichter, Ansprechpartnern und Dokumenten](img/messe-tab-veranstalter.png)
+![Tab „Veranstalter“: Ausrichter mit Kontaktdaten, Ansprechpartner und Dokumente des Veranstalters](img/Messe_02.jpg)
 
 *Der Tab „Veranstalter“: Ausrichter mit Kundennummer und Vertragsnummer, die
 Ansprechpartner des Veranstalters und seine Dokumente.*
@@ -55,10 +52,9 @@ Ansprechpartner des Veranstalters und seine Dokumente.*
 - **Dokumente:** Anmeldung, Standordnung, AGB – abgelegt in der eigenen Kategorie
   *Dokumente des Veranstalters*
 
-![Dokumente-Dialog mit den Kategorien](img/dokumente.png)
-
-*Der Dokumente-Dialog führt Messedokumente, Design & Entwurf und Grafikdesign
-getrennt – die Zahl in Klammern zeigt, wie viel dort liegt.*
+Der **Dokumente-Dialog** führt Messedokumente, Design & Entwurf, Grafikdesign,
+Veranstalter-Dokumente und die Belege getrennt – die Zahl in Klammern zeigt, wie viel dort
+liegt (siehe [Infoblatt, Checklisten & Dokumente](infoblatt.md#dokumente)).
 
 Bestellungen und Zahlungsstatus gibt es hier bewusst **nicht**: Diese Formulare
 gehören dem Veranstalter und ändern sich von Messe zu Messe. Dafür sind die
@@ -66,7 +62,7 @@ Unterlagen des Veranstalters der richtige Platz.
 
 ## Tab „Reise & Spesen“
 
-![Der Tab „Reise & Spesen“ mit vier Positionen und der Summenzeile](img/messe-tab-reise.png)
+![Tab „Reise & Spesen“: Positionen je Person mit Datum, Kategorie, Betrag und Beleg](img/Messe_03.jpg)
 
 *Der Tab „Reise & Spesen“: je Zeile Person, Datum, Kategorie, Betrag, Notiz und
 Beleg – darüber die Summenzeile mit Anzahl, Anreise und Gesamtsumme.*
@@ -88,7 +84,7 @@ nachvollziehen, statt nur eine Summe je Person zu führen.
 
 ## Tab „Messekontakte“
 
-![Der Tab „Messekontakte“ mit Suche, Filtern und der Messekontakt-Tabelle](img/messe-tab-leads.png)
+![Tab „Messekontakte“: Kontakte vom Stand mit Qualität A–C, Nachbereitungsstatus und Excel-Import](img/Messe_04.jpg)
 
 *Der Tab „Messekontakte“: oben Suche und Filter (Qualität, Nachbereitung, Reihenfolge),
 darunter die Tabelle mit E-Mail, Telefon, Mitarbeiter und den Knöpfen Auge, Mail, Sparkle
@@ -115,6 +111,11 @@ wird, nur weil er auf der Liste steht.
 *Das Auge öffnet die ganze Notiz – in der Tabellenzelle wäre sie abgeschnitten.*
 
 ## Tab „Nachbearbeitung“
+
+![Tab „Nachbearbeitung“: Messeziele, Soll-Ist-Vergleich und Messeerfolg (Kosten je Kontakt, Zielerreichung)](img/Messe_05.jpg)
+
+*Tab „Nachbearbeitung“: Messeziele, Soll-Ist-Vergleich und Messeerfolg (Kosten je Kontakt,
+Zielerreichung).*
 
 Im Tab **Nachbearbeitung** halten Sie nach der Messe fest, was erreicht wurde:
 Messeziele (Soll) und den automatischen **Soll-Ist-Vergleich** aus den

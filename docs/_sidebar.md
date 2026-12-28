@@ -3,20 +3,20 @@
   - [Erste Schritte](erste-schritte.md)
 
 - **Im Programm**
-  - [Der Messe-Dialog](messe-dialog.md)
-  - [Dashboard](startbildschirm.md)
+  - [Dashboard](dashboard.md)
   - [Budget & Kosten](budget.md)
-  - [Personal & Ausstellungsstücke](personal-exponate.md)
-  - [Team-Infoblatt & Exponatenkatalog](staffguide-katalog.md)
-  - [Adressbuch](adressbuch.md)
-
-- **Daten & Einrichtung**
-  - [Import & Export](import-export.md)
-  - [Einstellungen](einstellungen.md)
-  - [KI-Assistent](ki-assistent.md)
+  - [Jahresbericht](jahresbericht.md)
+  - [Messe](messe-dialog.md)
+  - [Team](team.md)
+  - [Exponate](exponate.md)
   - [Firmenordner](server-ablage.md)
+  - [Import & Export](import-export.md)
+  - [KI-Assistent](ki-assistent.md)
+  - [Infoblatt, Checklisten & Dokumente](infoblatt.md)
+  - [Einstellungen & Anzeige](einstellungen.md)
 
 - **Hilfe**
+  - [Tastaturkürzel](tastaturkuerzel.md)
   - [Fragen & Antworten](faq.md)
 
 - **Extern**

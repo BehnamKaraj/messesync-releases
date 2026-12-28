@@ -25,7 +25,7 @@ Verbindung. Nach dem Speichern der Verbindung werden alle Knöpfe sofort neu bew
 
 ## Verbindung einrichten
 
-![KI-Assistent, Tab „Verbindung“ mit Anbieter, Modell und Schlüssel](img/ki-verbindungen.png)
+![KI-Verbindung: Anbieter, Modell und Schlüssel – lokal über Ollama oder LM Studio oder mit eigenem Schlüssel](img/KI_01.jpg)
 
 *Der Tab „Verbindung“: Anbieter wählen, Base-URL und Modell eintragen, Schlüssel
 hinterlegen – dann „Verbindung testen“.*
@@ -43,7 +43,7 @@ hinterlegen – dann „Verbindung testen“.*
 
 ## Meine Prompts (mit Vorlagen)
 
-![Eigene Prompts mit Platzhaltern](img/ki-meine-prompts.png)
+![Meine Prompts: eigene Prompts mit Platzhaltern für Messe, Jahr und Stadt](img/KI_02.jpg)
 
 *Eigene Prompts: einmal formuliert, mit Platzhaltern für Messe, Jahr und Stadt.*
 
@@ -71,9 +71,14 @@ Editor übernommen und kann dort angepasst und gespeichert werden; alternativ
 lässt sich ihr Text direkt kopieren. Ein eigener Vorlagen-Tab ist nicht mehr
 nötig.
 
+![Vorlagen: fertige Prompts für Nachfass-Mail, Terminbestätigung, Unterlagen anfordern, Standplanung und Absage](img/KI_03.jpg)
+
+*Vorlagen: fertige Prompts für Nachfass-Mail, Terminbestätigung, Unterlagen anfordern,
+Standplanung und Absage.*
+
 ## Messen finden
 
-![KI-Dialog, Tab „Messen finden“ mit Prüftabelle](img/ki-messen-finden.png)
+![Messen finden: Branche, Region und Zeitraum als Suchkriterien – der Prompt ist einsehbar und änderbar](img/KI_04.jpg)
 
 *„Messen finden“: Suchkriterien, Ergebnisliste – nichts wird ohne Häkchen
 übernommen.*
@@ -102,6 +107,10 @@ dafür gibt es „＋ Jahr hinzufügen …“ im Jahres-Dropdown.
 Die vier Suchkriterien stehen in einem eigenen Rahmen. **Branche** und **Region**
 sind editierbare Vorschlagslisten: Beim Tippen erscheinen passende Branchen,
 Überregionen und alle Länder; eine eigene Eingabe bleibt jederzeit möglich.
+
+![Messen finden: die Vorschlagsliste – übernommen wird nur, was Sie anhaken](img/KI_05.jpg)
+
+*Die Vorschlagsliste: übernommen wird nur, was Sie anhaken.*
 
 **Automatisch suchen** erledigt Anfrage und Auswertung in einem Klick über die
 eingerichtete KI-Verbindung. Ohne aktive Verbindung ist der Knopf gesperrt; die
@@ -230,6 +239,10 @@ Im Tab **„Reise & Spesen“** steht in der Kopfleiste neben **Personal überne
   welches Werkzeug Sie den Text einfügen
 
 ## Ohne KI arbeiten
+
+![Messen finden ohne Einrichtung: Prompt kopieren, Antwort einfügen, auswerten](img/KI_06.jpg)
+
+*Ohne Einrichtung: Prompt kopieren, Antwort einfügen, auswerten.*
 
 Wer keine KI einrichten will, kopiert den fertigen Prompt in ChatGPT, Gemini,
 Claude & Co. und fügt die Antwort wieder ein – der Import funktioniert genauso.
