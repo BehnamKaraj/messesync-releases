@@ -8,7 +8,7 @@
 Software**: Funktionen kommen hinzu und können sich ändern, Datenformate können
 sich zwischen Versionen anpassen. Wenn Sie schon echte Messen damit führen,
 sichern Sie regelmäßig (Sicherung als ZIP). Was hier beschrieben ist, ist geprüft
-und beschreibt den Stand von Version **0.9.22** – der Rest kommt Schritt für
+und beschreibt den Stand von Version **0.9.23** – der Rest kommt Schritt für
 Schritt.
 
 !> **Diese Dokumentation ist noch nicht vollständig.** Sie deckt nicht alles ab,
@@ -20,7 +20,7 @@ etwas vermissen oder nicht weiterkommen: kurz melden, dann wird es ergänzt.
 MesseSync ist mit `0.9.x` eine **Vorabversion in Entwicklung** – keine fertige
 Software. Das ist keine Floskel, sondern heißt praktisch:
 
-**Stand: Version 0.9.22 (Dezember 2026)** – die nächsten Schritte folgen.
+**Stand: Version 0.9.23 (Dezember 2026)** – die nächsten Schritte folgen.
 
 | Bereich | Stand |
 | --- | --- |
@@ -29,7 +29,8 @@ Software. Das ist keine Floskel, sondern heißt praktisch:
 | **Messekontakte, Reise & Spesen, Team-Infoblatt** | **fertig für den Alltag** (seit 0.9.6/0.9.7): Messekontakt-Import mit Spaltenzuordnung, Spesen mit Belegen, zweisprachiges Team-Infoblatt mit Eckdaten-Tab und Editor (automatisch aus den Messe-Daten gefüllt) |
 | **KI-Assistent** | **arbeitet:** Nachfass-Mails an Messekontakte und an den Veranstalter, Prompt-Bibliothek, „Messen finden", Checklisten-/Budgetplan-/Team-Infoblatt-Vorschläge und **Reise- & Spesenpositionen** – auch **ohne** Schlüssel nutzbar (Prompt zum Kopieren) |
 | **Firmenordner** *(seit 0.9.8, laufend erweitert)* | Messen **und** Stammdaten (Adressliste, Katalog, Jahresbudgets) auf den **eigenen Server** spiegeln – mit Versionen, Abgleich über den Dateiinhalt und einer Leiste direkt in Adressbuch, Budget und Katalog. Messen aus allen Jahren lassen sich im Dialog „Messen im Firmenordner“ ansehen und nach Jahr filtern; lokal zusätzlich gesicherte Messen tragen ein Wolken-Badge. Einzige Voraussetzung: ein Ordner als **Netzlaufwerk mit Schreibrecht** |
-| **Dashboard mit Kacheln in 0.9.22** *(neu)* | **Hauptansicht mit Kacheln** in einem **6er-Raster** (Breite und Höhe 1–6): Kennzahlen, Diagramm, Fristen, Kontakte, Messen-Liste und Katalog; **fertige Layout-Vorlagen** mit Mini-Vorschau, **Meine Layouts**, **Leeres Layout**, **Als mein Layout speichern** (die aktive Vorlage ist blau); die Ansicht **Liste** bleibt – umgeschaltet wird über das Klappmenü **Ansicht** rechts neben der Suche (Tabellenansicht · Kartenansicht · Dashboard · Dashboard einrichten … · Anzeige & Filter … · Dark/Light Mode); im Status-Diagramm des Jahresberichts zählt **Bestätigt** als eigenes fünftes Segment, die Kopfzeile nennt „davon X bestätigt“ |
+| **Kalender-Export mit Auswahl in 0.9.23** *(neu)* | **Daten → Kalender (.ics)** öffnet die **Kalender-Auswahl**: Jahr wählen, Messen an- und abhaken, **Aufbau/Abbau** und **Erinnerung 7 Tage vorher** an- oder abwählen, dann entsteht **eine** `.ics`-Datei für Outlook, Teams, Google oder Apple Kalender; jeder Termin hat eine feste Kennung – erneut exportieren **aktualisiert** den Kalendereintrag |
+| **Dashboard mit Kacheln in 0.9.22** | **Hauptansicht mit Kacheln** in einem **6er-Raster** (Breite und Höhe 1–6): Kennzahlen, Diagramm, Fristen, Kontakte, Messen-Liste und Katalog; **fertige Layout-Vorlagen** mit Mini-Vorschau, **Meine Layouts**, **Leeres Layout**, **Als mein Layout speichern** (die aktive Vorlage ist blau); die Ansicht **Liste** bleibt – umgeschaltet wird über das Klappmenü **Ansicht** rechts neben der Suche (Tabellenansicht · Kartenansicht · Dashboard · Dashboard einrichten … · Anzeige & Filter … · Dark/Light Mode); im Status-Diagramm des Jahresberichts zählt **Bestätigt** als eigenes fünftes Segment, die Kopfzeile nennt „davon X bestätigt“ |
 | **Jahresbericht in 0.9.21** | **Messen → Jahresbericht**: Kennzahlen-Kacheln, Auswahl einzelner Messen per Häkchen, **sechs Diagramme** (Plan/Ist, Status, Kontakte A/B/C, Kosten je Kontakt, Ist je Monat, Dach verplant/frei), **PDF** im App-Format (A4 quer, je Diagramm eine Seite); **eigenes Logo** für alle PDF-Ausgaben (Einstellungen → „Eigenes Logo (PDF)“, 600 × 168 px, einheitlicher Seitenkopf); **Entwurf im Speicher** (Reise & Spesen, Leads, Nachbearbeitung, Ausstellungsstücke, Checkliste, Adressbuch schreiben erst mit „Speichern“), Adressbuch-Löschen mit Rückgängig |
 | **Kopfleiste seit 0.9.20** | **alle Aktionen in Klappmenüs im Kopf** – links **App** (Mit Beschriftung / Nur Symbole, Neu laden, Beenden), rechts **Messen**, **Daten**, **Adressen & Katalog**, **Ansicht**, **System**, **Hilfe**; die Werkzeugleiste ist entfallen, die Suche steht neben der Jahresauswahl; der Erststart-Dialog fragt Sprache und Ansicht zweispaltig |
 | **Oberfläche** | einheitliche Dialoggrößen, fester Kompakt-Standard (88 %), Fenster ab 960 × 560, Dark Mode, zwei Ansichten („Mit Beschriftung“ / „Nur Symbole“) mit gleicher Kopfhöhe – Feinschliff läuft weiter |
@@ -115,7 +116,7 @@ Statusleiste mit Statuszahlen, Fristen-Meldung und Jahresbudget.*
 
 ## Stand dieser Dokumentation
 
-Diese Anleitung beschreibt **Version 0.9.22** (Dezember 2026). Screenshots zeigen
+Diese Anleitung beschreibt **Version 0.9.23** (Dezember 2026). Screenshots zeigen
 den mitgelieferten Demo-Datensatz, nicht echte Kundendaten.
 
 Im Kopfmenü **Hilfe** liegt **Hilfe** – die Anleitung im Programm (20 Kapitel,

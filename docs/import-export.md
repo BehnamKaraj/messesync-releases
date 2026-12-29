@@ -57,13 +57,20 @@ Manifest lassen sich weiterhin importieren.
 
 ## Kalender (.ics)
 
-**Kalender (.ics)** im Kopf-Menü **Daten** (Eintrag „Kalender (.ics)“) speichert alle
-Messen des gewählten Jahres als Kalenderdatei: je Messe ein Ganztags-Termin von Start bis
-Ende, dazu **Aufbau** und **Abbau**, wenn die Zeiten im Messe-Dialog gepflegt sind. Abgesagte
-Messen bleiben draußen. Die Datei lässt sich in Outlook, Teams oder Google Kalender
-importieren – die Termine sind Ganztags-Ereignisse; die App bleibt die Quelle (erneut
-exportieren, wenn sich Daten ändern). In der kompakten Ansicht („Nur Symbole“) steht der
-Eintrag genauso im Menü.
+**Kalender (.ics)** im Kopf-Menü **Daten** öffnet die **Kalender-Auswahl**: Jahr wählen,
+Messen an- und abhaken, dann **In Kalender exportieren (.ics)**. Je Messe entsteht ein
+Ganztags-Termin von Start bis Ende – dazu **Aufbau** und **Abbau**, wenn die Zeiten im
+Messe-Dialog gepflegt sind (abwählbar über „Aufbau- und Abbautage als eigene Termine“).
+Auf Wunsch erinnert der Kalender **7 Tage vorher** an die Termine (Häkchen „Erinnerung
+7 Tage vorher“). **Abgesagte** Messen stehen in der Liste, lassen sich aber nicht anhaken.
+Bei genau einer gewählten Messe heißt die Datei `MesseSync_<Messe>_<Jahr>.ics`, sonst
+`MesseSync-Kalender-<Jahr>.ics`.
+
+Die Datei lässt sich in Outlook, Teams, Google oder Apple Kalender importieren – die
+Termine sind Ganztags-Ereignisse. Jeder Termin trägt eine feste Kennung: **erneut
+exportieren aktualisiert** denselben Kalendereintrag, statt ihn doppelt anzulegen. Die App
+bleibt die Quelle. In der kompakten Ansicht („Nur Symbole“) steht der Eintrag genauso im
+Menü.
 
 ## Buchhaltungs-Paket (ZIP)
 
