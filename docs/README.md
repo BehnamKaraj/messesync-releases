@@ -32,7 +32,7 @@ Software. Das ist keine Floskel, sondern heißt praktisch:
 | **Kalender-Export mit Auswahl in 0.9.23** *(neu)* | **Daten → Kalender (.ics)** öffnet die **Kalender-Auswahl**: Jahr wählen, Messen an- und abhaken, **Aufbau/Abbau** und **Erinnerung 7 Tage vorher** an- oder abwählen, dann entsteht **eine** `.ics`-Datei für Outlook, Teams, Google oder Apple Kalender; jeder Termin hat eine feste Kennung – erneut exportieren **aktualisiert** den Kalendereintrag |
 | **Dashboard mit Kacheln in 0.9.22** | **Hauptansicht mit Kacheln** in einem **6er-Raster** (Breite und Höhe 1–6): Kennzahlen, Diagramm, Fristen, Kontakte, Messen-Liste und Katalog; **fertige Layout-Vorlagen** mit Mini-Vorschau, **Meine Layouts**, **Leeres Layout**, **Als mein Layout speichern** (die aktive Vorlage ist blau); die Ansicht **Liste** bleibt – umgeschaltet wird über das Klappmenü **Ansicht** rechts neben der Suche (Tabellenansicht · Kartenansicht · Dashboard · Dashboard einrichten … · Anzeige & Filter … · Dark/Light Mode); im Status-Diagramm des Jahresberichts zählt **Bestätigt** als eigenes fünftes Segment, die Kopfzeile nennt „davon X bestätigt“ |
 | **Jahresbericht in 0.9.21** | **Messen → Jahresbericht**: Kennzahlen-Kacheln, Auswahl einzelner Messen per Häkchen, **sechs Diagramme** (Plan/Ist, Status, Kontakte A/B/C, Kosten je Kontakt, Ist je Monat, Dach verplant/frei), **PDF** im App-Format (A4 quer, je Diagramm eine Seite); **eigenes Logo** für alle PDF-Ausgaben (Einstellungen → „Eigenes Logo (PDF)“, 600 × 168 px, einheitlicher Seitenkopf); **Entwurf im Speicher** (Reise & Spesen, Leads, Nachbearbeitung, Ausstellungsstücke, Checkliste, Adressbuch schreiben erst mit „Speichern“), Adressbuch-Löschen mit Rückgängig |
-| **Kopfleiste seit 0.9.20** | **alle Aktionen in Klappmenüs im Kopf** – links **App** (Mit Beschriftung / Nur Symbole, Neu laden, Beenden), rechts **Messen**, **Daten**, **Adressen & Katalog**, **Ansicht**, **System**, **Hilfe**; die Werkzeugleiste ist entfallen, die Suche steht neben der Jahresauswahl; der Erststart-Dialog fragt Sprache und Ansicht zweispaltig |
+| **Kopfleiste seit 0.9.20** | **alle Aktionen in Klappmenüs im Kopf** – links **App** (Mit Beschriftung / Nur Symbole, Neu laden, Beenden), rechts **Messen**, **Daten**, **Adressen & Katalog**, **Ansicht**, **System**, **Hilfe**; die Werkzeugleiste ist entfallen, die Suche steht neben der Jahresauswahl, rechts daneben zwei Schnellzugriffe als Symbol (Sanduhr = **Fristenliste**, Kalender = **Kalender-Auswahl**, seit 0.9.23); der Erststart-Dialog fragt Sprache und Ansicht zweispaltig |
 | **Oberfläche** | einheitliche Dialoggrößen, fester Kompakt-Standard (88 %), Fenster ab 960 × 560, Dark Mode, zwei Ansichten („Mit Beschriftung“ / „Nur Symbole“) mit gleicher Kopfhöhe – Feinschliff läuft weiter |
 | **Sicherung, Import/Export, In-App-Update** | funktionieren – **vor jedem Versionswechsel sichern** |
 
@@ -86,7 +86,8 @@ Statusleiste mit Statuszahlen, Fristen-Meldung und Jahresbudget.*
 - **Messen planen:** Stammdaten, Status, Kosten, Checklisten mit Fristen, Notizen
 - **Aufgeräumter Kopf:** alle Aktionen in Klappmenüs (App · Messen · Daten ·
   Adressen & Katalog · Ansicht · System · Hilfe), in Gruppen mit Trennlinie, Suche neben der Jahresauswahl,
-  umschaltbar zwischen **Mit Beschriftung** und **Nur Symbole**
+  zwei Schnellzugriffe daneben (Fristen, Kalender), umschaltbar zwischen **Mit Beschriftung** und
+  **Nur Symbole**
 - **Erster Start:** Sprache und Ansicht in einem Dialog – links Deutsch, rechts English
 - **Statusleiste über der Tabelle:** Statuszahlen der Jahresübersicht („12 geplant",
   „4 kommend", „8 bestätigt", „2 abgesagt" …), Meldungen (ausgeblendete Messen,

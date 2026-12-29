@@ -12,7 +12,8 @@ Statuszahlen, Fristen-Meldung und Jahresbudget.*
 
 ## Die Ansicht öffnen
 
-Im Kopf steht **rechts neben der Lupe (Suche)** das Klappmenü **Ansicht** (mit
+Im Kopf steht **rechts neben der Lupe (Suche) und den beiden Schnellzugriffen (Sanduhr =
+Fristen, Kalender = Kalender-Auswahl)** das Klappmenü **Ansicht** (mit
 Beschriftung wie die übrigen Menüs). Ein Klick öffnet es; darin stehen:
 
 | Eintrag | Was er tut |
