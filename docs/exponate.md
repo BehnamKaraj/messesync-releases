@@ -17,6 +17,12 @@ Die Ausstellungsstücke hängen an der Messe: Messe öffnen (**Details**) → Sp
 - **Gruppe erstellen** fasst Ausstellungsstücke zusammen – praktisch für Standbereiche
 - **Manuelles Ausstellungsstück** trägt etwas ein, das nicht im Katalog steht; der Tab
   *Katalog durchsuchen* übernimmt Produkte direkt aus dem Exponatenkatalog
+- **Verfügbarkeit im Blick (0.9.24):** Im Tab *Katalog durchsuchen* steht unter einem
+  Produkt, wenn eine **andere Messe im selben Zeitraum** (Aufbau bis Abbau, über alle
+  Jahre) dasselbe Katalog-Produkt nutzt – mit Name, Zeitraum und Bestand. Der Bestand aus
+  dem Katalog entscheidet: Bei Bestand 2 sind zwei gleichzeitige Messen in Ordnung; ohne
+  gepflegten Bestand wird bei jeder Parallelnutzung hingewiesen. Es ist ein **Hinweis,
+  keine Sperre** – das Plus-Zeichen bleibt klickbar
 - **Geschrieben wird erst mit „Speichern“:** Stückzahl, Gruppen, Verschieben (Pfeile oder
   Ziehen), Löschen und Hinzufügen ändern nur den Entwurf – **Verwerfen** setzt ihn zurück.
   Ein gelöschtes Ausstellungsstück holt **Rückgängig** zurück; die Bilder bleiben bis zum

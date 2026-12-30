@@ -51,6 +51,9 @@ Manifest lassen sich weiterhin importieren.
 ## Excel und CSV
 
 - **Excel exportieren** im Tab *Messekontakte* schreibt die Messekontakt-Tabelle als `.xlsx`-Datei
+- **CSV für CRM** (neben *Excel exportieren*, 0.9.24): Spalten ankreuzen und mit den
+  Pfeilen sortieren; die Datei kommt als **UTF-8 mit BOM** und Semikolon – für die
+  Übergabe an Salesforce, HubSpot, Dynamics oder SAP
 - **Excel Export** gibt es für Personal, Ausstellungsstücke und Reise & Spesen
 - **Excel/CSV importieren** im Tab *Messekontakte* liest Ausstellerlisten ein (siehe
   [Der Messe-Dialog](messe-dialog.md))

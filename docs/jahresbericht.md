@@ -21,6 +21,12 @@ Links in der Häkchen-Leiste **Messen im Bericht** steht **Alle** und je Messe e
 der Zähler nennt „n von m Messen“. Jede Änderung rechnet Kennzahlen und Diagramme sofort
 neu. Ohne Häkchen sagt der Dialog, dass oben mindestens eine Messe angehakt sein muss.
 
+Gibt es Messen mit **Kampagnen Nr.**, steht daneben das Auswahlfeld **Kampagne**
+(„Alle Kampagnen" plus jede vergebene Nummer, 0.9.24). Mit einer Kampagne zeigt der
+Bericht nur deren Messen – die Messe-Auswahl folgt ihr, Kennzahlen und Diagramme rechnen
+sich neu, und im PDF steht die Kampagne im Titel („Jahresbericht 2026 – Kampagne M-100").
+Die Kampagnen Nr. vergeben Sie im Messe-Dialog unter *Stammdaten*.
+
 ## Die sechs Diagramme
 
 | Reiter | Diagramm | Was es zeigt |

@@ -140,6 +140,12 @@ sondern als Version abgelegt**.
 Ist der Server nicht erreichbar, sagt MesseSync das – der lokale Stand bleibt
 unangetastet und es wird nichts gelöscht.
 
+**Warnung vor dem Überschreiben (0.9.24):** Liegt im Firmenordner ein **neuerer Stand**
+als der zuletzt übernommene, fragt MesseSync vorher nach – mit Version, Name und Datum
+(„Firmenordner ist weiter"). **Abbrechen** lässt alles, wie es ist; **Bestätigen**
+sichert, und der bisherige Serverstand bleibt als Version erhalten. Bei **Jetzt alle
+sichern** kommt die Rückfrage einmal für alle betroffenen Messen.
+
 ## Abgleichen und übernehmen
 
 ![Abgleich: MesseSync vergleicht den Dateiinhalt und sagt, ob es Unterschiede gibt](img/Server_02.jpg)
@@ -158,6 +164,10 @@ Größe.
 | „Lokal und Server haben denselben Inhalt (Server-Version 2) – nichts zu übertragen.“ | nichts zu tun; ein älterer eigener Abgleich-Stand wird dabei auf die Server-Version nachgezogen |
 | „Unterschiede: 1 nur lokal · 0 nur auf dem Server · 2 geändert.“ | hier entscheiden **Sie** |
 | „Auf dem Server liegt noch keine Sicherung …“ | zuerst sichern |
+
+Seit 0.9.24 nennt der Abgleich zusätzlich die **Dateien** hinter den Zahlen: „Nur auf
+diesem Rechner: …", „Nur im Firmenordner: …", „Geändert: …" – je Gruppe bis zu 20 Namen,
+der Rest als „… +N". So sehen Sie vor dem Übernehmen, was sich geändert hat.
 
 ![Übernehmen: eine Messe aus dem Firmenordner holen – mit Rückfrage](img/Server_03.jpg)
 
