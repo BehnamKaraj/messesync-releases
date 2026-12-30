@@ -112,7 +112,7 @@ Messen-Liste – frei zusammengestellt.*
 | **Kennzahlen** | Messen gesamt / gelaufen / geplant / bestätigt, Messetage, Kontakte, Termine, Plan, Ist und freies Jahresbudget | – |
 | **Diagramm** | frei wählbar: Plan & Ist je Messe, Status, Kontakte je Messe, Kosten je Kontakt, Ist-Kosten je Monat oder Jahresbudget – Sie können mehrere Diagramm-Kacheln nebeneinander legen. Die **Legende** steht unten; ist die Kachel **zwei oder mehr Zeilen hoch**, kommen die wichtigsten Zahlen als Zeile darunter („Plan: … · Ist: …“). Lange Messenamen kürzt die Achse mit „…“ (der Tooltip zeigt den ganzen Namen) | öffnet den Jahresbericht |
 | **Messen** | Ihre Messen in **derselben Liste wie die Hauptansicht** (Spalten aus Ihren Anzeige-Einstellungen, Status-Badges, Wolke für Server-Messen) als Tabelle oder Karten, bündig über die ganze Breite, kommende zuerst; **Leiste** darüber mit **Suchfeld** (Name, Ort oder Kürzel) und **Umfang** (Nächste 6 · Dieses Quartal · Alle – „Dieses Quartal“ meint das laufende Quartal); Tabellenzeilen auch per Tastatur (Tab, dann Enter oder Leertaste); die Liste scrollt **in der Kachel selbst** (Kopf und Leiste bleiben stehen) | öffnet die Messe |
-| **Nächste Fristen** | bis zu fünf offene Aufgaben – überfällig, heute oder „in n Tagen“ | öffnet die Fristenliste |
+| **Nächste Fristen** | bis zu fünf offene Aufgaben – überfällig, heute oder „in n Tagen“; oben rechts im Kachelkopf der Knopf **Fristen aktualisieren** (nur das Symbol) | öffnet die Fristenliste |
 | **Kontakte** | Adressbuch-Schnellzugriff mit Suchfeld | öffnet das Adressbuch |
 | **Firmenordner** | „Vom Server offen“ und „Lokal nicht gesichert“ | öffnet die Server-Liste bzw. „Messen auf Server sichern“ |
 | **Exponatenkatalog** | Produkte und Hersteller im Katalog | „Exponatenkatalog öffnen“ |
@@ -172,6 +172,11 @@ Menü). Steht etwas an, meldet es auch die Statusleiste über der Tabelle
 („3 Aufgabe(n) überfällig · 5 Aufgabe(n) in den nächsten 14 Tagen“) mit dem Knopf
 **Mehr …**. Ein Klick auf eine Zeile öffnet die [Checkliste](infoblatt.md#checkliste-mit-fristen)
 der Messe – dort wird abgehakt, danach zählt die Liste sofort neu.
+
+Oben rechts im Kachelkopf sitzt der Knopf **Fristen aktualisieren** (nur das Symbol, der
+Tooltip nennt den Namen): Er liest die Checklisten der Messen neu, die Kachel zeigt sofort
+den neuen Stand und die Meldung in der Statusleiste zieht mit. Praktisch, wenn Sie gerade in
+einer Messe eine Aufgabe abgehakt haben und der Startbildschirm offen geblieben ist.
 
 ## Gut zu wissen
 
