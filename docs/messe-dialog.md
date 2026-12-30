@@ -100,7 +100,7 @@ wird, nur weil er auf der Liste steht.
   Zeilen ohne Name und Firma
 - **Tabelle:** E-Mail, Telefon und Mitarbeiter als eigene Spalten; der Mitarbeiter wird
   aus dem Personal der Messe gewählt, der Mail-Knopf steht je Zeile bereit und ein Klick
-  aufs **Auge** zeigt die vollständige Notiz
+  aufs **Auge** öffnet die vollständige Notiz in einem beschreibbaren Fenster
 - **Suche, Filter und Sortierung:** über alle Felder, nach Qualität (A–C) und
   Nachbereitungsstatus
 
@@ -108,7 +108,9 @@ wird, nur weil er auf der Liste steht.
 
 ![Notiz-Fenster mit dem vollständigen Text eines Messekontakts](img/leads-notiz.png)
 
-*Das Auge öffnet die ganze Notiz – in der Tabellenzelle wäre sie abgeschnitten.*
+*Das Auge öffnet die ganze Notiz – in der Tabellenzelle wäre sie abgeschnitten. Seit dem
+Nachtrag zu 0.9.24 steht der Text in einem beschreibbaren Feld: **Abbrechen** verwirft die
+Eingabe, **Speichern** schreibt sie in `leads.json`.*
 
 ## Tab „Nachbearbeitung“
 
