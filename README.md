@@ -1,9 +1,28 @@
 # MesseSync – Download & Updates
 
-[![Download latest](https://img.shields.io/badge/Download-latest-10b981?logo=github)](../../releases/latest/download/MesseSync-win_x64.zip)
-[![Dokumentation & Tutorials](https://img.shields.io/badge/Dokumentation%20%26%20Tutorials-ansehen-8b5cf6)](https://behnamkaraj.github.io/messesync-releases/)
-
 ![MesseSync](logo_messesync.png)
+
+### Messebeteiligungen planen, durchführen und abrechnen
+
+**MesseSync** ist die leichtgewichtige Desktop-Anwendung für Ihr Messejahr –
+Messen, Kosten, Budget, Personal, Ausstellungsstücke, Adressbuch und Nachbereitung
+an einem Ort. **Ohne Cloud, ohne Konto, ohne Installation.**
+
+| | |
+| --- | --- |
+| 🗂️ **Alles an einem Ort**<br>Messen, Kosten, Budget, Personal, Ausstellungsstücke, Adressbuch und Produktkatalog – ein Programm statt fünf Tabellen. | 📄 **Fertige Ausgaben**<br>Messebericht und Jahresbericht als PDF, Excel-Listen, Kalender (.ics) für Outlook und Google, Buchhaltungs-Paket als ZIP. |
+| 🤖 **KI nur, wenn Sie sie wollen**<br>Lokal über Ollama oder LM Studio – oder mit eigenem Schlüssel. Ohne Einrichtung funktioniert jeder Ablauf über eine Kopiervorlage. | 🔒 **Ihre Daten bleiben bei Ihnen**<br>Kein Konto, kein Lizenzserver, keine Telemetrie. Sichern heißt hier: den Ordner kopieren. |
+
+[![Herunterladen](https://img.shields.io/badge/Herunterladen-kostenlos%20%E2%80%93%200%20%E2%82%AC-10b981?style=for-the-badge&logo=github&logoColor=white)](../../releases/latest/download/MesseSync-win_x64.zip)
+[![Dokumentation](https://img.shields.io/badge/Dokumentation%20%26%20Tutorials-ansehen-8b5cf6?style=for-the-badge&logoColor=white)](https://behnamkaraj.github.io/messesync-releases/)
+[![Pakete & Preise](https://img.shields.io/badge/Pakete%20%26%20Preise-drei%20Pakete-0ea5e9?style=for-the-badge&logoColor=white)](#-lizenz--nutzung)
+
+**Die Freie Version kostet 0 € – dauerhaft, auch für Unternehmen.** Für den
+dauerhaften Einsatz in Unternehmen gibt es **Einzelplatz** und **Firmenlizenz**
+(Jahreslizenz auf Rechnung, kein Abo) → [Pakete & Preise](#-lizenz--nutzung).
+
+**Version `1.0.0-rc` (Release Candidate) · Windows 10 und 11 · portable, ca. 11 MB ·
+keine Installation, keine Administratorrechte**
 
 > [!IMPORTANT]
 > **➡️ Die eine Datei, die Sie brauchen: `MesseSync-win_x64.zip`**
@@ -21,26 +40,29 @@
 > **nichts**: die Datei lässt sich weder öffnen noch starten – sie ist kein
 > Programm. (Nur die App kann sie verarbeiten.)
 >
-> **🔁 Sie haben MesseSync schon (Version bis 0.9.9)? Dann einmal von Hand umstellen**
->
-> Bis 0.9.9 steckten die Ressourcen **in** der EXE – deshalb kann sich eine solche
-> Installation nicht selbst auf den neuen Weg bringen. Das ist einmalig nötig,
-> danach läuft es automatisch:
->
-> 1. **`MesseSync-win_x64.zip`** herunterladen.
-> 2. **App schließen.**
-> 3. **Beide** Programmdateien aus dem ZIP in den Programmordner legen – die alte
->    `MesseSync-win_x64.exe` **und** die neue `resources.neu` (die alte EXE
->    überschreiben); die Lizenzdateien `LIZENZ.txt` und `DRITTANBIETER-LIZENZEN.txt`
->    gehören daneben.
-> 4. **App starten** – im Info-Dialog muss die neue Version stehen.
->
-> **Ihre Daten bleiben:** der Ordner **`messesync-data`** wird dabei **nicht**
-> angefasst (Messen, Adressen, Katalog, Einstellungen). Trotzdem gilt: vor jedem
-> Versionswechsel **sichern**.
->
-> **Ab dann:** Die App meldet sich selbst, wenn eine neue Version da ist (Knopf
-> wird blau), lädt nur noch **ca. 9 MB** und startet nach dem Austausch neu.
+> **Ihre Daten bleiben:** der Ordner **`messesync-data`** wird bei jedem Update
+> **nicht** angefasst (Messen, Adressen, Katalog, Einstellungen). Trotzdem gilt:
+> vor jedem Versionswechsel **sichern**.
+
+<details>
+<summary><strong>🔁 Sie haben MesseSync schon (Version bis 0.9.9)? Dann einmal von Hand umstellen</strong></summary>
+
+Bis 0.9.9 steckten die Ressourcen **in** der EXE – deshalb kann sich eine solche
+Installation nicht selbst auf den neuen Weg bringen. Das ist einmalig nötig,
+danach läuft es automatisch:
+
+1. **`MesseSync-win_x64.zip`** herunterladen.
+2. **App schließen.**
+3. **Beide** Programmdateien aus dem ZIP in den Programmordner legen – die alte
+   `MesseSync-win_x64.exe` **und** die neue `resources.neu` (die alte EXE
+   überschreiben); die Lizenzdateien `LIZENZ.txt` und `DRITTANBIETER-LIZENZEN.txt`
+   gehören daneben.
+4. **App starten** – im Info-Dialog muss die neue Version stehen.
+
+**Ab dann:** Die App meldet sich selbst, wenn eine neue Version da ist (Knopf wird
+blau), lädt nur noch **ca. 9 MB** und startet nach dem Austausch neu.
+
+</details>
 
 > [!NOTE]
 > **Release Candidate – Version `1.0.0-rc`.** Die Funktionen stehen, die
@@ -70,16 +92,11 @@
 | --- | --- |
 | ![Windows warnt beim ersten Start – Schritt 1: Weitere Informationen](smartscreen-1-weitere-informationen.png) | ![Windows warnt beim ersten Start – Schritt 2: Trotzdem ausführen](smartscreen-2-trotzdem-ausfuehren.png) |
 
-**MesseSync** ist eine leichtgewichtige Desktop-Anwendung zur Verwaltung von
-Messebeteiligungen: Messen, Kosten, Personal, Exponate, Adressbuch und
-Produktkatalog – inklusive Druck- und Excel-Export. Dazu kommen **Leads mit
-Import aus Ausstellerlisten**, **Reise & Spesen**, **Checklisten**, der
-**zweisprachige Mitarbeiterleitfaden**, **KI-Unterstützung** für die
-Nachbereitung und – auf Wunsch – die **Ablage auf dem eigenen Server**.
-
 Dieses Repository ist der **offizielle Download- und Update-Kanal** der App.
 Es enthält ausschließlich veröffentlichte Release-Builds – der Quellcode ist
-privat.
+privat. Was die App im Einzelnen kann, steht in der
+[Dokumentation](https://behnamkaraj.github.io/messesync-releases/) und in der
+Chronik weiter unten.
 
 **Wichtig:** Diese Seite ist der Kanal für **Version 1.0** – aktuell der Release
 Candidate `1.0.0-rc`. **MesseSync läuft immer:** ohne Lizenz als **Freie Version**
