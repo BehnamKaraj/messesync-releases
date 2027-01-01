@@ -122,7 +122,7 @@ der Tabelle direkt darunter.
   kein Ablaufdatum und kein Abo: eine Lizenz gilt **ein Jahr**, verlängert sich
   **nicht** von selbst.
 - **Kostenlose Voll-Lizenz auf Antrag** für Privatanwender, gemeinnützige Vereine,
-  Hochschulen und Bildungseinrichtungen – per E-Mail an `info@messesync.de`.
+  Hochschulen und Bildungseinrichtungen – per E-Mail an `kontakt@messesync.de`.
 - **Lizenz eintragen:** Dialog **Hilfe ▸ Lizenz** – Text aus der Bestell-Mail
   einfügen oder `lizenz.json` wählen. Geprüft wird **offline** (signierte Datei);
   ohne gültige Lizenz läuft die App als Freie Version weiter, es wird nichts
@@ -480,7 +480,7 @@ die Weitergabe-Regel dieses Abschnitts gilt für die Freie Version entsprechend.
 | **Freie Version** – Messen, Kosten, Personal, Ausstellungsstücke, Adressbuch, Exponatenkatalog, Dokumente, Back-up, Tabellen- und Kartenansicht, Druck/PDF, Excel, Export/Import | **0 €**, dauerhaft kostenlos, **auch für Unternehmen**; PDF-Ausgaben tragen den Aufdruck „Freie Version“; die Funktionen der Bezahlpakete sind sichtbar, aber gesperrt |
 | **Einzelplatz** – ein Arbeitsplatz, alle Funktionen außer dem Firmenordner, E-Mail-Support aus Stuttgart | **450 € / Jahr**, zzgl. MwSt., auf Rechnung |
 | **Firmenlizenz** – mehrere Arbeitsplätze im Firmennetzwerk, Firmenordner (Server-Ablage), prioritierter Support, 1 Stunde 1:1-Einrichtung pro Jahr | **690 € / Jahr**, zzgl. MwSt., auf Rechnung |
-| Privatanwender, gemeinnützige Vereine, Hochschulen und Bildungseinrichtungen | **kostenlose Voll-Lizenz auf Antrag** per E-Mail an `info@messesync.de` |
+| Privatanwender, gemeinnützige Vereine, Hochschulen und Bildungseinrichtungen | **kostenlose Voll-Lizenz auf Antrag** per E-Mail an `kontakt@messesync.de` |
 | Testlizenz | gibt es nicht – die Freie Version ist der Testweg |
 
 **Laufzeit:** Jahreslizenz, **keine** automatische Verlängerung (kein Abo). Die
@@ -619,7 +619,7 @@ the **Single-workstation licence** (€450 per year, plus VAT) and the **Company
 licence** (€690 per year, plus VAT, adding the company folder for server storage).
 Both paid licences are yearly licences on invoice – no automatic subscription;
 private users, non-profit clubs, universities and schools can request a **free full
-licence** by e-mail (`info@messesync.de`). There is no trial licence – the Free
+licence** by e-mail (`kontakt@messesync.de`). There is no trial licence – the Free
 version is the way to try it. Licences are verified offline (signed `lizenz.json`);
 without a licence the app keeps running as the Free version. No licence server, no
 telemetry, no tracking. © 2026 Behnam Karaj
