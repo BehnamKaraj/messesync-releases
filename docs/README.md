@@ -3,6 +3,10 @@
 > Messebeteiligungen planen, durchführen und abrechnen – ohne Cloud, ohne Konto,
 > ohne Installation. Diese Seiten sind die ausführliche Anleitung: vom ersten
 > Start über den Messe-Dialog bis zum Messekontakt-Import.
+>
+> **Die Freie Version kostet 0 € – dauerhaft, auch für Unternehmen.** Welche
+> Funktionen die Pakete **Einzelplatz** und **Firmenlizenz** freischalten, steht
+> unter [Lizenz eintragen](lizenz.md).
 
 !> **Release Candidate 1.0.0-rc – Feature Freeze abgeschlossen.** MesseSync ist
 mit `1.0.0-rc` **produktiv einsatzbereit** auf dem Weg zur finalen Version 1.0.0:
@@ -38,19 +42,18 @@ Klicktest als Fehler zeigt; danach folgt die finale Version 1.0.0.
 | **Oberfläche** | einheitliche Dialoggrößen, fester Kompakt-Standard (88 %), Fenster ab 960 × 560, Dark Mode, zwei Ansichten („Mit Beschriftung“ / „Nur Symbole“) mit gleicher Kopfhöhe – Feinschliff läuft weiter |
 | **Sicherung, Import/Export, In-App-Update** | funktionieren – **vor jedem Versionswechsel sichern** |
 
-**Was das für Ihre Daten bedeutet:** Datenformate können sich zwischen Versionen
-anpassen. Legen Sie deshalb vor jedem Update ein Backup an – Kopfleiste →
-**Backup Verwaltung** → *Neues Backup* – und führen Sie Ihre Messen nicht
-ausschließlich hier. Alles, was die App speichert, liegt im Ordner
+**Was das für Ihre Daten bedeutet:** Legen Sie vor jedem Update ein Backup an –
+Kopfleiste → **Backup Verwaltung** → *Neues Backup* – und führen Sie Ihre Messen
+nicht ausschließlich hier. Alles, was die App speichert, liegt im Ordner
 `messesync-data` neben der Programmdatei; dieser Ordner ist die Sicherung, die
 zählt (kopieren genügt).
 
-**Was das für Rückmeldungen bedeutet:** Fehlt eine Funktion oder hakt ein Ablauf,
-ist das in dieser Phase erwartbar. Melden Sie es – Rückmeldungen entscheiden mit,
-was bis Version 1.0 gebaut wird. Dafür gibt es die
+**Was das für Rückmeldungen bedeutet:** Der Release Candidate ist feature-fest –
+bis zur finalen Version 1.0.0 wird nur noch nachgebessert, was auffällt. Fehlt
+etwas oder hakt ein Ablauf, melden Sie es gern: Dafür gibt es die
 [Diskussionen](https://github.com/BehnamKaraj/messesync-releases/discussions):
 **„Fragen & Hilfe"** für alles, was mit „wie mache ich …" beginnt,
-**„Ideen & Wünsche"** für fehlende Funktionen. Der Bereich ist öffentlich – bitte
+**„Ideen & Wünsche"** für Wünsche und Ideen. Der Bereich ist öffentlich – bitte
 **keine** Kunden-, Kontakt- oder Zugangsdaten posten.
 
 ## Die zehn Bereiche
@@ -119,7 +122,7 @@ Statusleiste mit Statuszahlen, Fristen-Meldung und Jahresbudget.*
 
 ## Stand dieser Dokumentation
 
-Diese Anleitung beschreibt **Version 0.9.23** (Dezember 2026). Screenshots zeigen
+Diese Anleitung beschreibt **Version 1.0.0-rc** (Januar 2027). Screenshots zeigen
 den mitgelieferten Demo-Datensatz, nicht echte Kundendaten.
 
 Im Kopfmenü **Hilfe** liegt **Hilfe** – die Anleitung im Programm (20 Kapitel,
@@ -131,9 +134,12 @@ auch die [Tastaturkürzel](tastaturkuerzel.md).
 
 MesseSync ist proprietäre Software von Behnam Karaj / AI & Human Expertise
 Venture. Mit dem Release Candidate `1.0.0-rc` gilt das Modell aus
-[Lizenz eintragen](lizenz.md): eine **Freie Version (0 €)** – dauerhaft kostenlos,
-auch für Unternehmen – und für den dauerhaften produktiven Einsatz in Unternehmen
-eine Jahres-Firmenlizenz.
+[Lizenz eintragen](lizenz.md): die **Freie Version (0 €)** – dauerhaft kostenlos,
+auch für Unternehmen – sowie die Jahreslizenzen **Einzelplatz** (450 € / Jahr) und
+**Firmenlizenz** (690 € / Jahr, mit Firmenordner), jeweils auf Rechnung und ohne
+automatische Verlängerung; dazu eine kostenlose Voll-Lizenz auf Antrag für
+Privat, Vereine und Hochschulen. Keine Testlizenz – die Freie Version ist der
+Testweg.
 Der vollständige Text steht unter *Lizenz & Nutzung* auf der
 [Download-Seite](https://github.com/BehnamKaraj/messesync-releases#-lizenz--nutzung).
 
