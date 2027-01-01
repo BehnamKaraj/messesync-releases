@@ -40,17 +40,16 @@
 > Versionswechsel **sichern**.
 >
 > **Ab dann:** Die App meldet sich selbst, wenn eine neue Version da ist (Knopf
-> wird blau), lädt nur noch **ca. 7,9 MB** und startet nach dem Austausch neu.
+> wird blau), lädt nur noch **ca. 9 MB** und startet nach dem Austausch neu.
 
-> [!WARNING]
-> **Vorabversion – MesseSync befindet sich in aktiver Entwicklung.**
-> Die hier angebotenen Versionen sind Entwicklungsstände (`0.9.x`), **keine
-> fertige Software**. Konkret heißt das: Funktionen kommen hinzu und können sich
-> ändern, Datenformate können sich zwischen Versionen anpassen, und einzelne
-> Abläufe sind noch nicht zu Ende gebaut. Wenn Sie die App schon mit echten
-> Messen nutzen: **regelmäßig sichern** (Sicherung als ZIP) und die Daten nicht
-> ausschließlich hier führen. Rückmeldungen sind genau dafür willkommen – sie
-> entscheiden mit, was bis Version 1.0 noch gebaut wird.
+> [!NOTE]
+> **Release Candidate – Version `1.0.0-rc`.** Die Funktionen stehen, die
+> Feature-Liste ist abgeschlossen: Bis zur finalen Version **1.0.0** werden nur
+> noch Fehler behoben, neue Funktionen kommen nicht mehr dazu. Der Stand ist
+> **produktiv einsatzbereit** – und trotzdem gilt: **regelmäßig sichern**
+> (Sicherung als ZIP) und die Daten nicht ausschließlich hier führen.
+> Rückmeldungen sind genau jetzt wertvoll – sie entscheiden mit, was bis 1.0.0
+> noch nachgebessert wird.
 
 > [!TIP]
 > **🛡️ Windows warnt beim ersten Start? Das ist normal – zwei Klicks weiter.**
@@ -82,13 +81,40 @@ Dieses Repository ist der **offizielle Download- und Update-Kanal** der App.
 Es enthält ausschließlich veröffentlichte Release-Builds – der Quellcode ist
 privat.
 
-**Wichtig:** Die hier angebotenen Versionen sind Entwicklungsstände (`0.9.x`) –
-**MesseSync wird aktiv weiterentwickelt und ist noch nicht fertig.** Was das
-praktisch bedeutet, steht in der Tabelle direkt darunter.
+**Wichtig:** Diese Seite ist der Kanal für **Version 1.0** – aktuell der Release
+Candidate `1.0.0-rc`. **MesseSync läuft immer:** ohne Lizenz als **Freie Version**
+(0 €, dauerhaft kostenlos, auch für Unternehmen). Die Pakete **Einzelplatz** und
+**Firmenlizenz** schalten die weiteren Funktionen frei. Was wozu gehört, steht in
+der Tabelle direkt darunter.
 
-### Was schon trägt – und was sich noch bewegt
+### Die drei Pakete – was läuft womit
 
-**Stand: Version 0.9.22 (Dezember 2026)**
+**Stand: Version 1.0.0-rc (Januar 2027)**
+
+| | **Freie Version** | **Einzelplatz** | **Firmenlizenz** |
+| --- | --- | --- | --- |
+| **Preis** | 0 € – dauerhaft kostenlos | 450 € / Jahr (zzgl. MwSt.) | 690 € / Jahr (zzgl. MwSt.) |
+| **Für wen** | alle – auch gewerbliche Nutzung | ein Arbeitsplatz | mehrere Arbeitsplätze im Firmennetz |
+| **Messen, Kosten, Personal, Ausstellungsstücke, Adressbuch, Exponatenkatalog, Dokumente, Back-up, Tabellen- und Kartenansicht** | ✓ | ✓ | ✓ |
+| **Druck/PDF, Excel, Export/Import (ZIP)** | ✓ – PDF mit Aufdruck **„Freie Version“** | ✓ ohne Aufdruck | ✓ ohne Aufdruck |
+| **Dashboard, Budget (Jahresbudget und Budgetplan), Statusleiste, Checklisten samt Fristen, Team-Infoblatt, Jahresbericht, Reise & Spesen, Messekontakte, Nachbearbeitung, KI-Assistent (eigener Schlüssel), eigenes Firmenlogo in PDFs, Kalender-Export (.ics)** | gesperrt (Schloss mit Hinweis) | ✓ | ✓ |
+| **Firmenordner (Server-Ablage)** | gesperrt | gesperrt | ✓ |
+| **Support** | Anleitung, FAQ und Videos | E-Mail-Support aus Stuttgart | priorisiert, Telefon/Rückruf, 1 Stunde 1:1 pro Jahr |
+
+- **Keine Testlizenz** – die Freie Version ist der Testweg. Es gibt keine Testphase,
+  kein Ablaufdatum und kein Abo: eine Lizenz gilt **ein Jahr**, verlängert sich
+  **nicht** von selbst.
+- **Kostenlose Voll-Lizenz auf Antrag** für Privatanwender, gemeinnützige Vereine,
+  Hochschulen und Bildungseinrichtungen – per E-Mail an `info@messesync.de`.
+- **Lizenz eintragen:** Dialog **Hilfe ▸ Lizenz** – Text aus der Bestell-Mail
+  einfügen oder `lizenz.json` wählen. Geprüft wird **offline** (signierte Datei);
+  ohne gültige Lizenz läuft die App als Freie Version weiter, es wird nichts
+  abgeschaltet. Anleitung: [Lizenz eintragen](https://behnamkaraj.github.io/messesync-releases/#/lizenz).
+
+### Was in den Entwicklungsständen entstanden ist (0.9.12 – 0.9.24)
+
+Die Tabelle bleibt als Chronik stehen: Die **Dateien** der Entwicklungsstände
+`0.9.x` werden nicht mehr angeboten, die Funktionen sind aber alle in 1.0 enthalten.
 
 | Bereich | Stand |
 | --- | --- |
@@ -126,12 +152,13 @@ soll dabei nachvollziehbar bleiben.
 – Erste Schritte, Messe-Dialog mit seinen fünf Tabs, Lead-Import, Reise & Spesen,
 Server-Ablage und Antworten auf häufige Fragen.
 
-**Lizenz:** proprietäre Software, alle Rechte vorbehalten. Die aktuelle
-Vorabversion (`0.9.x`) ist **kostenlos** – auch für Unternehmen – zum Testen,
-Ausprobieren und für Feedback freigegeben. Ab Version 1.0 gilt für den
-dauerhaften produktiven Einsatz in Unternehmen eine Jahres-Firmenlizenz auf
-Rechnung (**kein** Abo); für Privatanwender, Vereine, Hochschulen und
-Bildungseinrichtungen bleibt die Nutzung kostenlos. Details:
+**Lizenz:** proprietäre Software, alle Rechte vorbehalten. Diese Fassung ist der
+**Release Candidate `1.0.0-rc`**; es gilt die Regelung in § 3 der Lizenz: eine
+**Freie Version (0 €)** – dauerhaft kostenlos, auch für Unternehmen – sowie die
+Jahreslizenzen **Einzelplatz** (450 €/Jahr) und **Firmenlizenz** (690 €/Jahr, mit
+Firmenordner), jeweils auf Rechnung (**kein** Abo); dazu eine kostenlose
+Voll-Lizenz auf Antrag für Privatanwender, Vereine und Hochschulen. Keine
+Testlizenz – die Freie Version ist der Testweg. Details:
 [Lizenz & Nutzung](#-lizenz--nutzung).
 
 [![Download latest](https://img.shields.io/badge/Download-latest-10b981?logo=github)](../../releases/latest/download/MesseSync-win_x64.zip)
@@ -150,12 +177,14 @@ Bildungseinrichtungen bleibt die Nutzung kostenlos. Details:
 
 | Plattform | Datei | Hinweis |
 |-----------|-------|---------|
-| **Windows 11, Windows 10 (x64)** | [`MesseSync-win_x64.zip`](../../releases/latest/download/MesseSync-win_x64.zip) | ZIP mit Programm, `resources.neu` und Lizenzdateien (ca. 4,4 MB), keine Installation – setzt die **WebView2-Runtime** voraus (siehe *Systemanforderungen*) |
+| **Windows 11, Windows 10 (x64)** | [`MesseSync-win_x64.zip`](../../releases/latest/download/MesseSync-win_x64.zip) | ZIP mit Programm, `resources.neu` und Lizenzdateien (ca. 4,6 MB), keine Installation – setzt die **WebView2-Runtime** voraus (siehe *Systemanforderungen*) |
 | **Alle** | [`LIZENZ.txt`](../../releases/latest/download/LIZENZ.txt) | Lizenztext zum Aufbewahren und Weitergeben – gehört laut Lizenz § 2 in jede Weitergabe |
 | **Alle** | [`DRITTANBIETER-LIZENZEN.txt`](../../releases/latest/download/DRITTANBIETER-LIZENZEN.txt) | vollständige Copyright- und Lizenzhinweise der enthaltenen Open-Source-Komponenten |
 
 - Immer die **neueste** Version: [Latest Release](../../releases/latest)
 - Alle Versionen mit Änderungen: [Releases](../../releases)
+- **Nur die aktuelle Version:** Die Dateien der Entwicklungsstände `0.9.x` werden
+  nicht mehr angeboten; ihre Release-Notizen bleiben als Historie stehen.
 - macOS- und Linux-Builds werden derzeit nicht veröffentlicht.
 
 ---
@@ -167,7 +196,7 @@ Bildungseinrichtungen bleibt die Nutzung kostenlos. Details:
 | **Betriebssystem** | Windows 11 oder Windows 10 (x64) |
 | **WebView2-Runtime** | **erforderlich** – darin läuft die Oberfläche |
 | **Rechte** | keine Administratorrechte, nur ein **beschreibbarer** Ordner |
-| **Platz** | ca. 10 MB Programm (EXE + `resources.neu`) plus Daten; mit eigenem Produktkatalog entsprechend mehr |
+| **Platz** | ca. 11 MB Programm (EXE + `resources.neu`) plus Daten; mit eigenem Produktkatalog entsprechend mehr |
 
 MesseSync bringt **kein eigenes Chromium** mit – das ist der Grund, warum die App
 unter 10 MB statt 100+ MB groß ist. Die Oberfläche läuft in der
@@ -223,7 +252,7 @@ Programmordner (Arbeitsverzeichnis):
 ```
 MesseSync\                     ← hier liegt die EXE
 ├── MesseSync-win_x64.exe      ← Programm (ca. 2,4 MB)
-├── resources.neu              ← Oberfläche, Sprachen, 7zip (ca. 7,9 MB)
+├── resources.neu              ← Oberfläche, Sprachen, 7zip (ca. 9 MB)
 ├── LIZENZ.txt                 ← Lizenztext (bitte mitgeben)
 ├── DRITTANBIETER-LIZENZEN.txt ← Copyright/Lizenzen der Open-Source-Komponenten
 ├── messesync-data\            ← Messen, Katalog, settings.json
@@ -232,7 +261,8 @@ MesseSync\                     ← hier liegt die EXE
 ```
 
 `LIZENZ.txt` gehört mit in diesen Ordner: § 2 der Lizenz erlaubt die Weitergabe
-der Vorabversion nur unverändert und **zusammen mit dem Lizenztext**. Die Datei
+der Entwicklungsstände und der Freien Version nur unverändert und **zusammen mit
+dem Lizenztext**. Die Datei
 wird bei jedem Release neu aus der `LICENSE` des Projekts erzeugt – der Wortlaut
 ist identisch, nur ohne Markdown-Zeichen, damit sie sich im Windows-Editor
 lesen lässt. `DRITTANBIETER-LIZENZEN.txt` enthält die vollständigen Copyright- und
@@ -293,7 +323,7 @@ Zum Ausprobieren der KI-Funktionen ist ein eigener API-Schlüssel nötig
 > [!IMPORTANT]
 > **Seit 0.9.10 aktualisiert sich die App selbst – ohne die EXE zu ersetzen.**
 > Der Update-Knopf in der Kopfleiste ist wieder da. Er lädt nur die
-> `MesseSync-win-resources.neu` (ca. 7,9 MB), prüft sie gegen die SHA256-Summe aus
+> `MesseSync-win-resources.neu` (ca. 9 MB), prüft sie gegen die SHA256-Summe aus
 > dem Release und ersetzt damit die Ressourcen-Datei neben der EXE. Die App
 > startet anschließend neu – `messesync-data` bleibt unberührt. Läuft die neue
 > Oberfläche, entfernt sie die Rückfallkopie `resources.neu.bak` und den
@@ -311,7 +341,7 @@ Zum Ausprobieren der KI-Funktionen ist ein eigener API-Schlüssel nötig
 2. Die App beenden und **beide** Dateien in den Programmordner legen –
    `MesseSync-win_x64.exe` und `resources.neu` ersetzen die alten.
 3. App starten. Im Info-Dialog steht die laufende Version mit Build-Kennung
-   (z. B. `0.9.22 (Build 2026-12-27-1033)`).
+   (z. B. `1.0.0-rc (Build 2027-01-01-1115)`).
 
 **Nur die Ressourcen erneuern** (wenn die EXE schon aktuell ist, z. B. nach einem
 abgebrochenen Download): [`MesseSync-win-resources.neu`](../../releases/latest/download/MesseSync-win-resources.neu)
@@ -343,7 +373,7 @@ ein Update – sie vergleicht dafür die SHA256-Summe des Release-Pakets mit der
 also von selbst.
 
 **Welches Paket läuft?** Seit dem nachgebesserten 0.9.21-Paket zeigt die App die
-**Build-Kennung** des installierten Pakets (z. B. `0.9.22 (Build 2026-12-27-1033)`) und die
+**Build-Kennung** des installierten Pakets (z. B. `1.0.0-rc (Build 2027-01-01-1115)`) und die
 Kurzform der Paket-Prüfsumme (`Paket f992251`) – im **Info-Dialog** (dort mit dem Knopf
 **Version kopieren** für die Support-Anfrage), im **Update-Dialog** unter „Installiert“ und
 klein in der Fußzeile.
@@ -415,24 +445,31 @@ Venture. **Alle Rechte vorbehalten.**
 an der Dokumentation liegen beim Entwickler, sofern nicht schriftlich anders
 vereinbart.
 
-**2. Vorabversion bis Version 1.0 (aktuell `0.9.x`).** Kostenlos zur Nutzung, zum
-Ausprobieren und für Feedback – auch in Unternehmen. Die vollständigen,
+**2. Entwicklungsstände bis Version 1.0 (0.9.x).** Die Entwicklungsstände `0.9.x`
+(zuletzt 0.9.24) sind für alle Anwender – auch für Unternehmen – kostenlos zur
+Nutzung, zum Ausprobieren und für Feedback freigegeben. Die vollständigen,
 unveränderten Originaldateien dürfen **unentgeltlich** weitergegeben werden,
-stets mit dem beiliegenden Lizenztext (`LIZENZ.txt`) und allen
-Copyright-Hinweisen. Nicht gestattet sind
-Verkauf, Vermietung, Bereitstellung gegen Entgelt, Veränderung, abgeleitete
-Werke sowie das Entfernen oder Verdecken von Copyright- und Lizenzhinweisen.
+stets zusammen mit dieser Lizenzdatei (`LIZENZ.txt`) und allen
+Copyright-Hinweisen. Nicht gestattet sind Verkauf, Vermietung, Bereitstellung
+gegen Entgelt oder im Rahmen eines bezahlten Angebots, die Veränderung des
+Programms, abgeleitete Werke sowie das Entfernen oder Verdecken von Copyright-
+und Lizenzhinweisen. **Ab dem Release Candidate `1.0.0-rc` gilt Abschnitt 3**;
+die Weitergabe-Regel dieses Abschnitts gilt für die Freie Version entsprechend.
 
-**3. Ab Version 1.0.**
+**3. Ab Version 1.0 – Freie Version und Lizenzen.**
 
 | Nutzung | Regelung |
 |---------|----------|
-| Privatanwender, gemeinnützige Vereine, Hochschulen und Bildungseinrichtungen | kostenlos |
-| Unverbindliche Test- und Evaluierungsphase in Unternehmen | kostenlos |
-| Dauerhafter, produktiver Einsatz im Unternehmen | **Jahres-Firmenlizenz auf Rechnung** – eine Zahlung pro Jahr, **kein** automatisches Abo |
+| **Freie Version** – Messen, Kosten, Personal, Ausstellungsstücke, Adressbuch, Exponatenkatalog, Dokumente, Back-up, Tabellen- und Kartenansicht, Druck/PDF, Excel, Export/Import | **0 €**, dauerhaft kostenlos, **auch für Unternehmen**; PDF-Ausgaben tragen den Aufdruck „Freie Version“; die Funktionen der Bezahlpakete sind sichtbar, aber gesperrt |
+| **Einzelplatz** – ein Arbeitsplatz, alle Funktionen außer dem Firmenordner, E-Mail-Support aus Stuttgart | **450 € / Jahr**, zzgl. MwSt., auf Rechnung |
+| **Firmenlizenz** – mehrere Arbeitsplätze im Firmennetzwerk, Firmenordner (Server-Ablage), prioritierter Support, 1 Stunde 1:1-Einrichtung pro Jahr | **690 € / Jahr**, zzgl. MwSt., auf Rechnung |
+| Privatanwender, gemeinnützige Vereine, Hochschulen und Bildungseinrichtungen | **kostenlose Voll-Lizenz auf Antrag** per E-Mail an `info@messesync.de` |
+| Testlizenz | gibt es nicht – die Freie Version ist der Testweg |
 
-Die konkrete Preisliste veröffentlichen wir mit **Version 1.0**. Bis dahin ist die
-Vorabversion kostenlos – auch für Unternehmen – zum Testen und Evaluieren.
+**Laufzeit:** Jahreslizenz, **keine** automatische Verlängerung (kein Abo). Die
+Lizenz wird **offline** auf dem Rechner geprüft (signierte Lizenzdatei
+`lizenz.json`); ohne gültige Lizenz läuft die Anwendung als Freie Version weiter –
+es wird nichts abgeschaltet.
 
 **4. Lokal und offline.** Die App arbeitet vollständig auf dem Rechner des
 Anwenders: kein Lizenzserver, keine Online-Aktivierung, keine Telemetrie. Der
@@ -449,9 +486,9 @@ Fragen zur Lizenz gerne als
 
 ## 💬 Feedback & Kontakt
 
-MesseSync ist eine Vorabversion – Rückmeldungen sind ausdrücklich willkommen,
-egal ob Fehler, unklare Bedienung oder ein fehlendes Feature. Sie bestimmen damit,
-was als Nächstes gebaut wird.
+MesseSync 1.0 ist als Release Candidate veröffentlicht – Rückmeldungen sind jetzt
+besonders wertvoll: egal ob Fehler, unklare Bedienung oder ein fehlender Wunsch.
+Was bis zur finalen Version 1.0.0 gemeldet wird, wird geprüft und nachgebessert.
 
 - **Am schnellsten:** [`MesseSync-Demo-Daten.zip`](../../releases/latest/download/MesseSync-Demo-Daten.zip)
   neben die EXE entpacken, mit erfundenen Messen ausprobieren – und dann schreiben,
@@ -494,10 +531,10 @@ Fragen, Fehlerberichte und Wünsche gerne als
 participations: events, costs, staff, exhibits, an address book and a product
 catalog – including printing and Excel export.
 
-> **Pre-release – MesseSync is under active development.** The versions offered
-> here are development builds (`0.9.x`), **not finished software**: features are
-> added and may change, and data formats may change between versions. If you
-> already use it with real trade fairs, **back up regularly** (backup as ZIP).
+> **Release candidate – version `1.0.0-rc`.** The feature list is final: until
+> version **1.0.0** only bugs are fixed, no new features are added. The build is
+> **ready for productive use** – and still: **back up regularly** (backup as ZIP)
+> and do not keep your only copy here.
 
 **Download:** [`MesseSync-win_x64.zip`](../../releases/latest/download/MesseSync-win_x64.zip)
 – Windows 10/11 (x64), portable, no installer, no admin rights. The ZIP contains
@@ -522,7 +559,7 @@ to the program:
 ```
 MesseSync\
 ├── MesseSync-win_x64.exe  ← program (~2.4 MB)
-├── resources.neu          ← UI, languages, 7zip (~7.9 MB)
+├── resources.neu          ← UI, languages, 7zip (~9 MB)
 ├── LIZENZ.txt             ← licence text (please keep and pass it on)
 ├── DRITTANBIETER-LIZENZEN.txt ← third-party licences and copyright notices
 ├── messesync-data\        ← events, catalog, settings.json
@@ -531,12 +568,13 @@ MesseSync\
 ```
 
 Every release also ships `LIZENZ.txt`, the plain-text version of the project's
-`LICENSE` – section 2 allows passing the pre-release on only unchanged and
-together with that licence text – and `DRITTANBIETER-LIZENZEN.txt` with the full
-copyright and licence notices of all bundled open-source components.
+`LICENSE` – section 2 allows passing the development builds (and, by reference,
+the Free version) on only unchanged and together with that licence text – and
+`DRITTANBIETER-LIZENZEN.txt` with the full copyright and licence notices of all
+bundled open-source components.
 
 **Updating:** from 0.9.10 the app updates itself without touching the EXE – the
-update dialog downloads the release's `MesseSync-win-resources.neu` (~7.9 MB) into
+update dialog downloads the release's `MesseSync-win-resources.neu` (~9 MB) into
 `messesync-updates\`, verifies it against the release's `sha256` digest, replaces
 `resources.neu` (the previous one is kept as `resources.neu.bak` until the new version has
 started; then the backup and the update folder are removed automatically) and
@@ -558,10 +596,13 @@ Every release asset ships with a `sha256` digest; verify it with
 `Get-FileHash .\MesseSync-win_x64.zip -Algorithm SHA256` (the update payload
 `MesseSync-win-resources.neu` has its own digest, checked by the app itself).
 
-**Licence:** proprietary software, all rights reserved. The current `0.9.x`
-pre-release is free to use – including in companies – for testing, evaluation
-and feedback. Passing it on is allowed free of charge, but only unchanged and
-together with `LIZENZ.txt`. From version 1.0 a yearly company licence (invoice, no automatic
-subscription) applies for permanent productive use; private users, non-profit
-clubs, universities and schools stay free. No licence server, no telemetry, no
-tracking. © 2026 Behnam Karaj
+**Licence:** proprietary software, all rights reserved. Version 1.0 comes in three
+packages: the **Free version** (€0, permanently free – including commercial use),
+the **Single-workstation licence** (€450 per year, plus VAT) and the **Company
+licence** (€690 per year, plus VAT, adding the company folder for server storage).
+Both paid licences are yearly licences on invoice – no automatic subscription;
+private users, non-profit clubs, universities and schools can request a **free full
+licence** by e-mail (`info@messesync.de`). There is no trial licence – the Free
+version is the way to try it. Licences are verified offline (signed `lizenz.json`);
+without a licence the app keeps running as the Free version. No licence server, no
+telemetry, no tracking. © 2026 Behnam Karaj
