@@ -118,9 +118,10 @@ der Tabelle direkt darunter.
 | **Firmenordner (Server-Ablage)** | gesperrt | gesperrt | ✓ |
 | **Support** | Anleitung, FAQ und Videos | E-Mail-Support aus Stuttgart | priorisiert, Telefon/Rückruf, 1 Stunde 1:1 pro Jahr |
 
-- **Keine Testlizenz** – die Freie Version ist der Testweg. Es gibt keine Testphase,
-  kein Ablaufdatum und kein Abo: eine Lizenz gilt **ein Jahr**, verlängert sich
-  **nicht** von selbst.
+- **Testlizenz für Unternehmen** – 14 Tage voller Funktionsumfang (einschließlich
+  Firmenordner), unverbindlich, auf Anfrage per E-Mail; je Unternehmen und Gerät
+  einmal. Danach läuft die App wieder als Freie Version. Ein Abo gibt es nicht: eine
+  gekaufte Lizenz gilt **ein Jahr** und verlängert sich **nicht** von selbst.
 - **Kostenlose Voll-Lizenz auf Antrag** für Privatanwender, gemeinnützige Vereine,
   Hochschulen und Bildungseinrichtungen – per E-Mail an `kontakt@messesync.de`.
 - **Lizenz eintragen:** Dialog **Hilfe ▸ Lizenz** – Text aus der Bestell-Mail
@@ -174,8 +175,8 @@ Server-Ablage und Antworten auf häufige Fragen.
 **Freie Version (0 €)** – dauerhaft kostenlos, auch für Unternehmen – sowie die
 Jahreslizenzen **Einzelplatz** (450 €/Jahr) und **Firmenlizenz** (690 €/Jahr, mit
 Firmenordner), jeweils auf Rechnung (**kein** Abo); dazu eine kostenlose
-Voll-Lizenz auf Antrag für Privatanwender, Vereine und Hochschulen. Keine
-Testlizenz – die Freie Version ist der Testweg. Details:
+Voll-Lizenz auf Antrag für Privatanwender, Vereine und Hochschulen, dazu eine
+14-tägige Testlizenz für Unternehmen auf Anfrage. Details:
 [Lizenz & Nutzung](#-lizenz--nutzung).
 
 [![Download latest](https://img.shields.io/badge/Download-latest-10b981?logo=github)](../../releases/latest/download/MesseSync-win_x64.zip)
@@ -481,7 +482,7 @@ die Weitergabe-Regel dieses Abschnitts gilt für die Freie Version entsprechend.
 | **Einzelplatz** – ein Arbeitsplatz, alle Funktionen außer dem Firmenordner, E-Mail-Support aus Stuttgart | **450 € / Jahr**, zzgl. MwSt., auf Rechnung |
 | **Firmenlizenz** – mehrere Arbeitsplätze im Firmennetzwerk, Firmenordner (Server-Ablage), prioritierter Support, 1 Stunde 1:1-Einrichtung pro Jahr | **690 € / Jahr**, zzgl. MwSt., auf Rechnung |
 | Privatanwender, gemeinnützige Vereine, Hochschulen und Bildungseinrichtungen | **kostenlose Voll-Lizenz auf Antrag** per E-Mail an `kontakt@messesync.de` |
-| Testlizenz | gibt es nicht – die Freie Version ist der Testweg |
+| **Testlizenz für Unternehmen** | **14 Tage** voller Funktionsumfang (einschließlich Firmenordner), unverbindlich, auf Anfrage per E-Mail an `kontakt@messesync.de`; je Unternehmen und Gerät einmal |
 
 **Laufzeit:** Jahreslizenz, **keine** automatische Verlängerung (kein Abo). Die
 Lizenz wird **offline** auf dem Rechner geprüft (signierte Lizenzdatei
