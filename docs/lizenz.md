@@ -16,18 +16,25 @@ Aufdruck mehr.
 | Firmenordner (Server-Ablage) | gesperrt | gesperrt | ✓ |
 | Support | Anleitung, FAQ und Videos | E-Mail-Support | priorisiert, Telefon/Rückruf, 1 Stunde 1:1 pro Jahr |
 
-Mit dem Release Candidate **1.0.0-rc** sind die Sperren aktiv; in den
-Entwicklungsständen `0.9.x` war alles offen.
+Mit Version **1.0.0** sind die Sperren aktiv (schon im Release Candidate
+`1.0.0-rc`); in den Entwicklungsständen `0.9.x` war alles offen.
 
 ## Lizenz eintragen
 
-1. **Hilfe ▸ Lizenz** öffnen.
-2. Den **Lizenztext** aus der Bestell-Mail in das Feld einfügen und
-   **„Lizenz eintragen“** drücken – oder **„Lizenzdatei wählen …“** und die
-   `lizenz.json` auswählen.
-3. Der Dialog meldet „Lizenz gültig – gespeichert.“ Der Hinweis **„Freie
-   Version“** in der Kopfzeile verschwindet sofort, die Schlösser an den
-   Funktionen und der PDF-Aufdruck ebenfalls – **ohne Neustart**.
+1. **Hilfe ▸ Lizenz** öffnen. Oben steht eine Statuskarte: **„Freie Version“**
+   oder **„Lizenz aktiv“** (mit Name, Stufe und Gültigkeit).
+2. **Der Normalfall:** **„Lizenzdatei wählen …“** drücken und die `lizenz.json`
+   aus der Bestell-Mail auswählen. Alternativ unter *„oder Lizenztext
+   einfügen“* den Text einfügen (es darf auch die **ganze Bestell-Mail** sein –
+   der Lizenzblock wird herausgesucht) und **„Lizenz eintragen“** drücken; der
+   Knopf ist erst aktiv, wenn Text im Feld steht.
+3. Der Dialog meldet „Lizenz gültig – gespeichert. Die Funktionen sind sofort
+   freigeschaltet – beim Schließen wird die App neu geladen.“ Der Hinweis
+   **„Freie Version“** in der Kopfzeile, die Schlösser an den Funktionen, die
+   Budget-Spalte und der PDF-Aufdruck schalten **sofort** um, und mit
+   **„Fertig“** lädt die App neu (wie Menü *App ▸ Neu laden*) – **„Lizenz
+   entfernen“** erscheint nur, wenn es etwas zu entfernen gibt und lädt beim
+   Schließen ebenso neu.
 
 ## Wo liegt die Lizenzdatei?
 
@@ -68,6 +75,10 @@ Lizenz.
    einmal bauen/veröffentlichen – **alle Kunden bekommen dieselbe App**.
 4. **Pro Kunde:** Formular in der Lizenz-Stelle → *Lizenz ausstellen* → Datei/Text
    per E-Mail. Nichts wird kompiliert, kein Server, kein Internet.
+5. **Verlängerungen im Blick:** Der Reiter **Termine** der Lizenz-Stelle zeigt die
+   Ablaufdaten im Kalender (ein Klick auf einen Tag filtert die Liste) und legt
+   Erinnerungs-E-Mails bereit – als Entwurf (`.eml`), im Mailprogramm (`mailto:`)
+   oder in der Zwischenablage. Gesendet wird von Hand; die App verschickt nichts.
 
 **Regeln:**
 

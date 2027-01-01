@@ -8,12 +8,12 @@
 > Funktionen die Pakete **Einzelplatz** und **Firmenlizenz** freischalten, steht
 > unter [Lizenz eintragen](lizenz.md).
 
-!> **Release Candidate 1.0.0-rc – Feature Freeze abgeschlossen.** MesseSync ist
-mit `1.0.0-rc` **produktiv einsatzbereit** auf dem Weg zur finalen Version 1.0.0:
-Funktionen und Datenformate stehen, geändert wird nur noch, was der Klicktest als
-Fehler zeigt. Unabhängig davon gilt weiterhin: vor jedem Versionswechsel sichern
-(Sicherung als ZIP). Was hier beschrieben ist, ist geprüft und beschreibt den
-Stand von Version **1.0.0-rc** – der Rest kommt Schritt für Schritt.
+!> **Version 1.0.0 – die finale Fassung.** MesseSync ist mit `1.0.0`
+**produktiv einsatzbereit**: Funktionen und Datenformate stehen (die letzte
+Vorab-Fassung war der Release Candidate `1.0.0-rc`). Unabhängig davon gilt
+weiterhin: vor jedem Versionswechsel sichern (Sicherung als ZIP). Was hier
+beschrieben ist, ist geprüft und beschreibt den Stand von Version **1.0.0** – der
+Rest kommt Schritt für Schritt.
 
 !> **Diese Dokumentation ist noch nicht vollständig.** Sie deckt nicht alles ab,
 was das Programm kann – fehlende Kapitel kommen Schritt für Schritt dazu. Wenn Sie
@@ -21,12 +21,12 @@ etwas vermissen oder nicht weiterkommen: kurz melden, dann wird es ergänzt.
 
 ## Entwicklungsstand
 
-MesseSync ist mit `1.0.0-rc` ein **Release Candidate**: Feature Freeze
-abgeschlossen, produktiv einsatzbereit auf dem Weg zur finalen Version 1.0.0. Das
-heißt praktisch:
+MesseSync ist mit `1.0.0` die **finale Fassung**: Funktionen und Datenformate
+stehen, die letzte Vorab-Fassung war der Release Candidate `1.0.0-rc`. Das heißt
+praktisch:
 
-**Stand: Version 1.0.0-rc (Januar 2027)** – geändert wird nur noch, was der
-Klicktest als Fehler zeigt; danach folgt die finale Version 1.0.0.
+**Stand: Version 1.0.0 (Januar 2027)** – nachgebessert wird, was auffällt; neue
+Funktionen kommen in den nächsten Versionen dazu.
 
 | Bereich | Stand |
 | --- | --- |
@@ -48,8 +48,7 @@ nicht ausschließlich hier. Alles, was die App speichert, liegt im Ordner
 `messesync-data` neben der Programmdatei; dieser Ordner ist die Sicherung, die
 zählt (kopieren genügt).
 
-**Was das für Rückmeldungen bedeutet:** Der Release Candidate ist feature-fest –
-bis zur finalen Version 1.0.0 wird nur noch nachgebessert, was auffällt. Fehlt
+**Was das für Rückmeldungen bedeutet:** Mit `1.0.0` stehen die Funktionen; fehlt
 etwas oder hakt ein Ablauf, melden Sie es gern: Dafür gibt es die
 [Diskussionen](https://github.com/BehnamKaraj/messesync-releases/discussions):
 **„Fragen & Hilfe"** für alles, was mit „wie mache ich …" beginnt,
@@ -122,7 +121,7 @@ Statusleiste mit Statuszahlen, Fristen-Meldung und Jahresbudget.*
 
 ## Stand dieser Dokumentation
 
-Diese Anleitung beschreibt **Version 1.0.0-rc** (Januar 2027). Screenshots zeigen
+Diese Anleitung beschreibt **Version 1.0.0** (Januar 2027). Screenshots zeigen
 den mitgelieferten Demo-Datensatz, nicht echte Kundendaten.
 
 Im Kopfmenü **Hilfe** liegt **Hilfe** – die Anleitung im Programm (20 Kapitel,
@@ -133,7 +132,7 @@ auch die [Tastaturkürzel](tastaturkuerzel.md).
 ## Rechtliches
 
 MesseSync ist proprietäre Software von Behnam Karaj / AI & Human Expertise
-Venture. Mit dem Release Candidate `1.0.0-rc` gilt das Modell aus
+Venture. Mit Version `1.0.0` gilt das Modell aus
 [Lizenz eintragen](lizenz.md): die **Freie Version (0 €)** – dauerhaft kostenlos,
 auch für Unternehmen – sowie die Jahreslizenzen **Einzelplatz** (450 € / Jahr) und
 **Firmenlizenz** (690 € / Jahr, mit Firmenordner), jeweils auf Rechnung und ohne
