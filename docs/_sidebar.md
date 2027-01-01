@@ -14,6 +14,7 @@
   - [KI-Assistent](ki-assistent.md)
   - [Infoblatt, Checklisten & Dokumente](infoblatt.md)
   - [Einstellungen & Anzeige](einstellungen.md)
+  - [Lizenz eintragen](lizenz.md)
 
 - **Hilfe**
   - [Tastaturkürzel](tastaturkuerzel.md)

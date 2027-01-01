@@ -4,12 +4,12 @@
 > ohne Installation. Diese Seiten sind die ausführliche Anleitung: vom ersten
 > Start über den Messe-Dialog bis zum Messekontakt-Import.
 
-!> **Vorabversion in Entwicklung.** MesseSync ist mit `0.9.x` noch **keine fertige
-Software**: Funktionen kommen hinzu und können sich ändern, Datenformate können
-sich zwischen Versionen anpassen. Wenn Sie schon echte Messen damit führen,
-sichern Sie regelmäßig (Sicherung als ZIP). Was hier beschrieben ist, ist geprüft
-und beschreibt den Stand von Version **0.9.23** – der Rest kommt Schritt für
-Schritt.
+!> **Release Candidate 1.0.0-rc – Feature Freeze abgeschlossen.** MesseSync ist
+mit `1.0.0-rc` **produktiv einsatzbereit** auf dem Weg zur finalen Version 1.0.0:
+Funktionen und Datenformate stehen, geändert wird nur noch, was der Klicktest als
+Fehler zeigt. Unabhängig davon gilt weiterhin: vor jedem Versionswechsel sichern
+(Sicherung als ZIP). Was hier beschrieben ist, ist geprüft und beschreibt den
+Stand von Version **1.0.0-rc** – der Rest kommt Schritt für Schritt.
 
 !> **Diese Dokumentation ist noch nicht vollständig.** Sie deckt nicht alles ab,
 was das Programm kann – fehlende Kapitel kommen Schritt für Schritt dazu. Wenn Sie
@@ -17,10 +17,12 @@ etwas vermissen oder nicht weiterkommen: kurz melden, dann wird es ergänzt.
 
 ## Entwicklungsstand
 
-MesseSync ist mit `0.9.x` eine **Vorabversion in Entwicklung** – keine fertige
-Software. Das ist keine Floskel, sondern heißt praktisch:
+MesseSync ist mit `1.0.0-rc` ein **Release Candidate**: Feature Freeze
+abgeschlossen, produktiv einsatzbereit auf dem Weg zur finalen Version 1.0.0. Das
+heißt praktisch:
 
-**Stand: Version 0.9.23 (Dezember 2026)** – die nächsten Schritte folgen.
+**Stand: Version 1.0.0-rc (Januar 2027)** – geändert wird nur noch, was der
+Klicktest als Fehler zeigt; danach folgt die finale Version 1.0.0.
 
 | Bereich | Stand |
 | --- | --- |
@@ -128,8 +130,10 @@ auch die [Tastaturkürzel](tastaturkuerzel.md).
 ## Rechtliches
 
 MesseSync ist proprietäre Software von Behnam Karaj / AI & Human Expertise
-Venture. Die Vorabversion `0.9.x` ist kostenlos zum Testen; ab Version 1.0 gilt
-für den dauerhaften produktiven Einsatz in Unternehmen eine Jahres-Firmenlizenz.
+Venture. Mit dem Release Candidate `1.0.0-rc` gilt das Modell aus
+[Lizenz eintragen](lizenz.md): eine **Freie Version (0 €)** – dauerhaft kostenlos,
+auch für Unternehmen – und für den dauerhaften produktiven Einsatz in Unternehmen
+eine Jahres-Firmenlizenz.
 Der vollständige Text steht unter *Lizenz & Nutzung* auf der
 [Download-Seite](https://github.com/BehnamKaraj/messesync-releases#-lizenz--nutzung).
 
