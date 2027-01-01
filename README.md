@@ -21,7 +21,7 @@ an einem Ort. **Ohne Cloud, ohne Konto, ohne Installation.**
 dauerhaften Einsatz in Unternehmen gibt es **Einzelplatz** und **Firmenlizenz**
 (Jahreslizenz auf Rechnung, kein Abo) → [Pakete & Preise](#-lizenz--nutzung).
 
-**Version `1.0.0` · Windows 10 und 11 · portable, ca. 11 MB ·
+**Version `1.0.0-rc` (Release Candidate) · Windows 10 und 11 · portable, ca. 11 MB ·
 keine Installation, keine Administratorrechte**
 
 > [!IMPORTANT]
@@ -65,12 +65,13 @@ blau), lädt nur noch **ca. 9 MB** und startet nach dem Austausch neu.
 </details>
 
 > [!NOTE]
-> **Version `1.0.0` – die finale Fassung.** Die Funktionen stehen, die
-> Feature-Liste ist abgeschlossen (die letzte Vorab-Fassung war der Release
-> Candidate `1.0.0-rc`). Der Stand ist **produktiv einsatzbereit** – und trotzdem
-> gilt: **regelmäßig sichern** (Sicherung als ZIP) und die Daten nicht
-> ausschließlich hier führen. Rückmeldungen bleiben wertvoll – sie entscheiden
-> mit, was in den nächsten Versionen dazukommt oder nachgebessert wird.
+> **Release Candidate – Version `1.0.0-rc`.** Die Funktionen stehen, die
+> Feature-Liste ist abgeschlossen: Bis zur finalen Version **1.0.0** werden nur
+> noch Fehler behoben, neue Funktionen kommen nicht mehr dazu. Der Stand ist
+> **produktiv einsatzbereit** – und trotzdem gilt: **regelmäßig sichern**
+> (Sicherung als ZIP) und die Daten nicht ausschließlich hier führen.
+> Rückmeldungen sind genau jetzt wertvoll – sie entscheiden mit, was bis 1.0.0
+> noch nachgebessert wird.
 
 > [!TIP]
 > **🛡️ Windows warnt beim ersten Start? Das ist normal – zwei Klicks weiter.**
@@ -97,15 +98,15 @@ privat. Was die App im Einzelnen kann, steht in der
 [Dokumentation](https://behnamkaraj.github.io/messesync-releases/) und in der
 Chronik weiter unten.
 
-**Wichtig:** Diese Seite ist der Kanal für **Version 1.0** – aktuell die finale
-Fassung `1.0.0`. **MesseSync läuft immer:** ohne Lizenz als **Freie Version**
+**Wichtig:** Diese Seite ist der Kanal für **Version 1.0** – aktuell der Release
+Candidate `1.0.0-rc`. **MesseSync läuft immer:** ohne Lizenz als **Freie Version**
 (0 €, dauerhaft kostenlos, auch für Unternehmen). Die Pakete **Einzelplatz** und
 **Firmenlizenz** schalten die weiteren Funktionen frei. Was wozu gehört, steht in
 der Tabelle direkt darunter.
 
 ### Die drei Pakete – was läuft womit
 
-**Stand: Version 1.0.0 (Januar 2027)**
+**Stand: Version 1.0.0-rc (Januar 2027)**
 
 | | **Freie Version** | **Einzelplatz** | **Firmenlizenz** |
 | --- | --- | --- | --- |
@@ -169,8 +170,8 @@ soll dabei nachvollziehbar bleiben.
 – Erste Schritte, Messe-Dialog mit seinen fünf Tabs, Lead-Import, Reise & Spesen,
 Server-Ablage und Antworten auf häufige Fragen.
 
-**Lizenz:** proprietäre Software, alle Rechte vorbehalten. Diese Fassung ist
-**Version `1.0.0`**; es gilt die Regelung in § 3 der Lizenz: eine
+**Lizenz:** proprietäre Software, alle Rechte vorbehalten. Diese Fassung ist der
+**Release Candidate `1.0.0-rc`**; es gilt die Regelung in § 3 der Lizenz: eine
 **Freie Version (0 €)** – dauerhaft kostenlos, auch für Unternehmen – sowie die
 Jahreslizenzen **Einzelplatz** (450 €/Jahr) und **Firmenlizenz** (690 €/Jahr, mit
 Firmenordner), jeweils auf Rechnung (**kein** Abo); dazu eine kostenlose
@@ -358,7 +359,7 @@ Zum Ausprobieren der KI-Funktionen ist ein eigener API-Schlüssel nötig
 2. Die App beenden und **beide** Dateien in den Programmordner legen –
    `MesseSync-win_x64.exe` und `resources.neu` ersetzen die alten.
 3. App starten. Im Info-Dialog steht die laufende Version mit Build-Kennung
-   (z. B. `1.0.0 (Build 2027-01-01-1115)`).
+   (z. B. `1.0.0-rc (Build 2027-01-01-1115)`).
 
 **Nur die Ressourcen erneuern** (wenn die EXE schon aktuell ist, z. B. nach einem
 abgebrochenen Download): [`MesseSync-win-resources.neu`](../../releases/latest/download/MesseSync-win-resources.neu)
@@ -390,7 +391,7 @@ ein Update – sie vergleicht dafür die SHA256-Summe des Release-Pakets mit der
 also von selbst.
 
 **Welches Paket läuft?** Seit dem nachgebesserten 0.9.21-Paket zeigt die App die
-**Build-Kennung** des installierten Pakets (z. B. `1.0.0 (Build 2027-01-01-1115)`) und die
+**Build-Kennung** des installierten Pakets (z. B. `1.0.0-rc (Build 2027-01-01-1115)`) und die
 Kurzform der Paket-Prüfsumme (`Paket f992251`) – im **Info-Dialog** (dort mit dem Knopf
 **Version kopieren** für die Support-Anfrage), im **Update-Dialog** unter „Installiert“ und
 klein in der Fußzeile.
@@ -470,7 +471,7 @@ stets zusammen mit dieser Lizenzdatei (`LIZENZ.txt`) und allen
 Copyright-Hinweisen. Nicht gestattet sind Verkauf, Vermietung, Bereitstellung
 gegen Entgelt oder im Rahmen eines bezahlten Angebots, die Veränderung des
 Programms, abgeleitete Werke sowie das Entfernen oder Verdecken von Copyright-
-und Lizenzhinweisen. **Ab Version `1.0.0` gilt Abschnitt 3**;
+und Lizenzhinweisen. **Ab dem Release Candidate `1.0.0-rc` gilt Abschnitt 3**;
 die Weitergabe-Regel dieses Abschnitts gilt für die Freie Version entsprechend.
 
 **3. Ab Version 1.0 – Freie Version und Lizenzen.**
@@ -503,9 +504,9 @@ Fragen zur Lizenz gerne als
 
 ## 💬 Feedback & Kontakt
 
-MesseSync 1.0 ist als **Version 1.0.0** veröffentlicht – Rückmeldungen bleiben
-wertvoll: egal ob Fehler, unklare Bedienung oder ein fehlender Wunsch.
-Was gemeldet wird, wird geprüft und nachgebessert.
+MesseSync 1.0 ist als Release Candidate veröffentlicht – Rückmeldungen sind jetzt
+besonders wertvoll: egal ob Fehler, unklare Bedienung oder ein fehlender Wunsch.
+Was bis zur finalen Version 1.0.0 gemeldet wird, wird geprüft und nachgebessert.
 
 - **Am schnellsten:** [`MesseSync-Demo-Daten.zip`](../../releases/latest/download/MesseSync-Demo-Daten.zip)
   neben die EXE entpacken, mit erfundenen Messen ausprobieren – und dann schreiben,
@@ -538,7 +539,7 @@ Was gemeldet wird, wird geprüft und nachgebessert.
 Fragen, Fehlerberichte und Wünsche gerne als
 [Issue](https://github.com/BehnamKaraj/messesync-releases/issues) melden.
 
-© 2026–2027 MesseSync
+© 2026 MesseSync
 
 ---
 
@@ -548,8 +549,8 @@ Fragen, Fehlerberichte und Wünsche gerne als
 participations: events, costs, staff, exhibits, an address book and a product
 catalog – including printing and Excel export.
 
-> **Version `1.0.0` – the final release.** The feature list is final (the last
-> preview was the release candidate `1.0.0-rc`). The build is
+> **Release candidate – version `1.0.0-rc`.** The feature list is final: until
+> version **1.0.0** only bugs are fixed, no new features are added. The build is
 > **ready for productive use** – and still: **back up regularly** (backup as ZIP)
 > and do not keep your only copy here.
 
@@ -622,4 +623,4 @@ private users, non-profit clubs, universities and schools can request a **free f
 licence** by e-mail (`kontakt@messesync.de`). There is no trial licence – the Free
 version is the way to try it. Licences are verified offline (signed `lizenz.json`);
 without a licence the app keeps running as the Free version. No licence server, no
-telemetry, no tracking. © 2026–2027 Behnam Karaj
+telemetry, no tracking. © 2026 Behnam Karaj
