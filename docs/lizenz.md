@@ -98,7 +98,7 @@ Lizenz.
 
 Privatpersonen, gemeinnützige Vereine und Hochschulen erhalten auf Antrag eine
 **kostenlose Lizenzdatei mit vollem Funktionsumfang** – eine kurze E-Mail an
-`info@messesync.de` genügt. Eine **Testlizenz** gibt es nicht; die Freie Version
+`kontakt@messesync.de` genügt. Eine **Testlizenz** gibt es nicht; die Freie Version
 ist der Testweg.
 
 ## Lizenz entfernen
