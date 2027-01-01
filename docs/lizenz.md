@@ -98,8 +98,20 @@ Lizenz.
 
 Privatpersonen, gemeinnützige Vereine und Hochschulen erhalten auf Antrag eine
 **kostenlose Lizenzdatei mit vollem Funktionsumfang** – eine kurze E-Mail an
-`kontakt@messesync.de` genügt. Eine **Testlizenz** gibt es nicht; die Freie Version
-ist der Testweg.
+`kontakt@messesync.de` genügt.
+
+## Testlizenz für Unternehmen (14 Tage)
+
+Unternehmen können vor dem Kauf eine **unverbindliche Testlizenz** anfragen –
+ebenfalls per E-Mail an `kontakt@messesync.de`. Sie gilt **14 Tage** ab
+Ausstellung und schaltet den vollen Funktionsumfang frei, einschließlich
+Firmenordner. Danach läuft die App wieder als Freie Version; Ihre Daten bleiben
+dabei erhalten.
+
+Die Testlizenz gibt es **je Unternehmen und Gerät einmal**. Der Rechner merkt
+sich das in der Registry (`HKCU\Software\MesseSync`) – lokal, ohne dass etwas an
+den Entwickler geht. Gekaufte Lizenzen und die kostenlose Voll-Lizenz sind davon
+nicht betroffen.
 
 ## Lizenz entfernen
 

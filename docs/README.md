@@ -138,8 +138,8 @@ Venture. Mit dem Release Candidate `1.0.0-rc` gilt das Modell aus
 auch für Unternehmen – sowie die Jahreslizenzen **Einzelplatz** (450 € / Jahr) und
 **Firmenlizenz** (690 € / Jahr, mit Firmenordner), jeweils auf Rechnung und ohne
 automatische Verlängerung; dazu eine kostenlose Voll-Lizenz auf Antrag für
-Privat, Vereine und Hochschulen. Keine Testlizenz – die Freie Version ist der
-Testweg.
+Privat, Vereine und Hochschulen sowie eine 14-tägige Testlizenz für Unternehmen
+auf Anfrage.
 Der vollständige Text steht unter *Lizenz & Nutzung* auf der
 [Download-Seite](https://github.com/BehnamKaraj/messesync-releases#-lizenz--nutzung).
 
