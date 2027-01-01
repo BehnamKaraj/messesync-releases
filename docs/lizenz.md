@@ -16,8 +16,8 @@ Aufdruck mehr.
 | Firmenordner (Server-Ablage) | gesperrt | gesperrt | ✓ |
 | Support | Anleitung, FAQ und Videos | E-Mail-Support | priorisiert, Telefon/Rückruf, 1 Stunde 1:1 pro Jahr |
 
-Mit Version **1.0.0** sind die Sperren aktiv (schon im Release Candidate
-`1.0.0-rc`); in den Entwicklungsständen `0.9.x` war alles offen.
+Mit dem Release Candidate **1.0.0-rc** sind die Sperren aktiv; in den
+Entwicklungsständen `0.9.x` war alles offen.
 
 ## Lizenz eintragen
 
