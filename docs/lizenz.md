@@ -80,7 +80,7 @@ Lizenz.
 ## Einmalige Einrichtung (Inhaber)
 
 1. **Schlüssel erzeugen** in der Lizenz-Stelle (`licence_generator`):
-   `daten\messesync-lizenz.key` (Primär) und über **„Reserve-Schlüssel
+   `daten\schluessel\messesync-lizenz.key` (Primär) und über **„Reserve-Schlüssel
    erzeugen“** zwei Reserven (`messesync-reserve-1.key`, `-2.key`).
 2. **Backup:** die drei `.key`-Dateien an **zwei Orten** aufbewahren (USB,
    Passwortmanager, Cloud) – Knopf **„Schlüssel sichern …“** kopiert die aktive
@@ -88,8 +88,11 @@ Lizenz.
 3. **Öffentliche Teile in die App:** `src/resources/js/services/licenseFileService.js`
    → `LIZENZ_PUBLIC_KEYS` (Primär zuerst, dann die beiden Reserven). Die App
    einmal bauen/veröffentlichen – **alle Kunden bekommen dieselbe App**.
-4. **Pro Kunde:** Formular in der Lizenz-Stelle → *Lizenz ausstellen* → Datei/Text
-   per E-Mail. Nichts wird kompiliert, kein Server, kein Internet.
+4. **Pro Kunde:** Reiter **Kunden** → *Kunde anlegen* (Ansprechpartner, Anschrift,
+   E-Mail – bleibt lokal) → *Neue Lizenz* → *Lizenz ausstellen* → Datei/Text per
+   E-Mail. Nichts wird kompiliert, kein Server, kein Internet. Die Stammdaten
+   stehen in `daten\kunden\kontakte.json`; die Lizenzdatei selbst trägt weiterhin
+   nur Name, Art, Arbeitsplätze und Laufzeit.
 5. **Verlängerungen im Blick:** Der Reiter **Termine** der Lizenz-Stelle zeigt die
    Ablaufdaten im Kalender (ein Klick auf einen Tag filtert die Liste) und legt
    Erinnerungs-E-Mails bereit – als Entwurf (`.eml`), im Mailprogramm (`mailto:`)
