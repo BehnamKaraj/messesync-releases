@@ -125,7 +125,7 @@ der Tabelle direkt darunter.
 - **Kostenlose Voll-Lizenz auf Antrag** für Privatanwender, gemeinnützige Vereine,
   Hochschulen und Bildungseinrichtungen – per E-Mail an `kontakt@messesync.de`.
 - **Lizenz eintragen:** Dialog **Hilfe ▸ Lizenz** – Text aus der Bestell-Mail
-  einfügen oder `lizenz.json` wählen. Geprüft wird **offline** (signierte Datei);
+  einfügen oder `lizenz.dat` wählen. Geprüft wird **offline** (signierte Datei);
   ohne gültige Lizenz läuft die App als Freie Version weiter, es wird nichts
   abgeschaltet. Anleitung: [Lizenz eintragen](https://behnamkaraj.github.io/messesync-releases/#/lizenz).
 
@@ -485,7 +485,7 @@ die Weitergabe-Regel dieses Abschnitts gilt für die Freie Version entsprechend.
 
 **Laufzeit:** Jahreslizenz, **keine** automatische Verlängerung (kein Abo). Die
 Lizenz wird **offline** auf dem Rechner geprüft (signierte Lizenzdatei
-`lizenz.json`); ohne gültige Lizenz läuft die Anwendung als Freie Version weiter –
+`lizenz.dat`); ohne gültige Lizenz läuft die Anwendung als Freie Version weiter –
 es wird nichts abgeschaltet.
 
 **4. Lokal und offline.** Die App arbeitet vollständig auf dem Rechner des
@@ -620,6 +620,6 @@ licence** (€690 per year, plus VAT, adding the company folder for server stora
 Both paid licences are yearly licences on invoice – no automatic subscription;
 private users, non-profit clubs, universities and schools can request a **free full
 licence** by e-mail (`kontakt@messesync.de`). There is no trial licence – the Free
-version is the way to try it. Licences are verified offline (signed `lizenz.json`);
+version is the way to try it. Licences are verified offline (signed `lizenz.dat`);
 without a licence the app keeps running as the Free version. No licence server, no
 telemetry, no tracking. © 2026 Behnam Karaj
