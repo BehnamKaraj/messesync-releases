@@ -23,7 +23,7 @@ Entwicklungsständen `0.9.x` war alles offen.
 
 1. **Hilfe ▸ Lizenz** öffnen. Oben steht eine Statuskarte: **„Freie Version“**
    oder **„Lizenz aktiv“** (mit Name, Stufe und Gültigkeit).
-2. **Der Normalfall:** **„Lizenzdatei wählen …“** drücken und die `lizenz.json`
+2. **Der Normalfall:** **„Lizenzdatei wählen …“** drücken und die `lizenz.dat`
    aus der Bestell-Mail auswählen. Alternativ unter *„oder Lizenztext
    einfügen“* den Text einfügen (es darf auch die **ganze Bestell-Mail** sein –
    der Lizenzblock wird herausgesucht) und **„Lizenz übernehmen“** drücken; der
@@ -38,10 +38,25 @@ Entwicklungsständen `0.9.x` war alles offen.
 
 ## Wo liegt die Lizenzdatei?
 
-`lizenz.json` **neben der EXE** (Programmordner). Sie wird **offline** geprüft
+`lizenz.dat` **neben der EXE** (Programmordner); die alte `lizenz.json` wird weiter
+gelesen. Sie wird **offline** geprüft
 (signierte Datei, Ed25519) – **kein Konto, kein Lizenzserver, keine
 Internetverbindung, keine Telemetrie**. Ein Update der App fasst die Datei nicht
 an.
+
+## Warum eine Binärdatei – und was sie schützt
+
+Die Lizenzdatei `lizenz.dat` ist ein **Binärcontainer**: vier Byte Kennung (`MSLZ`), eine
+Versionsnummer, Längen, der **maskierte** Inhalt (XOR) und die Ed25519-Signatur. Name,
+Paket und Ablaufdatum stehen damit nicht mehr im Klartext in der Datei.
+
+**Das ist Verschleierung, keine Verschlüsselung** – die Maske steht im Programm. Der Schutz
+kommt allein aus der Signatur: Wer ein Feld ändert, macht sie ungültig; ohne den privaten
+Schlüssel (nur auf dem Rechner des Inhabers) lässt sich keine gültige Lizenz erzeugen.
+
+Für die Bestell-Mail gibt es zusätzlich den **Lizenzcode** `MSLZ1.…` – dieselbe Datei als
+Text zum Einfügen. Beides wird angenommen: die Datei (`lizenz.dat`, auch die alte
+`lizenz.json`) und der Code.
 
 ## Warum asymmetrisch (und kein Geheimnis in der App)?
 
