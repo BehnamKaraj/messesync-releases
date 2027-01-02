@@ -21,7 +21,7 @@ an einem Ort. **Ohne Cloud, ohne Konto, ohne Installation.**
 dauerhaften Einsatz in Unternehmen gibt es **Einzelplatz** und **Firmenlizenz**
 (Jahreslizenz auf Rechnung, kein Abo) → [Pakete & Preise](#-lizenz--nutzung).
 
-**Version `1.0.0-rc` (Release Candidate) · Windows 10 und 11 · portable, ca. 11 MB ·
+**Version `1.0.1-rc` (Release Candidate) · Windows 10 und 11 · portable, ca. 11 MB ·
 keine Installation, keine Administratorrechte**
 
 > [!IMPORTANT]
@@ -65,7 +65,7 @@ blau), lädt nur noch **ca. 9 MB** und startet nach dem Austausch neu.
 </details>
 
 > [!NOTE]
-> **Release Candidate – Version `1.0.0-rc`.** Die Funktionen stehen, die
+> **Release Candidate – Version `1.0.1-rc`.** Die Funktionen stehen, die
 > Feature-Liste ist abgeschlossen: Bis zur finalen Version **1.0.0** werden nur
 > noch Fehler behoben, neue Funktionen kommen nicht mehr dazu. Der Stand ist
 > **produktiv einsatzbereit** – und trotzdem gilt: **regelmäßig sichern**
@@ -99,14 +99,14 @@ privat. Was die App im Einzelnen kann, steht in der
 Chronik weiter unten.
 
 **Wichtig:** Diese Seite ist der Kanal für **Version 1.0** – aktuell der Release
-Candidate `1.0.0-rc`. **MesseSync läuft immer:** ohne Lizenz als **Freie Version**
+Candidate `1.0.1-rc`. **MesseSync läuft immer:** ohne Lizenz als **Freie Version**
 (0 €, dauerhaft kostenlos, auch für Unternehmen). Die Pakete **Einzelplatz** und
 **Firmenlizenz** schalten die weiteren Funktionen frei. Was wozu gehört, steht in
 der Tabelle direkt darunter.
 
 ### Die drei Pakete – was läuft womit
 
-**Stand: Version 1.0.0-rc (Januar 2027)**
+**Stand: Version 1.0.1-rc (Januar 2027)**
 
 | | **Freie Version** | **Einzelplatz** | **Firmenlizenz** |
 | --- | --- | --- | --- |
@@ -171,7 +171,7 @@ soll dabei nachvollziehbar bleiben.
 Server-Ablage und Antworten auf häufige Fragen.
 
 **Lizenz:** proprietäre Software, alle Rechte vorbehalten. Diese Fassung ist der
-**Release Candidate `1.0.0-rc`**; es gilt die Regelung in § 3 der Lizenz: eine
+**Release Candidate `1.0.1-rc`**; es gilt die Regelung in § 3 der Lizenz: eine
 **Freie Version (0 €)** – dauerhaft kostenlos, auch für Unternehmen – sowie die
 Jahreslizenzen **Einzelplatz** (450 €/Jahr) und **Firmenlizenz** (690 €/Jahr, mit
 Firmenordner), jeweils auf Rechnung (**kein** Abo); dazu eine kostenlose
@@ -359,7 +359,7 @@ Zum Ausprobieren der KI-Funktionen ist ein eigener API-Schlüssel nötig
 2. Die App beenden und **beide** Dateien in den Programmordner legen –
    `MesseSync-win_x64.exe` und `resources.neu` ersetzen die alten.
 3. App starten. Im Info-Dialog steht die laufende Version mit Build-Kennung
-   (z. B. `1.0.0-rc (Build 2027-01-01-1115)`).
+   (z. B. `1.0.1-rc (Build 2027-01-02-0815)`).
 
 **Nur die Ressourcen erneuern** (wenn die EXE schon aktuell ist, z. B. nach einem
 abgebrochenen Download): [`MesseSync-win-resources.neu`](../../releases/latest/download/MesseSync-win-resources.neu)
@@ -391,7 +391,7 @@ ein Update – sie vergleicht dafür die SHA256-Summe des Release-Pakets mit der
 also von selbst.
 
 **Welches Paket läuft?** Seit dem nachgebesserten 0.9.21-Paket zeigt die App die
-**Build-Kennung** des installierten Pakets (z. B. `1.0.0-rc (Build 2027-01-01-1115)`) und die
+**Build-Kennung** des installierten Pakets (z. B. `1.0.1-rc (Build 2027-01-02-0815)`) und die
 Kurzform der Paket-Prüfsumme (`Paket f992251`) – im **Info-Dialog** (dort mit dem Knopf
 **Version kopieren** für die Support-Anfrage), im **Update-Dialog** unter „Installiert“ und
 klein in der Fußzeile.
@@ -456,8 +456,7 @@ dem zugehörigen Build.
 
 ## 📄 Lizenz & Nutzung
 
-MesseSync ist **proprietäre Software** von Behnam Karaj / AI & Human Expertise
-Venture. **Alle Rechte vorbehalten.**
+MesseSync ist **proprietäre Software** von Behnam Karaj / AI & Human Expertise. **Alle Rechte vorbehalten.**
 
 **1. Eigentum.** Alle Rechte am Quellcode, an der Programmlogik, am UI-Design und
 an der Dokumentation liegen beim Entwickler, sofern nicht schriftlich anders
@@ -549,7 +548,7 @@ Fragen, Fehlerberichte und Wünsche gerne als
 participations: events, costs, staff, exhibits, an address book and a product
 catalog – including printing and Excel export.
 
-> **Release candidate – version `1.0.0-rc`.** The feature list is final: until
+> **Release candidate – version `1.0.1-rc`.** The feature list is final: until
 > version **1.0.0** only bugs are fixed, no new features are added. The build is
 > **ready for productive use** – and still: **back up regularly** (backup as ZIP)
 > and do not keep your only copy here.
