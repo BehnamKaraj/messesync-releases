@@ -8,12 +8,12 @@
 > Funktionen die Pakete **Einzelplatz** und **Firmenlizenz** freischalten, steht
 > unter [Lizenz eintragen](lizenz.md).
 
-!> **Release Candidate 1.0.0-rc – Feature Freeze abgeschlossen.** MesseSync ist
-mit `1.0.0-rc` **produktiv einsatzbereit** auf dem Weg zur finalen Version 1.0.0:
+!> **Release Candidate 1.0.1-rc – Feature Freeze abgeschlossen.** MesseSync ist
+mit `1.0.1-rc` **produktiv einsatzbereit** auf dem Weg zur finalen Version 1.0.0:
 Funktionen und Datenformate stehen, geändert wird nur noch, was der Klicktest als
 Fehler zeigt. Unabhängig davon gilt weiterhin: vor jedem Versionswechsel sichern
 (Sicherung als ZIP). Was hier beschrieben ist, ist geprüft und beschreibt den
-Stand von Version **1.0.0-rc** – der Rest kommt Schritt für Schritt.
+Stand von Version **1.0.1-rc** – der Rest kommt Schritt für Schritt.
 
 !> **Diese Dokumentation ist noch nicht vollständig.** Sie deckt nicht alles ab,
 was das Programm kann – fehlende Kapitel kommen Schritt für Schritt dazu. Wenn Sie
@@ -21,11 +21,11 @@ etwas vermissen oder nicht weiterkommen: kurz melden, dann wird es ergänzt.
 
 ## Entwicklungsstand
 
-MesseSync ist mit `1.0.0-rc` ein **Release Candidate**: Feature Freeze
+MesseSync ist mit `1.0.1-rc` ein **Release Candidate**: Feature Freeze
 abgeschlossen, produktiv einsatzbereit auf dem Weg zur finalen Version 1.0.0. Das
 heißt praktisch:
 
-**Stand: Version 1.0.0-rc (Januar 2027)** – geändert wird nur noch, was der
+**Stand: Version 1.0.1-rc (Januar 2027)** – geändert wird nur noch, was der
 Klicktest als Fehler zeigt; danach folgt die finale Version 1.0.0.
 
 | Bereich | Stand |
@@ -122,7 +122,7 @@ Statusleiste mit Statuszahlen, Fristen-Meldung und Jahresbudget.*
 
 ## Stand dieser Dokumentation
 
-Diese Anleitung beschreibt **Version 1.0.0-rc** (Januar 2027). Screenshots zeigen
+Diese Anleitung beschreibt **Version 1.0.1-rc** (Januar 2027). Screenshots zeigen
 den mitgelieferten Demo-Datensatz, nicht echte Kundendaten.
 
 Im Kopfmenü **Hilfe** liegt **Hilfe** – die Anleitung im Programm (20 Kapitel,
@@ -132,8 +132,8 @@ auch die [Tastaturkürzel](tastaturkuerzel.md).
 
 ## Rechtliches
 
-MesseSync ist proprietäre Software von Behnam Karaj / AI & Human Expertise
-Venture. Mit dem Release Candidate `1.0.0-rc` gilt das Modell aus
+MesseSync ist proprietäre Software von Behnam Karaj / AI & Human Expertise.
+Mit dem Release Candidate `1.0.0-rc` gilt das Modell aus
 [Lizenz eintragen](lizenz.md): die **Freie Version (0 €)** – dauerhaft kostenlos,
 auch für Unternehmen – sowie die Jahreslizenzen **Einzelplatz** (450 € / Jahr) und
 **Firmenlizenz** (690 € / Jahr, mit Firmenordner), jeweils auf Rechnung und ohne

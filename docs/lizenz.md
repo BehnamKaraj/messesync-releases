@@ -26,7 +26,7 @@ Entwicklungsständen `0.9.x` war alles offen.
 2. **Der Normalfall:** **„Lizenzdatei wählen …“** drücken und die `lizenz.json`
    aus der Bestell-Mail auswählen. Alternativ unter *„oder Lizenztext
    einfügen“* den Text einfügen (es darf auch die **ganze Bestell-Mail** sein –
-   der Lizenzblock wird herausgesucht) und **„Lizenz eintragen“** drücken; der
+   der Lizenzblock wird herausgesucht) und **„Lizenz übernehmen“** drücken; der
    Knopf ist erst aktiv, wenn Text im Feld steht.
 3. Der Dialog meldet „Lizenz gültig – gespeichert. Die Funktionen sind sofort
    freigeschaltet – beim Schließen wird die App neu geladen.“ Der Hinweis
